@@ -51,12 +51,12 @@ github.com/slayer-engine/manufactory v0.2.0 h1:ZC6sFkqphr2FETFje5m24w5Kro7BOETSw
 github.com/slayer-engine/manufactory v0.2.0/go.mod h1:dhtZ8v1E6vJ3i4+W0Rdtz9bmUSZo77J9QNlol9x8RRY=
 github.com/slayer-engine/ninjafilm v0.2.0 h1:3+5fvscmtwkktD/Dq5u1yg82NRlJvpIrWNkBHL+uBoM=
 github.com/slayer-engine/ninjafilm v0.2.0/go.mod h1:abbjmCfsDcecUtCJJ7jP/hr2lr2U45aB6ZIYZPMa+jU=
-github.com/slayer-engine/omnipositor v0.0.0-20261211161146-5fc2e1a7ebc1 h1:jy6Z0KjOKSOsTIXGnxungoOoq3vJlYCI8BICP/GFGEQ=
-github.com/slayer-engine/omnipositor v0.0.0-20261211161146-5fc2e1a7ebc1/go.mod h1:FqgXtCYRA87pp+NywJSwzREf+vIxmRCc+OfvvGGzwOQ=
+github.com/slayer-engine/omnipositor v0.2.0 h1:THw/KzBfkzhtGeep0ytFFAOM8X77YjXqICvXUuOo2/E=
+github.com/slayer-engine/omnipositor v0.2.0/go.mod h1:NITBeGz6JkcLBVXL5dTLsWupuga/hIJrxxt94R9k5eQ=
 github.com/slayer-engine/scrith v0.2.0 h1:P5rXnjWLEgvzfJYT3NkVvIHU5XU1zaSEMmdfrUjYQPs=
 github.com/slayer-engine/scrith v0.2.0/go.mod h1:F1ZmYvdAWdzPJg07sA7qlr65bESBmgqeUGirXg+MIJA=
-github.com/slayer-engine/slayer v0.0.0-20261211180004-ad59f2642c4f h1:dzTjkkR24bDE3WhOCOz4ynlLJxnBz867/ZblfZmzguQ=
-github.com/slayer-engine/slayer v0.0.0-20261211180004-ad59f2642c4f/go.mod h1:sPTR8cLs3J8+zQ9N+gbx/j+pZOiEbgOCqlM3djK807k=
+github.com/slayer-engine/slayer v0.2.0 h1:LDvLqcRr03hQgWYKpmrkgPzxl5DDWwKPhL7A9VDvHjg=
+github.com/slayer-engine/slayer v0.2.0/go.mod h1:sPTR8cLs3J8+zQ9N+gbx/j+pZOiEbgOCqlM3djK807k=
 github.com/slayer-engine/typography v0.2.0 h1:vMXeSkpgcC0cEtR9NccczcVsI6jgTfunmon+oeGM9T4=
 github.com/slayer-engine/typography v0.2.0/go.mod h1:wxRJsXz1mgA0NzYVwCZjQxHRQk5dRTdsdlS25kOlFSM=
 github.com/spf13/cobra v1.10.2 h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=

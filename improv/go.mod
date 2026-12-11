@@ -9,9 +9,9 @@ require (
 	github.com/janearc/puzzlemouth v0.1.7
 	github.com/slayer-engine/manufactory v0.2.0
 	github.com/slayer-engine/ninjafilm v0.2.0
-	github.com/slayer-engine/omnipositor v0.0.0-20261211161146-5fc2e1a7ebc1
+	github.com/slayer-engine/omnipositor v0.2.0
 	github.com/slayer-engine/scrith v0.2.0
-	github.com/slayer-engine/slayer v0.0.0-20261211180004-ad59f2642c4f
+	github.com/slayer-engine/slayer v0.2.0
 	go.uber.org/mock v0.6.0
 	golang.org/x/image v0.46.0
 	golang.org/x/sys v0.50.0
