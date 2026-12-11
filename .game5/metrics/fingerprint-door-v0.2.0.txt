@@ -1,6 +1,6 @@
 fingerprint 2
-commit c317af5c9c595c74889f67db7b3f52782eba1a6f
-tree 522d5f10be67ee8ff988eb35b88008ec301665c8
+commit 77a78e5bedc7570ed8c3ba8ec475e2013b2a17f7
+tree 65bf359d1e3e4affbe1f54d16aef9d652303d0fa
 dirty false
 package bdo code 199 tests 452 statements 48 covered 43 coverage 89.6 declared 16 packages-passed 1
 package door code 11310 tests 12924 statements 3842 covered 2779 coverage 72.3 declared 359 packages-passed 1
@@ -9,7 +9,7 @@ package door/beatsanalysis code 136 tests 26 statements 64 covered 7 coverage 10
 package door/capricalookbook code 154 tests 134 statements 62 covered 50 coverage 80.6 declared 3 packages-passed 1
 package door/catalogue code 4382 tests 5963 statements 1673 covered 1552 coverage 92.8 declared 183 packages-passed 1
 package door/census code 730 tests 1121 statements 324 covered 267 coverage 82.4 declared 21 packages-passed 1
-package door/cmd/slayer code 444 tests 805 statements 150 covered 13 coverage 8.7 declared 21 packages-passed 1
+package door/cmd/slayer code 444 tests 805 statements 150 covered 86 coverage 57.3 declared 21 packages-passed 1
 package door/contrib/local-model/gadget-transfer/readscene code 63 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
 package door/contrib/nvim code 16 tests 40 statements 1 covered 1 coverage 100.0 declared 2 packages-passed 1
 package door/contrib/stem-performance code 618 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
@@ -149,71 +149,71 @@ package vaults/human code 111 tests 108 statements 30 covered 23 coverage 76.7 d
 package vaults/inspect code 71 tests 54 statements 19 covered 16 coverage 84.2 declared 2 packages-passed 1
 package vaults/query code 271 tests 141 statements 77 covered 68 coverage 88.3 declared 4 packages-passed 1
 package vaults/school code 419 tests 198 statements 124 covered 99 coverage 79.8 declared 4 packages-passed 1
-total code 181315 tests 234133 statements 63595 covered 45302 coverage 71.2 declared 6499 packages-passed 127 packages 147
-sha256 29ae6cb7c92210d944fad8af56dd8727fb5456e9ef960cf5c212d5c22048acf8
+total code 181315 tests 234133 statements 63595 covered 45375 coverage 71.3 declared 6499 packages-passed 127 packages 147
+sha256 515279b36cead03a9ea78a09812e083807d89496b11c99c9280d2113c5aeeca2
 
 unhashed
 timing bdo (sealed)
-timing door (sealed)
-timing door/audition (sealed)
-timing door/beatsanalysis (sealed)
+timing door 21.045s
+timing door/audition 1.603s
+timing door/beatsanalysis 0.194s
 timing door/capricalookbook (sealed)
-timing door/catalogue (sealed)
-timing door/census (sealed)
-timing door/cmd/slayer (sealed)
+timing door/catalogue 167.369s
+timing door/census 0.698s
+timing door/cmd/slayer 19.101s
 timing door/contrib/nvim (sealed)
-timing door/demo (sealed)
+timing door/demo 0.630s
 timing door/dispatch (sealed)
-timing door/scenecomplexity (sealed)
-timing door/systemanchor (sealed)
-timing door/weatherlandmarks (sealed)
+timing door/scenecomplexity 9.853s
+timing door/systemanchor 0.701s
+timing door/weatherlandmarks 0.743s
 timing fermat (sealed)
 timing gpu (sealed)
 timing hud (sealed)
 timing improv/cascades/figure (sealed)
 timing improv/cascades/flatland (sealed)
-timing improv/cloudsea 0.999s
-timing improv/cloudsea/shorts 0.887s
-timing improv/cmd/caprica-place 2.980s
+timing improv/cloudsea (sealed)
+timing improv/cloudsea/shorts (sealed)
+timing improv/cmd/caprica-place (sealed)
 timing improv/cmd/cavitation (sealed)
-timing improv/cmd/cavitation-clip 0.825s
-timing improv/cmd/coastcams 1.577s
-timing improv/cmd/house 4.275s
-timing improv/cmd/island 1.756s
-timing improv/cmd/moonrise 5.491s
-timing improv/cmd/orbital 5.548s
-timing improv/cmd/ring 6.041s
-timing improv/cmd/searching 3.409s
-timing improv/cmd/weather 11.371s
-timing improv/host 0.173s
-timing improv/magnetar 2.215s
+timing improv/cmd/cavitation-clip (sealed)
+timing improv/cmd/coastcams (sealed)
+timing improv/cmd/house (sealed)
+timing improv/cmd/island (sealed)
+timing improv/cmd/moonrise (sealed)
+timing improv/cmd/orbital (sealed)
+timing improv/cmd/ring (sealed)
+timing improv/cmd/searching (sealed)
+timing improv/cmd/weather (sealed)
+timing improv/host (sealed)
+timing improv/magnetar (sealed)
 timing improv/moonlake/cueshow (sealed)
-timing improv/moonlake/explain 0.212s
-timing improv/moonlake/explainer 0.444s
+timing improv/moonlake/explain (sealed)
+timing improv/moonlake/explainer (sealed)
 timing improv/moonlake/lightshow (sealed)
-timing improv/moonlake/metronome 0.199s
+timing improv/moonlake/metronome (sealed)
 timing improv/moonlake/mirrorlake (sealed)
-timing improv/moonlake/mistlake 0.275s
-timing improv/moonlake/passes 2.586s
+timing improv/moonlake/mistlake (sealed)
+timing improv/moonlake/passes (sealed)
 timing improv/moonlake/rig (sealed)
-timing improv/moonlake/seamatte 0.229s
+timing improv/moonlake/seamatte (sealed)
 timing improv/moonlake/seawater (sealed)
 timing improv/moonlake/show (sealed)
-timing improv/moonlake/slate 0.203s
-timing improv/moonlake/untraced 4.396s
-timing improv/moonlake/walkthrough 1.189s
-timing improv/pan/cmd/pan 4.686s
-timing improv/quasar/compose 1.119s
+timing improv/moonlake/slate (sealed)
+timing improv/moonlake/untraced (sealed)
+timing improv/moonlake/walkthrough (sealed)
+timing improv/pan/cmd/pan (sealed)
+timing improv/quasar/compose (sealed)
 timing improv/quasar/diagram (sealed)
 timing improv/quasar/facts (sealed)
-timing improv/quasar/hosted 0.845s
+timing improv/quasar/hosted (sealed)
 timing improv/quasar/ladder (sealed)
 timing improv/quasar/photonring (sealed)
 timing improv/quasar/rings (sealed)
-timing improv/quasar/ringshots 4.408s
-timing improv/searching 6.309s
+timing improv/quasar/ringshots (sealed)
+timing improv/searching (sealed)
 timing improv/visualizer (sealed)
-timing improv/walk 1.968s
+timing improv/walk (sealed)
 timing interfaces/file (sealed)
 timing interfaces/gif (sealed)
 timing interfaces/learn (sealed)

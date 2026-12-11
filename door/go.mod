@@ -6,14 +6,14 @@ require (
 	github.com/janearc/celestial v0.0.13
 	github.com/janearc/libtheme-css v0.4.6
 	github.com/janearc/puzzlemouth v0.1.7
-	github.com/slayer-engine/assets/icons v0.0.0-20261211103007-6af0e8367c36
+	github.com/slayer-engine/assets/icons v0.2.0
 	github.com/slayer-engine/assets/oakland v0.2.0
 	github.com/slayer-engine/manufactory v0.2.0
 	github.com/slayer-engine/ninjafilm v0.2.0
 	github.com/slayer-engine/scrith v0.2.0
-	github.com/slayer-engine/slayer v0.0.0-20261211180004-ad59f2642c4f
-	github.com/slayer-engine/slayer/improv v0.0.0-20261211161313-d3084414c9d1
-	github.com/slayer-engine/slayer/sets v0.0.0-20261211161313-d3084414c9d1
+	github.com/slayer-engine/slayer v0.2.0
+	github.com/slayer-engine/slayer/improv v0.2.0
+	github.com/slayer-engine/slayer/sets v0.2.0
 	github.com/slayer-engine/typography v0.2.0
 	go.etcd.io/bbolt v1.5.0
 	go.uber.org/mock v0.6.0
