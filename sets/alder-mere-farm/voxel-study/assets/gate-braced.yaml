@@ -1,0 +1,6 @@
+# Full-width rectangular diagonal in gate-local coordinates.
+dims: [84,19,45]
+surface-tolerance: 0
+palette: {1: [151,91,52]}
+ops:
+  - fill: {convex: {min: [10.5, 4.1, 7], max: [75.1, 7.7, 35], planes: [[-0.387, 0, 1, 6.26], [0.387, 0, -1, -2.35]]}, paint: 1}

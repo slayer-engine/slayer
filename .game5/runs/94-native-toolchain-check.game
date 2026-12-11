@@ -1,0 +1,1 @@
+native-toolchain-check . :: ruby contrib/local-model/native-toolchain/check.rb

@@ -1,0 +1,282 @@
+fingerprint 2
+commit 880f5d6353a462cd4d98d27dd66d6e1fbbab577d
+tree 45eaeabdb5c8e77d31555e4e98892e26fe42c837
+dirty false
+package bdo code 199 tests 452 statements 48 covered 43 coverage 89.6 declared 16 packages-passed 1
+package door code 11310 tests 12924 statements 3842 covered 2779 coverage 72.3 declared 359 packages-passed 1
+package door/audition code 1104 tests 926 statements 294 covered 175 coverage 59.5 declared 34 packages-passed 1
+package door/beatsanalysis code 136 tests 26 statements 64 covered 7 coverage 10.9 declared 1 packages-passed 1
+package door/capricalookbook code 154 tests 134 statements 62 covered 50 coverage 80.6 declared 3 packages-passed 1
+package door/catalogue code 4382 tests 5963 statements 1673 covered 1552 coverage 92.8 declared 183 packages-passed 1
+package door/census code 730 tests 1121 statements 324 covered 267 coverage 82.4 declared 21 packages-passed 1
+package door/cmd/slayer code 444 tests 805 statements 150 covered 13 coverage 8.7 declared 21 packages-passed 1
+package door/contrib/local-model/gadget-transfer/readscene code 63 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package door/contrib/nvim code 16 tests 40 statements 1 covered 1 coverage 100.0 declared 2 packages-passed 1
+package door/contrib/stem-performance code 618 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package door/demo code 441 tests 46 statements 172 covered 28 coverage 16.3 declared 3 packages-passed 1
+package door/dispatch code 1380 tests 1006 statements 414 covered 399 coverage 96.4 declared 48 packages-passed 1
+package door/mocks code 121 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package door/scenecomplexity code 387 tests 288 statements 141 covered 122 coverage 86.5 declared 10 packages-passed 1
+package door/systemanchor code 109 tests 41 statements 41 covered 36 coverage 87.8 declared 2 packages-passed 1
+package door/weatherlandmarks code 173 tests 63 statements 111 covered 33 coverage 29.7 declared 2 packages-passed 1
+package fermat code 281 tests 234 statements 99 covered 35 coverage 35.4 declared 6 packages-passed 1
+package gpu code 13025 tests 25921 statements 4486 covered 2253 coverage 50.2 declared 604 packages-passed 1
+package hud code 824 tests 1529 statements 243 covered 240 coverage 98.8 declared 50 packages-passed 1
+package hud/mocks code 56 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package improv/cascades/figure code 425 tests 304 statements 146 covered 128 coverage 87.7 declared 12 packages-passed 1
+package improv/cascades/flatland code 543 tests 385 statements 206 covered 205 coverage 99.5 declared 20 packages-passed 1
+package improv/cloudsea code 0 tests 80 statements 0 covered 0 coverage 100.0 declared 2 packages-passed 1
+package improv/cloudsea/shorts code 141 tests 260 statements 60 covered 30 coverage 50.0 declared 6 packages-passed 1
+package improv/cmd/caprica-place code 1519 tests 299 statements 619 covered 370 coverage 59.8 declared 6 packages-passed 1
+package improv/cmd/cavitation code 240 tests 104 statements 78 covered 62 coverage 79.5 declared 6 packages-passed 1
+package improv/cmd/cavitation-clip code 424 tests 488 statements 209 covered 164 coverage 78.5 declared 15 packages-passed 1
+package improv/cmd/coastcams code 207 tests 195 statements 62 covered 57 coverage 91.9 declared 5 packages-passed 1
+package improv/cmd/hillside code 81 tests 87 statements 10 covered 0 coverage 0.0 declared 2 packages-passed 0
+package improv/cmd/house code 178 tests 361 statements 72 covered 23 coverage 31.9 declared 7 packages-passed 1
+package improv/cmd/island code 3291 tests 3906 statements 1491 covered 1210 coverage 81.2 declared 131 packages-passed 1
+package improv/cmd/moonrise code 194 tests 247 statements 70 covered 46 coverage 65.7 declared 7 packages-passed 1
+package improv/cmd/orbital code 422 tests 1694 statements 139 covered 75 coverage 54.0 declared 35 packages-passed 1
+package improv/cmd/ring code 143 tests 150 statements 67 covered 19 coverage 28.4 declared 4 packages-passed 1
+package improv/cmd/searching code 1448 tests 1375 statements 712 covered 376 coverage 52.8 declared 44 packages-passed 1
+package improv/cmd/voxel-face-study code 357 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package improv/cmd/weather code 133 tests 208 statements 54 covered 50 coverage 92.6 declared 5 packages-passed 1
+package improv/host code 649 tests 355 statements 201 covered 22 coverage 10.9 declared 14 packages-passed 1
+package improv/magnetar code 295 tests 574 statements 109 covered 97 coverage 89.0 declared 15 packages-passed 1
+package improv/moonlake/cueshow code 78 tests 201 statements 28 covered 21 coverage 75.0 declared 5 packages-passed 1
+package improv/moonlake/explain code 995 tests 544 statements 321 covered 306 coverage 95.3 declared 19 packages-passed 1
+package improv/moonlake/explainer code 380 tests 566 statements 157 covered 57 coverage 36.3 declared 16 packages-passed 1
+package improv/moonlake/lightshow code 1852 tests 1958 statements 859 covered 853 coverage 99.3 declared 58 packages-passed 1
+package improv/moonlake/metronome code 247 tests 432 statements 104 covered 100 coverage 96.2 declared 12 packages-passed 1
+package improv/moonlake/mirrorlake code 136 tests 86 statements 72 covered 28 coverage 38.9 declared 5 packages-passed 1
+package improv/moonlake/mistlake code 120 tests 191 statements 49 covered 43 coverage 87.8 declared 3 packages-passed 1
+package improv/moonlake/passes code 307 tests 203 statements 34 covered 34 coverage 100.0 declared 4 packages-passed 1
+package improv/moonlake/pfmstat code 73 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package improv/moonlake/rig code 541 tests 309 statements 106 covered 106 coverage 100.0 declared 14 packages-passed 1
+package improv/moonlake/scalepfm code 78 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package improv/moonlake/seamatte code 78 tests 173 statements 31 covered 31 coverage 100.0 declared 3 packages-passed 1
+package improv/moonlake/seawater code 306 tests 216 statements 126 covered 96 coverage 76.2 declared 10 packages-passed 1
+package improv/moonlake/show code 1276 tests 926 statements 429 covered 429 coverage 100.0 declared 34 packages-passed 1
+package improv/moonlake/slate code 171 tests 239 statements 71 covered 48 coverage 67.6 declared 10 packages-passed 1
+package improv/moonlake/untraced code 1837 tests 1621 statements 699 covered 620 coverage 88.7 declared 48 packages-passed 1
+package improv/moonlake/walkthrough code 158 tests 363 statements 73 covered 49 coverage 67.1 declared 8 packages-passed 1
+package improv/pan code 619 tests 399 statements 213 covered 0 coverage 0.0 declared 12 packages-passed 0
+package improv/pan/cmd/pan code 87 tests 159 statements 23 covered 19 coverage 82.6 declared 3 packages-passed 1
+package improv/quasar/compose code 164 tests 225 statements 72 covered 50 coverage 69.4 declared 8 packages-passed 1
+package improv/quasar/diagram code 229 tests 124 statements 64 covered 64 coverage 100.0 declared 4 packages-passed 1
+package improv/quasar/facts code 248 tests 138 statements 48 covered 48 coverage 100.0 declared 11 packages-passed 1
+package improv/quasar/hosted code 197 tests 266 statements 68 covered 62 coverage 91.2 declared 7 packages-passed 1
+package improv/quasar/ladder code 113 tests 105 statements 25 covered 25 coverage 100.0 declared 5 packages-passed 1
+package improv/quasar/photonring code 10 tests 179 statements 0 covered 0 coverage 100.0 declared 2 packages-passed 1
+package improv/quasar/rings code 515 tests 295 statements 132 covered 131 coverage 99.2 declared 20 packages-passed 1
+package improv/quasar/ringshots code 378 tests 220 statements 134 covered 102 coverage 76.1 declared 13 packages-passed 1
+package improv/searching code 7020 tests 3938 statements 3516 covered 1650 coverage 46.9 declared 119 packages-passed 1
+package improv/visualizer code 818 tests 152 statements 293 covered 250 coverage 85.3 declared 8 packages-passed 1
+package improv/walk code 2299 tests 1170 statements 787 covered 707 coverage 89.8 declared 24 packages-passed 1
+package interfaces/file code 135 tests 361 statements 53 covered 53 coverage 100.0 declared 12 packages-passed 1
+package interfaces/gif code 300 tests 91 statements 132 covered 110 coverage 83.3 declared 2 packages-passed 1
+package interfaces/learn code 23 tests 81 statements 3 covered 3 coverage 100.0 declared 4 packages-passed 1
+package interfaces/movie code 1709 tests 1693 statements 500 covered 259 coverage 51.8 declared 62 packages-passed 1
+package interfaces/multicam code 209 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package interfaces/sheet code 109 tests 237 statements 27 covered 27 coverage 100.0 declared 11 packages-passed 1
+package interfaces/terminal code 1094 tests 2539 statements 346 covered 340 coverage 98.3 declared 74 packages-passed 1
+package interfaces/terminal/mocks code 109 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package internal/commandtest code 25 tests 36 statements 9 covered 9 coverage 100.0 declared 1 packages-passed 1
+package job code 3423 tests 6338 statements 1105 covered 1059 coverage 95.8 declared 145 packages-passed 1
+package raw code 146 tests 178 statements 67 covered 63 coverage 94.0 declared 8 packages-passed 1
+package render/beamstep code 267 tests 605 statements 98 covered 92 coverage 93.9 declared 24 packages-passed 1
+package render/carry code 64 tests 244 statements 22 covered 22 coverage 100.0 declared 8 packages-passed 1
+package render/cells code 137 tests 427 statements 26 covered 21 coverage 80.8 declared 10 packages-passed 1
+package render/cells/mocks code 52 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package render/colour code 165 tests 1590 statements 17 covered 17 coverage 100.0 declared 44 packages-passed 1
+package render/compare code 116 tests 63 statements 45 covered 45 coverage 100.0 declared 4 packages-passed 1
+package render/emptyspace code 448 tests 478 statements 183 covered 179 coverage 97.8 declared 15 packages-passed 1
+package render/finish code 912 tests 1691 statements 310 covered 281 coverage 90.6 declared 53 packages-passed 1
+package render/finish/mocks code 182 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package render/live code 2050 tests 2887 statements 662 covered 619 coverage 93.5 declared 89 packages-passed 1
+package render/painting code 705 tests 381 statements 333 covered 307 coverage 92.2 declared 10 packages-passed 1
+package render/progress code 406 tests 546 statements 96 covered 96 coverage 100.0 declared 27 packages-passed 1
+package render/regioncompare code 955 tests 1016 statements 463 covered 129 coverage 27.9 declared 39 packages-passed 1
+package render/regioninput code 202 tests 126 statements 113 covered 90 coverage 79.6 declared 5 packages-passed 1
+package render/regionjudge code 109 tests 184 statements 47 covered 47 coverage 100.0 declared 9 packages-passed 1
+package render/regionmanifest code 83 tests 96 statements 21 covered 20 coverage 95.2 declared 3 packages-passed 1
+package render/regionref code 124 tests 97 statements 65 covered 55 coverage 84.6 declared 4 packages-passed 1
+package render/regionset code 109 tests 106 statements 40 covered 39 coverage 97.5 declared 4 packages-passed 1
+package render/shortcut code 475 tests 1427 statements 171 covered 171 coverage 100.0 declared 42 packages-passed 1
+package render/smokecache code 490 tests 674 statements 203 covered 179 coverage 88.2 declared 20 packages-passed 1
+package render/smokejudge code 769 tests 791 statements 265 covered 0 coverage 0.0 declared 24 packages-passed 0
+package render/tiles code 116 tests 185 statements 52 covered 52 coverage 100.0 declared 6 packages-passed 1
+package render/workload code 932 tests 748 statements 344 covered 300 coverage 87.2 declared 21 packages-passed 1
+package scene/bay code 814 tests 52 statements 312 covered 200 coverage 64.1 declared 2 packages-passed 1
+package scene/beachsurvey code 201 tests 194 statements 80 covered 43 coverage 53.8 declared 7 packages-passed 1
+package scene/bodies code 3271 tests 4488 statements 984 covered 782 coverage 79.5 declared 118 packages-passed 1
+package scene/bodies/template code 1122 tests 2055 statements 325 covered 259 coverage 79.7 declared 57 packages-passed 1
+package scene/city code 367 tests 93 statements 179 covered 141 coverage 78.8 declared 3 packages-passed 1
+package scene/daylight code 68 tests 67 statements 24 covered 22 coverage 91.7 declared 3 packages-passed 1
+package scene/frame code 285 tests 419 statements 108 covered 106 coverage 98.1 declared 20 packages-passed 1
+package scene/generate code 2139 tests 1333 statements 538 covered 468 coverage 87.0 declared 56 packages-passed 1
+package scene/hanauma code 195 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package scene/honopu code 299 tests 78 statements 93 covered 43 coverage 46.2 declared 3 packages-passed 1
+package scene/internal/beams code 43 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package scene/island code 1085 tests 1856 statements 469 covered 425 coverage 90.6 declared 53 packages-passed 1
+package scene/named code 9741 tests 3988 statements 3662 covered 1682 coverage 45.9 declared 142 packages-passed 1
+package scene/pier code 198 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package scene/seaside code 285 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package scene/smoke code 3703 tests 5357 statements 892 covered 265 coverage 29.7 declared 70 packages-passed 1
+package scene/world code 2651 tests 3543 statements 797 covered 670 coverage 84.1 declared 109 packages-passed 1
+package section code 658 tests 2065 statements 198 covered 53 coverage 26.8 declared 46 packages-passed 1
+package session code 19251 tests 35404 statements 7356 covered 4201 coverage 57.1 declared 876 packages-passed 1
+package session/placement code 2757 tests 2354 statements 1210 covered 1035 coverage 85.5 declared 94 packages-passed 1
+package set code 18486 tests 20926 statements 5749 covered 4713 coverage 82.0 declared 642 packages-passed 1
+package sets code 10 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package sources code 1716 tests 2454 statements 585 covered 571 coverage 97.6 declared 79 packages-passed 1
+package stage code 1983 tests 2786 statements 817 covered 549 coverage 67.2 declared 68 packages-passed 1
+package take code 115 tests 722 statements 20 covered 20 coverage 100.0 declared 14 packages-passed 1
+package take/mocks code 55 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package tools/antiproof code 224 tests 369 statements 87 covered 78 coverage 89.7 declared 22 packages-passed 1
+package tools/antitests code 336 tests 300 statements 129 covered 128 coverage 99.2 declared 27 packages-passed 1
+package tools/breakdown code 194 tests 213 statements 65 covered 57 coverage 87.7 declared 13 packages-passed 1
+package trace code 13493 tests 25389 statements 5157 covered 4306 coverage 83.5 declared 708 packages-passed 1
+package trace/hand code 3155 tests 7582 statements 921 covered 887 coverage 96.3 declared 154 packages-passed 1
+package trace/internal/pigment code 1883 tests 1279 statements 334 covered 280 coverage 83.8 declared 33 packages-passed 1
+package trace/screen code 162 tests 777 statements 63 covered 63 coverage 100.0 declared 20 packages-passed 1
+package treebolt code 506 tests 355 statements 177 covered 150 coverage 84.7 declared 13 packages-passed 1
+package vaults code 472 tests 389 statements 159 covered 131 coverage 82.4 declared 8 packages-passed 1
+package vaults/authoring code 1794 tests 1281 statements 737 covered 595 coverage 80.7 declared 27 packages-passed 1
+package vaults/boltstore code 183 tests 169 statements 85 covered 68 coverage 80.0 declared 5 packages-passed 1
+package vaults/caprica code 1335 tests 1314 statements 671 covered 504 coverage 75.1 declared 29 packages-passed 1
+package vaults/gadget code 85 tests 76 statements 28 covered 21 coverage 75.0 declared 1 packages-passed 1
+package vaults/human code 111 tests 108 statements 30 covered 23 coverage 76.7 declared 1 packages-passed 1
+package vaults/inspect code 71 tests 54 statements 19 covered 16 coverage 84.2 declared 2 packages-passed 1
+package vaults/query code 271 tests 141 statements 77 covered 68 coverage 88.3 declared 4 packages-passed 1
+package vaults/school code 419 tests 198 statements 124 covered 99 coverage 79.8 declared 4 packages-passed 1
+total code 181315 tests 234133 statements 64083 covered 45302 coverage 70.7 declared 6499 packages-passed 127 packages 147
+sha256 b59920d89dfb1f94f5917431ca1eeaa02a7b1748c028a27090446dbfabc727fb
+
+unhashed
+timing bdo 5.153s
+timing door 21.565s
+timing door/audition 2.041s
+timing door/beatsanalysis 0.640s
+timing door/capricalookbook (cached)
+timing door/catalogue 167.932s
+timing door/census 1.123s
+timing door/cmd/slayer 19.929s
+timing door/contrib/nvim (cached)
+timing door/demo 0.649s
+timing door/dispatch 0.220s
+timing door/scenecomplexity 9.949s
+timing door/systemanchor 0.823s
+timing door/weatherlandmarks 0.736s
+timing fermat (cached)
+timing gpu (cached)
+timing hud (cached)
+timing improv/cascades/figure (cached)
+timing improv/cascades/flatland (cached)
+timing improv/cloudsea 2.766s
+timing improv/cloudsea/shorts 2.288s
+timing improv/cmd/caprica-place 4.277s
+timing improv/cmd/cavitation 1.787s
+timing improv/cmd/cavitation-clip 1.394s
+timing improv/cmd/coastcams 1.601s
+timing improv/cmd/house 4.330s
+timing improv/cmd/island 1.806s
+timing improv/cmd/moonrise 4.306s
+timing improv/cmd/orbital 4.526s
+timing improv/cmd/ring 4.786s
+timing improv/cmd/searching 3.251s
+timing improv/cmd/weather 10.619s
+timing improv/host 0.158s
+timing improv/magnetar 2.265s
+timing improv/moonlake/cueshow 0.149s
+timing improv/moonlake/explain 0.212s
+timing improv/moonlake/explainer 0.488s
+timing improv/moonlake/lightshow (cached)
+timing improv/moonlake/metronome 0.198s
+timing improv/moonlake/mirrorlake (cached)
+timing improv/moonlake/mistlake (cached)
+timing improv/moonlake/passes 2.635s
+timing improv/moonlake/rig (cached)
+timing improv/moonlake/seamatte (cached)
+timing improv/moonlake/seawater 0.157s
+timing improv/moonlake/show 0.140s
+timing improv/moonlake/slate 0.201s
+timing improv/moonlake/untraced 4.371s
+timing improv/moonlake/walkthrough 1.186s
+timing improv/pan/cmd/pan 4.600s
+timing improv/quasar/compose 1.125s
+timing improv/quasar/diagram (cached)
+timing improv/quasar/facts 0.168s
+timing improv/quasar/hosted 0.841s
+timing improv/quasar/ladder (cached)
+timing improv/quasar/photonring 1.043s
+timing improv/quasar/rings 2.227s
+timing improv/quasar/ringshots 4.403s
+timing improv/searching 6.318s
+timing improv/visualizer 0.218s
+timing improv/walk 1.978s
+timing interfaces/file (cached)
+timing interfaces/gif (cached)
+timing interfaces/learn (cached)
+timing interfaces/movie (cached)
+timing interfaces/sheet (cached)
+timing interfaces/terminal (cached)
+timing internal/commandtest (cached)
+timing job (cached)
+timing raw (cached)
+timing render/beamstep (cached)
+timing render/carry (cached)
+timing render/cells (cached)
+timing render/colour (cached)
+timing render/compare (cached)
+timing render/emptyspace (cached)
+timing render/finish (cached)
+timing render/live (cached)
+timing render/painting (cached)
+timing render/progress (cached)
+timing render/regioncompare 1.109s
+timing render/regioninput (cached)
+timing render/regionjudge (cached)
+timing render/regionmanifest (cached)
+timing render/regionref (cached)
+timing render/regionset (cached)
+timing render/shortcut (cached)
+timing render/smokecache (cached)
+timing render/tiles (cached)
+timing render/workload (cached)
+timing scene/bay (cached)
+timing scene/beachsurvey (cached)
+timing scene/bodies (cached)
+timing scene/bodies/template (cached)
+timing scene/city (cached)
+timing scene/daylight (cached)
+timing scene/frame (cached)
+timing scene/generate (cached)
+timing scene/honopu (cached)
+timing scene/island (cached)
+timing scene/named 16.275s
+timing scene/smoke (cached)
+timing scene/world (cached)
+timing section (cached)
+timing session 175.272s
+timing session/placement 4.909s
+timing set 25.598s
+timing sources 0.961s
+timing stage (cached)
+timing take (cached)
+timing tools/antiproof (cached)
+timing tools/antitests (cached)
+timing tools/breakdown (cached)
+timing trace (cached)
+timing trace/hand (cached)
+timing trace/internal/pigment (cached)
+timing trace/screen (cached)
+timing treebolt (cached)
+timing vaults (cached)
+timing vaults/authoring 0.204s
+timing vaults/boltstore (cached)
+timing vaults/caprica 1.723s
+timing vaults/gadget (cached)
+timing vaults/human (cached)
+timing vaults/inspect 1.152s
+timing vaults/query (cached)
+timing vaults/school (cached)

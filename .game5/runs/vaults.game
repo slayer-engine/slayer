@@ -1,0 +1,2 @@
+vaults . :: go -C door build -buildvcs=true -o ../bin/slayer ./cmd/slayer
+vaults . :: bin/slayer vaults

@@ -1,0 +1,5 @@
+# the demos, and the visual guide as a PDF: pandoc makes one HTML page
+# with doc/visualguide/print.css embedded, Prince sets it on Letter
+# pages. writes out/visualguide.pdf.
+demos . :: go -C door build -o ../bin/slayer ./cmd/slayer
+demos . :: bin/slayer demo list

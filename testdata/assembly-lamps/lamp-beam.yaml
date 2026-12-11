@@ -1,0 +1,17 @@
+# a study of assembly lamps: five Edison bulbs on short cords under an
+# oak beam between two posts. the bulbs are an ST64's size, 64 mm across
+# and 140 mm long, at 2200 kelvin and forty watts; the rest is picked.
+version: gadget-assembly/v1
+name: lamp-beam-study
+title: "Edison bulbs under a beam"
+sources: ["https://en.wikipedia.org/wiki/Edison_screw"]
+geometry-notes: "Two posts, a beam and five bulbs on cords, picked; each bulb an ST64, 64 mm across and 140 mm long, its neck up."
+parts:
+  - {id: post, at: [-1.2, 1.2, 0], repeat: {count: 2, step: [2.4, 0, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.12, 2.4, 0.12]}}
+  - {id: beam, at: [0, 2.46, 0], solid: {kind: box, finish: weathered-oak, size: [2.8, 0.12, 0.12]}}
+  - id: drop
+    at: [-0.8, 0, 0]
+    repeat: {count: 5, step: [0.4, 0, 0]}
+    parts:
+      - {id: cord, at: [0, 2.3, 0], rotate-deg: [90, 0, 0], solid: {kind: cylinder, finish: dark, radius: 0.003, length: 0.2}}
+      - {id: bulb, at: [0, 2.06, 0], rotate-deg: [-90, 0, 0], lamp: {kelvin: 2200, watts: 40}, solid: {kind: bulb, finish: brass, radius: 0.032, length: 0.14}}

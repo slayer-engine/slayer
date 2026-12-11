@@ -1,0 +1,66 @@
+# The swarm: a star wrapped in a dyson swarm of mirrored panels, each on its
+# own tilted orbit and facing in, inside a thin haze, so the star's light
+# comes out between the panels in shafts, as a pierced tin lantern throws
+# its pattern.
+#
+# The world's unit is the star's radius, so a radius of 1 is one star and
+# every length below is in that unit. The star is lit by its own surface,
+# 4800 K, so the set needs no sun and says light: none.
+#
+# The eye is 26 radii out, along the way (0, 4, 26) from the star, a little
+# above the swarm's plane. The numbers of its place are that way, made a
+# unit long and scaled to 26. The set's axes are east, north and up, and
+# the world's are east, up and minus north, so the eye's north is minus
+# its distance along the world's z.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: the swarm
+  seed: 1
+  setting: space
+  light: none
+  set:
+    things:
+      the lantern:
+        kind: lantern
+        seed: 1
+        place: {at: origin}
+        radius: {value: 1, unit: m}
+        # 4800 K, and 38 bright in the green at the star's own radius
+        surface: {kelvin: 4800, green: 38}
+        swarm:
+          orbits: 60
+          panels: 120
+          band-width: 0.4
+          turn: {value: 60, unit: s}
+  film:
+    width: 1600
+    height: 900
+    rays: 2
+    # the rays start on a regular grid, each at the middle of its own square
+    # of the pixel; a film that says no filter takes a tent
+    filter: grid
+    exposure: 1
+    wide: 45
+  cameras:
+    from above:
+      title: the swarm from 26 radii out, a little above its plane
+      location: {at: [0, -25.697664138916046, 3.9534867906024687]}
+      orientation: {look_at: [0, 0, 0]}
+  world:
+    unit: 1
+    sky:
+      stars: {seed: 7, share: 0, size: 0, bright: 0,
+        dark: {srgb_linear: [0.002, 0.002, 0.004]}}
+      source: eye
+    wisps:
+      haze:
+        # the haze the shafts show in: thin, ragged, scattering the star's
+        # light where no panel shades it, fourteen radii across
+        colour: {srgb_linear: [0.9, 0.82, 0.72]}
+        middle: [0, 0, 0]
+        radius: 14
+        thick: 0.05
+        seed: 3
+        scale: 2.5
+        amount: 0.45
+        source: eye

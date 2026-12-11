@@ -1,0 +1,66 @@
+{
+  "set_file": "working-system-populated-epoch.yaml",
+  "body": "caprica",
+  "city_kind": "city-clustered-10000",
+  "patch": {
+    "latitude_degrees": 0,
+    "longitude_degrees": 34.75,
+    "across": 21,
+    "down": 21,
+    "step_m": 2500,
+    "relief_amplitude_m": 2400
+  },
+  "search": {
+    "seed": 381726,
+    "requested": 1,
+    "candidates": 200,
+    "footprint_radius_cells": 0,
+    "sea_level_m": 0,
+    "minimum_freeboard_m": 20,
+    "maximum_slope": 0.12,
+    "minimum_separation_m": 7500,
+    "shore": {
+      "weight": 4,
+      "reach_m": 7000
+    },
+    "freshwater": {
+      "weight": 3,
+      "reach_m": 5000
+    },
+    "trade_access": {
+      "weight": 2,
+      "reach_m": 9000
+    },
+    "freshwater_points": [
+      {
+        "east_m": -8000,
+        "north_m": 6000
+      },
+      {
+        "east_m": 7500,
+        "north_m": 12000
+      }
+    ],
+    "trade_access_points": [
+      {
+        "east_m": -14000,
+        "north_m": -1000
+      },
+      {
+        "east_m": 12000,
+        "north_m": 7000
+      }
+    ],
+    "assigned": [
+      {
+        "name": "author-town",
+        "east_m": -7369,
+        "north_m": 69,
+        "elevation_m": 38.5
+      }
+    ]
+  },
+  "relief_trial": {
+    "preview_key": true
+  }
+}

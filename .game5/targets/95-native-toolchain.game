@@ -1,0 +1,1 @@
+native-mlx-toolchain . :: zsh contrib/local-model/native-toolchain/build.sh

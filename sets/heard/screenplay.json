@@ -1,0 +1,1959 @@
+{
+  "name": "heard. orbital city passage",
+  "music": "music.wav",
+  "score": "score.json",
+  "width": 480,
+  "height": 270,
+  "fps": 6,
+  "rays": 1,
+  "lock": "18.1",
+  "radio-one": "20.1",
+  "radio-two": "22.1",
+  "reveal": "24.1",
+  "coda-bars": 4,
+  "search-cut-bars": 2,
+  "beat-motion": [
+    1,
+    0.45,
+    0.18,
+    0.03
+  ],
+  "beat-two-accents": [],
+  "search-days": 1,
+  "shared-azimuth-deg": 0,
+  "shared-altitude-deg": 55,
+  "optical-diameter-metres": 38,
+  "optical-aperture-metres": 8,
+  "array-count": 12,
+  "exposure": 1.5,
+  "bloom": 0.22,
+  "full-cut": true,
+  "shots": [
+    {
+      "from": "1.1",
+      "until": "3.1",
+      "scene": "heard",
+      "caption": "Listening",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "listening",
+        "eye": [
+          0,
+          0,
+          10
+        ],
+        "end-eye": [
+          0,
+          0,
+          10
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 60,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "3.1",
+      "until": "5.1",
+      "scene": "heard",
+      "caption": "Two listeners",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "kecks",
+        "eye": [
+          90,
+          28,
+          -130
+        ],
+        "end-eye": [
+          86,
+          29,
+          -126
+        ],
+        "look": [
+          0,
+          16,
+          0
+        ],
+        "wide": 62,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"}
+      }
+    },
+    {
+      "from": "5.1",
+      "until": "6.1",
+      "scene": "heard",
+      "caption": "Somewhere else",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "rubin",
+        "eye": [
+          65,
+          20,
+          -65
+        ],
+        "end-eye": [
+          62,
+          21,
+          -62
+        ],
+        "look": [
+          22,
+          13,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "aim": [
+          4,
+          -4
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "6.1",
+      "until": "8.1",
+      "scene": "heard",
+      "caption": "Under Subaru",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "subaru",
+        "eye": [
+          10,
+          13,
+          0
+        ],
+        "end-eye": [
+          9,
+          16,
+          -1
+        ],
+        "look": [
+          0,
+          34,
+          -16
+        ],
+        "wide": 85,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": true,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"}
+      }
+    },
+    {
+      "from": "8.1",
+      "until": "10.1",
+      "scene": "heard",
+      "caption": "The large listener",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "elt",
+        "eye": [
+          -22,
+          52,
+          -22
+        ],
+        "end-eye": [
+          -20,
+          54,
+          -24
+        ],
+        "look": [
+          0,
+          48,
+          -6
+        ],
+        "wide": 90,
+        "exposure": 1.7,
+        "aim": [
+          -2,
+          2
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": true
+      }
+    },
+    {
+      "from": "10.1",
+      "until": "12.1",
+      "scene": "heard",
+      "caption": "What they are looking at",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "kecks",
+        "eye": [
+          65,
+          32,
+          135
+        ],
+        "end-eye": [
+          60,
+          35,
+          130
+        ],
+        "look": [
+          0,
+          42,
+          -80
+        ],
+        "wide": 75,
+        "exposure": 1.7,
+        "aim": [
+          6,
+          -6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          2,
+          7
+        ],
+        "interior": false,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"}
+      }
+    },
+    {
+      "from": "12.1",
+      "until": "13.1",
+      "scene": "heard",
+      "caption": "A city still awake",
+      "wide-degrees": 64,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "griffith",
+        "eye": [
+          -32,
+          44,
+          -150
+        ],
+        "end-eye": [
+          -22,
+          42,
+          -140
+        ],
+        "look": [
+          0,
+          5,
+          -6
+        ],
+        "wide": 64,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "13.1",
+      "until": "14.1",
+      "scene": "heard",
+      "caption": "Sunset",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "rubin",
+        "eye": [
+          70,
+          10,
+          125
+        ],
+        "end-eye": [
+          70,
+          10,
+          125
+        ],
+        "look": [
+          0,
+          9,
+          -70
+        ],
+        "wide": 68,
+        "exposure": 1.7,
+        "aim": [
+          0,
+          0
+        ],
+        "elevation": [
+          0,
+          0
+        ],
+        "sun": [
+          5,
+          -2
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "14.1",
+      "until": "15.1",
+      "scene": "heard",
+      "caption": "Dawn without relief",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "kecks",
+        "eye": [
+          90,
+          17,
+          150
+        ],
+        "end-eye": [
+          90,
+          17,
+          150
+        ],
+        "look": [
+          0,
+          8,
+          -130
+        ],
+        "wide": 70,
+        "exposure": 1.7,
+        "aim": [
+          0,
+          0
+        ],
+        "elevation": [
+          0,
+          0
+        ],
+        "sun": [
+          -2,
+          4
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"}
+      }
+    },
+    {
+      "from": "15.1",
+      "until": "16.1",
+      "scene": "heard",
+      "caption": "An unfinished search",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "rubin",
+        "eye": [
+          6,
+          20,
+          -6
+        ],
+        "end-eye": [
+          5.5,
+          20.5,
+          -6
+        ],
+        "look": [
+          0,
+          16,
+          0
+        ],
+        "wide": 85,
+        "exposure": 1.7,
+        "aim": [
+          -3,
+          3
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": true
+      }
+    },
+    {
+      "from": "16.1",
+      "until": "17.1",
+      "scene": "heard",
+      "caption": "An unfinished search",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "subaru",
+        "eye": [
+          -60,
+          20,
+          75
+        ],
+        "end-eye": [
+          -60,
+          20,
+          75
+        ],
+        "look": [
+          0,
+          24,
+          -10
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "aim": [
+          6,
+          -6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"}
+      }
+    },
+    {
+      "from": "17.1",
+      "until": "18.1",
+      "scene": "heard",
+      "caption": "The last decision",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "kecks",
+        "eye": [
+          95,
+          26,
+          -120
+        ],
+        "end-eye": [
+          95,
+          26,
+          -120
+        ],
+        "look": [
+          0,
+          17,
+          0
+        ],
+        "wide": 60,
+        "exposure": 1.7,
+        "aim": [
+          -4,
+          0
+        ],
+        "elevation": [
+          1,
+          0
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"}
+      }
+    },
+    {
+      "from": "18.1",
+      "until": "19.1",
+      "scene": "heard",
+      "caption": "They have found something",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "kecks",
+        "eye": [
+          100,
+          45,
+          210
+        ],
+        "end-eye": [
+          90,
+          44,
+          200
+        ],
+        "look": [
+          -30,
+          13,
+          0
+        ],
+        "wide": 68,
+        "exposure": 1.4,
+        "aim": [
+          180,
+          180
+        ],
+        "elevation": [
+          0,
+          0
+        ],
+        "sun": [
+          2.5,
+          1.5
+        ],
+        "sky-hours": [
+          4,
+          4.3
+        ],
+        "interior": false,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"}
+      }
+    },
+    {
+      "from": "19.1",
+      "until": "20.1",
+      "scene": "heard",
+      "caption": "They have found something",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "elt",
+        "eye": [
+          75,
+          32,
+          -116
+        ],
+        "end-eye": [
+          68,
+          35,
+          -110
+        ],
+        "look": [
+          0,
+          44,
+          -6
+        ],
+        "wide": 70,
+        "exposure": 1.7,
+        "aim": [
+          0,
+          0
+        ],
+        "elevation": [
+          0,
+          0
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "20.1",
+      "until": "22.1",
+      "scene": "heard",
+      "caption": "The first radio field",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "compact-radio",
+        "eye": [
+          55,
+          8,
+          -72
+        ],
+        "end-eye": [
+          55,
+          8,
+          -72
+        ],
+        "look": [
+          0,
+          10,
+          20
+        ],
+        "wide": 65,
+        "exposure": 1.5,
+        "aim": [
+          -50,
+          12
+        ],
+        "elevation": [
+          -25,
+          5
+        ],
+        "sun": [
+          -8,
+          -8
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "starlight": true
+      }
+    },
+    {
+      "from": "22.1",
+      "until": "23.1",
+      "scene": "heard",
+      "caption": "The second radio field",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "spread-radio",
+        "eye": [
+          -90,
+          10,
+          -115
+        ],
+        "end-eye": [
+          -90,
+          10,
+          -115
+        ],
+        "look": [
+          0,
+          10,
+          20
+        ],
+        "wide": 70,
+        "exposure": 1.5,
+        "aim": [
+          -50,
+          12
+        ],
+        "elevation": [
+          -25,
+          5
+        ],
+        "sun": [
+          -8,
+          -8
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "starlight": true
+      }
+    },
+    {
+      "from": "23.1",
+      "until": "24.1",
+      "scene": "heard",
+      "caption": "OWL: an instrument larger than the familiar world",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "owl",
+        "eye": [
+          290,
+          150,
+          -355
+        ],
+        "end-eye": [
+          265,
+          135,
+          -330
+        ],
+        "look": [
+          0,
+          38,
+          45
+        ],
+        "wide": 68,
+        "exposure": 2.0,
+        "aim": [
+          0,
+          0
+        ],
+        "elevation": [
+          0,
+          0
+        ],
+        "sun": [
+          -12,
+          -12
+        ],
+        "sky-hours": [
+          0,
+          0.1
+        ],
+        "starlight": true
+      }
+    },
+    {
+      "from": "24.1",
+      "until": "26.1",
+      "scene": "orbital",
+      "caption": "First answer: the orbital",
+      "with": {
+        "far": true,
+        "floor-hex-metres": 10,
+        "distance": 4400,
+        "gas": 0.06,
+        "glow": 0.04,
+        "neon": 0.15,
+        "argon": 0.35,
+        "still": false,
+        "surface-structures": 24,
+        "surface-landforms": 24,
+        "surface-style": "terraced-arcology"
+      },
+      "wide-degrees": 75,
+      "time-scale": 1,
+      "orbit-degrees": 0
+    },
+    {
+      "from": "26.1",
+      "until": "28.1",
+      "scene": "heard",
+      "caption": "Zappy speaks",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "zappy",
+        "eye": [
+          1,
+          2,
+          11
+        ],
+        "end-eye": [
+          1.3,
+          2,
+          10.5
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "28.1",
+      "until": "32.1",
+      "scene": "heard",
+      "caption": "The lantern",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "lantern",
+        "eye": [
+          1,
+          1,
+          10
+        ],
+        "end-eye": [
+          1.5,
+          1,
+          9.5
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "32.1",
+      "until": "36.1",
+      "scene": "heard",
+      "caption": "The small fold",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "fold",
+        "eye": [
+          0,
+          1,
+          10
+        ],
+        "end-eye": [
+          0,
+          1,
+          10
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "36.1",
+      "until": "40.1",
+      "scene": "heard",
+      "caption": "The shaped absence",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "occulter",
+        "eye": [
+          2.4,
+          1.1,
+          10
+        ],
+        "end-eye": [
+          2.6,
+          1.2,
+          10
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "40.1",
+      "until": "41.1",
+      "scene": "heard",
+      "caption": "A conversation",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "conversation",
+        "eye": [
+          0,
+          0,
+          16
+        ],
+        "end-eye": [
+          0,
+          0,
+          16
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "41.1",
+      "until": "44.1",
+      "scene": "orbital",
+      "caption": "The orbital: approach through daylight cities",
+      "with": {
+        "far": false,
+        "floor-hex-metres": 10,
+        "distance": 4400,
+        "gas": 0.06,
+        "glow": 0.04,
+        "neon": 0.15,
+        "argon": 0.35,
+        "still": false,
+        "day": "0s",
+        "surface-structures": 24,
+        "surface-landforms": 24,
+        "surface-style": "mixed",
+        "surface-tour": true,
+        "surface-district": 24,
+        "surface-tour-duration": "15s",
+        "zappy-flares": true,
+        "surface-night": false,
+        "surface-tour-offset": "0s",
+        "zappy-flare-offset": 0,
+        "surface-city": true,
+        "surface-relief": true
+      },
+      "wide-degrees": 65,
+      "time-scale": 1,
+      "orbit-degrees": 0
+    },
+    {
+      "from": "44.1",
+      "until": "44.2",
+      "scene": "heard",
+      "caption": "Separate, faster",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "zappy",
+        "eye": [
+          0,
+          0,
+          10
+        ],
+        "end-eye": [
+          0,
+          0,
+          10
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "44.2",
+      "until": "44.3",
+      "scene": "heard",
+      "caption": "Separate, faster",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "lantern",
+        "eye": [
+          0,
+          0,
+          10
+        ],
+        "end-eye": [
+          0,
+          0,
+          10
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "44.3",
+      "until": "44.4",
+      "scene": "heard",
+      "caption": "Separate, faster",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "fold",
+        "eye": [
+          0,
+          0,
+          10
+        ],
+        "end-eye": [
+          0,
+          0,
+          10
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "44.4",
+      "until": "45.1",
+      "scene": "heard",
+      "caption": "Separate, faster",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "occulter",
+        "eye": [
+          2.4,
+          1.1,
+          10
+        ],
+        "end-eye": [
+          2.6,
+          1.2,
+          10
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "45.1",
+      "until": "46.1",
+      "scene": "heard",
+      "caption": "Accumulating",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "accumulate",
+        "eye": [
+          0,
+          0,
+          16
+        ],
+        "end-eye": [
+          0,
+          0,
+          16
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "46.1",
+      "until": "47.1",
+      "scene": "heard",
+      "caption": "All four",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "together",
+        "eye": [
+          0,
+          0,
+          16
+        ],
+        "end-eye": [
+          1,
+          0.6,
+          15.5
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "47.1",
+      "until": "48.1",
+      "scene": "orbital",
+      "caption": "The orbital: cities and terrain in the dark",
+      "with": {
+        "far": false,
+        "floor-hex-metres": 10,
+        "distance": 4400,
+        "gas": 0.06,
+        "glow": 0.04,
+        "neon": 0.15,
+        "argon": 0.35,
+        "still": false,
+        "day": "0s",
+        "surface-structures": 24,
+        "surface-landforms": 24,
+        "surface-style": "mixed",
+        "surface-tour": true,
+        "surface-district": 24,
+        "surface-tour-duration": "15s",
+        "zappy-flares": true,
+        "surface-night": true,
+        "surface-tour-offset": "10.909090909s",
+        "zappy-flare-offset": 6.8,
+        "surface-city": true,
+        "surface-relief": true
+      },
+      "wide-degrees": 65,
+      "time-scale": 1,
+      "orbit-degrees": 0
+    },
+    {
+      "from": "48.1",
+      "until": "49.1",
+      "scene": "heard",
+      "caption": "The conversation stops",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "withdraw",
+        "eye": [
+          1,
+          0.6,
+          15.5
+        ],
+        "end-eye": [
+          1,
+          0.6,
+          15.5
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "49.1",
+      "until": "50.1",
+      "scene": "heard",
+      "caption": "The instruments above us",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "space",
+        "eye": [
+          7.590000000000001,
+          6.8999999999999995,
+          -19.55
+        ],
+        "end-eye": [
+          6.8999999999999995,
+          7.36,
+          -19.55
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 52,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "craft": "hubble"
+      }
+    },
+    {
+      "from": "50.1",
+      "until": "51.1",
+      "scene": "heard",
+      "caption": "The instruments above us",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "space",
+        "eye": [
+          10.56,
+          9.6,
+          -27.2
+        ],
+        "end-eye": [
+          9.6,
+          10.24,
+          -27.2
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 52,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "craft": "webb"
+      }
+    },
+    {
+      "from": "51.1",
+      "until": "52.1",
+      "scene": "heard",
+      "caption": "The instruments above us",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "space",
+        "eye": [
+          2.64,
+          2.4,
+          -6.8
+        ],
+        "end-eye": [
+          2.4,
+          2.56,
+          -6.8
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 52,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "craft": "spitzer"
+      }
+    },
+    {
+      "from": "52.1",
+      "until": "53.1",
+      "scene": "heard",
+      "caption": "Twilight radio: every dish turns",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "compact-radio",
+        "eye": [
+          55,
+          8,
+          -72
+        ],
+        "end-eye": [
+          55,
+          8,
+          -72
+        ],
+        "look": [
+          0,
+          10,
+          20
+        ],
+        "wide": 65,
+        "exposure": 1.5,
+        "aim": [
+          -50,
+          12
+        ],
+        "elevation": [
+          -25,
+          5
+        ],
+        "sun": [
+          -8,
+          -8
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "starlight": true
+      }
+    },
+    {
+      "from": "53.1",
+      "until": "68.1",
+      "scene": "heard",
+      "caption": "One retreat: nearby stars, galaxy, strands, opening",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "continuous-field",
+        "eye": [
+          0,
+          5,
+          62
+        ],
+        "end-eye": [
+          0,
+          5,
+          62
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "catalogue": {
+          "file": "catalogues/2026-11-14-gaia-previs/stars.json",
+          "sha256": "90d3dd2b55023d37942a8d7d6be4958890e3a4bf39a06c90da0d79ae902cbc4e",
+          "start": "53.1",
+          "end": "55.1",
+          "near-parsecs": 1,
+          "far-parsecs": 1500,
+          "eye-direction": [
+            0.5,
+            0.6,
+            1
+          ],
+          "wide-degrees": 64,
+          "point-radius-pixels": 0.65,
+          "home-radius-pixels": 2.5
+        }
+      }
+    },
+    {
+      "from": "68.1",
+      "until": "70.1",
+      "scene": "heard",
+      "caption": "House of suns: Earth receives the response",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "kecks",
+        "eye": [
+          65,
+          16,
+          -110
+        ],
+        "end-eye": [
+          65,
+          16,
+          -110
+        ],
+        "look": [
+          0,
+          48,
+          30
+        ],
+        "wide": 75,
+        "exposure": 1.4,
+        "aim": [
+          0,
+          0
+        ],
+        "elevation": [
+          0,
+          0
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "terrain": {"from": "noaa-crm-2023-hawaii-big-island"},
+        "burst": true,
+        "starlight": true
+      }
+    },
+    {
+      "from": "70.1",
+      "until": "71.1",
+      "scene": "heard",
+      "caption": "Everywhere above us",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "elt",
+        "eye": [
+          75,
+          32,
+          -116
+        ],
+        "end-eye": [
+          68,
+          35,
+          -110
+        ],
+        "look": [
+          0,
+          44,
+          -6
+        ],
+        "wide": 70,
+        "exposure": 1.4,
+        "aim": [
+          0,
+          0
+        ],
+        "elevation": [
+          0,
+          0
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false,
+        "burst": true,
+        "starlight": true
+      }
+    },
+    {
+      "from": "71.1",
+      "until": "73.1",
+      "scene": "heard",
+      "caption": "The lantern answers again",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "lantern",
+        "eye": [
+          1,
+          1,
+          10
+        ],
+        "end-eye": [
+          1.5,
+          1,
+          9.5
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "73.1",
+      "until": "75.1",
+      "scene": "heard",
+      "caption": "Zappy leads",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "zappy",
+        "eye": [
+          1,
+          2,
+          11
+        ],
+        "end-eye": [
+          1.3,
+          2,
+          10.5
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 55,
+        "exposure": 1.7,
+        "aim": [
+          -6,
+          6
+        ],
+        "elevation": [
+          -3,
+          2
+        ],
+        "sun": [
+          -15,
+          -15
+        ],
+        "sky-hours": [
+          0,
+          0.3
+        ],
+        "interior": false
+      }
+    },
+    {
+      "from": "75.1",
+      "until": "77.1",
+      "scene": "heard",
+      "caption": "Full of stars: through the opening",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "continuous-field",
+        "eye": [
+          0,
+          5,
+          62
+        ],
+        "end-eye": [
+          0,
+          5,
+          62
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.7,
+        "catalogue": {
+          "file": "catalogues/2026-11-14-gaia-previs/stars.json",
+          "sha256": "90d3dd2b55023d37942a8d7d6be4958890e3a4bf39a06c90da0d79ae902cbc4e",
+          "start": "53.1",
+          "end": "55.1",
+          "near-parsecs": 1,
+          "far-parsecs": 1500,
+          "eye-direction": [
+            0.5,
+            0.6,
+            1
+          ],
+          "wide-degrees": 64,
+          "point-radius-pixels": 0.65,
+          "home-radius-pixels": 2.5
+        },
+        "plunge": true
+      }
+    },
+    {
+      "from": "77.1",
+      "until": "end",
+      "scene": "heard",
+      "caption": "Thousands: binaries, satellites, hosts, and the held consequence",
+      "wide-degrees": 60,
+      "time-scale": 1,
+      "orbit-degrees": 0,
+      "stage": {
+        "kind": "multitude",
+        "eye": [
+          0,
+          0,
+          12
+        ],
+        "end-eye": [
+          0,
+          0,
+          12
+        ],
+        "look": [
+          0,
+          0,
+          0
+        ],
+        "wide": 65,
+        "exposure": 1.6
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# The spire beside the arched stack, carved into sea-spire-west.vox: a
+# needle of the same basalt, as the smaller of the Drangarnir is beside the
+# larger (described, not copied; sizes by eye). Two fifths of a metre a
+# cube: 18 m through at its foot, 62 m tall, tapering in lumps to a point
+# with a scrap of turf, leaning a little seaward.
+dims: [56, 56, 156]
+keep: grounded
+palette:
+  1: [74, 72, 70]
+  2: [58, 56, 55]
+  3: [96, 72, 62]
+  4: [30, 34, 28]
+  5: [78, 104, 52]
+ops:
+  - fill:
+      ellipsoid: {centre: [28, 28, 30], radii: [22, 21, 40]}
+      noise: {seed: 31, scale: 12, amount: 5, octaves: 5}
+      paint: 2
+  - fill:
+      ellipsoid: {centre: [27, 29, 80], radii: [16, 15, 36]}
+      noise: {seed: 32, scale: 10, amount: 5, octaves: 5}
+      paint: 2
+  - fill:
+      ellipsoid: {centre: [24, 30, 118], radii: [11, 10, 26]}
+      noise: {seed: 33, scale: 8, amount: 4, octaves: 4}
+      paint: 2
+  - fill:
+      ellipsoid: {centre: [21, 31, 142], radii: [6, 6, 13]}
+      noise: {seed: 34, scale: 5, amount: 2, octaves: 3}
+      paint: 5
+bands:
+  - {below: 7, paint: 4}
+  - {below: 31, paint: 1}
+  - {below: 32, paint: 3}
+  - {below: 58, paint: 2}
+  - {below: 59, paint: 3}
+  - {below: 84, paint: 1}
+  - {below: 85, paint: 3}
+  - {below: 105, paint: 2}
+  - {below: 106, paint: 3}
+  - {below: 124, paint: 1}
+  - {below: 125, paint: 3}
+  - {below: 140, paint: 2}

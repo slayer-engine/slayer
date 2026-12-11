@@ -1,0 +1,20 @@
+# Farm gate with a diagonal brace, hinges and two weathered posts.
+dims: [84,19,45]
+palette:
+  1: [151,91,52] # cedar
+  2: [192,132,77] # lightwood
+  3: [47,58,57] # iron
+ops:
+  - fill: {box: {min: [3,4,0], max: [8,10,42]}, paint: 1}
+  - fill: {box: {min: [3,4,41], max: [8,10,45]}, paint: 2}
+  - fill: {box: {min: [77,4,0], max: [82,10,42]}, paint: 1}
+  - fill: {box: {min: [77,4,41], max: [82,10,45]}, paint: 2}
+  - fill: {box: {min: [7,6,7], max: [78,9,10]}, paint: 2}
+  - fill: {box: {min: [7,6,15], max: [78,9,18]}, paint: 2}
+  - fill: {box: {min: [7,6,23], max: [78,9,26]}, paint: 2}
+  - fill: {box: {min: [7,6,31], max: [78,9,34]}, paint: 2}
+  - fill: {box: {min: [10,6,6], max: [13,10,35]}, paint: 1}
+  - fill: {box: {min: [73,6,6], max: [76,10,35]}, paint: 1}
+  - fill: {box: {min: [6,3,12], max: [13,7,14]}, paint: 3}
+  - fill: {box: {min: [6,3,29], max: [13,7,31]}, paint: 3}
+keep: grounded

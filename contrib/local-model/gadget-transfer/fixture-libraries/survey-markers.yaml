@@ -1,0 +1,10 @@
+version: gadget-library/v1
+templates:
+  survey-pin:
+    - {id: pad, at: [0, 0, -0.024], solid: {kind: cylinder, finish: casting, radius: 0.04, length: 0.016}}
+    - {id: stake, solid: {kind: cylinder, finish: brass, radius: 0.01, length: 0.08}}
+    - {id: marker, at: [0, 0, 0.044], cover: true, explode: [0, 0, 0.03], solid: {kind: cylinder, finish: paint, radius: 0.025, length: 0.015}}
+  sample-ring:
+    - {id: base, at: [0, 0, -0.02], solid: {kind: ring, finish: steel, radius: 0.045, bore: 0.023, length: 0.021}}
+    - {id: collar, at: [0, 0, 0.005], solid: {kind: ring, finish: brass, radius: 0.033, bore: 0.023, length: 0.027}}
+    - {id: cap, at: [0, 0, 0.026], cover: true, explode: [0, 0, 0.03], solid: {kind: ring, finish: casting, radius: 0.045, bore: 0.023, length: 0.016}}

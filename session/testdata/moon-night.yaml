@@ -1,0 +1,22 @@
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v1.json
+# a night lit by the full Moon alone, reduced: the light is the Moon, its disc
+# is visible, and the set names no Sun. the tests read the lighting and do
+# not draw it.
+scene:
+  name: a night beneath a low full Moon
+  seed: 11
+  light: moon
+  film: {width: 8, height: 8, rays: 1}
+  cameras:
+    view:
+      location: {at: [0, 0, 2]}
+      orientation: {look_at: [0, 1, 2]}
+  location:
+    lat: 19.413
+    lon: -155.25
+  timeofday: 2300
+  moon:
+    azimuth: 211.60750224624888
+    altitude: 12
+    disc: true
+    face: svs-moon-kit-color

@@ -1,0 +1,11 @@
+# heard, the orbital city passage: the v11 film, drawn from its screenplay
+# through the registered scene heard-film. the screenplay is beside this
+# file. heard-film opens the plan path from the folder slayer is run in,
+# not from this file's folder, so run this from the checkout root. see
+# ../README.md for what the screenplay reads from outside this folder.
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene:
+  named: heard-film
+  with:
+    plan: sets/heard/screenplay.json
+renderer: gpu

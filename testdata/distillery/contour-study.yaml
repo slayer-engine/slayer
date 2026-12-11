@@ -1,0 +1,59 @@
+# A contour map of the ground about the place, for laying out the arbor,
+# the fields and the buildings: the cover coloured by height in hard
+# bands, drawn straight down with the sun high. Not a picture to keep; a
+# measuring tool made of the set's own words. Bands above the sea: under
+# 10 m red, 10 to 25 orange, 25 to 50 yellow, 50 to 75 green, 75 to 100
+# teal, 100 to 150 blue, 150 to 200 violet, 200 to 300 grey, over 300
+# white. The window is the ground study's; its middle is the place.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: distillery contours
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-06-21"
+  timeofday: 1330
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    cover:
+      layers:
+        - {name: sea, reflectance: [0.02, 0.02, 0.05], source: "a key colour"}
+        - {name: under-10, reflectance: [0.5, 0.05, 0.03], height: {from: 0.5, blend: 0.01}, source: "a key colour"}
+        - {name: to-25, reflectance: [0.6, 0.25, 0.02], height: {from: 10, blend: 0.01}, source: "a key colour"}
+        - {name: to-50, reflectance: [0.6, 0.55, 0.03], height: {from: 25, blend: 0.01}, source: "a key colour"}
+        - {name: to-75, reflectance: [0.1, 0.45, 0.05], height: {from: 50, blend: 0.01}, source: "a key colour"}
+        - {name: to-100, reflectance: [0.03, 0.4, 0.35], height: {from: 75, blend: 0.01}, source: "a key colour"}
+        - {name: to-150, reflectance: [0.04, 0.12, 0.55], height: {from: 100, blend: 0.01}, source: "a key colour"}
+        - {name: to-200, reflectance: [0.35, 0.08, 0.5], height: {from: 150, blend: 0.01}, source: "a key colour"}
+        - {name: to-300, reflectance: [0.3, 0.3, 0.3], height: {from: 200, blend: 0.01}, source: "a key colour"}
+        - {name: over-300, reflectance: [0.8, 0.8, 0.8], height: {from: 300, blend: 0.01}, source: "a key colour"}
+  world:
+    unit: 1
+    boxes:
+      the place:
+        material: marker
+        middle: [1500, 1200, 400]
+        size: [12, 12, 800]
+        source: "a marker post at the place, 12 m square"
+    materials:
+      marker:
+        colour: {srgb_linear: [1, 0, 1]}
+        source: "a key colour"
+  film:
+    width: 600
+    height: 480
+    rays: 1
+    wide: 60
+  cameras:
+    plan:
+      title: "straight down from 2600 m over the place, north up: about 3000 m across"
+      location: {at: [1500, -1200, 2600]}
+      orientation: {look_at: [1500, -1199, 0]}

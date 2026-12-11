@@ -1,0 +1,283 @@
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Alder Mere Farm
+  seed: 782
+  light: sun
+  air: earth
+  location: {lat: 51.97, lon: -2.63}
+  date: "2026-09-03"
+  timeofday: 1615
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: alder-mere-dem
+    west: 0
+    north: 256
+    across: 336
+    down: 256
+    step: 2
+    made: {seed: 227}
+    reflectance: [0.103, 0.153, 0.065]
+  recipes:
+    oak: {plant: {family: seasonal,species: quercus-robur}, season: summer}
+    alder: {plant: {family: seasonal,species: alnus-glutinosa}, season: summer}
+    willow: {plant: {family: seasonal,species: salix-alba}, season: summer}
+    birch: {plant: {family: seasonal,species: betula-pendula}, season: autumn}
+    beech: {plant: {family: seasonal,species: fagus-sylvatica}, season: summer}
+    hazel: {plant: {family: seasonal,species: corylus-avellana}, season: summer}
+    pine: {plant: {family: conifer,species: pinus-sylvestris}}
+  set:
+    things:
+      yard-oak: {recipe: oak, complexity: levelled, east: 88, north: 73, seed: 657}
+      barn-beech: {recipe: beech, complexity: quick, east: 60, north: 65, seed: 410}
+      gate-birch: {recipe: birch, complexity: levelled, east: 100, north: 48, seed: 752}
+      pond-willow: {recipe: willow, complexity: levelled, east: 99, north: 118, seed: 874}
+      overhung-willow: {recipe: willow, complexity: quick, east: 161, north: 92, seed: 582}
+      pond-alder: {recipe: alder, complexity: levelled, east: 114, north: 86, seed: 119}
+      east-alder: {recipe: alder, complexity: quick, east: 176, north: 113, seed: 881}
+      roadhead-hazel: {recipe: hazel, complexity: quick, east: 75, north: 31, seed: 77}
+      north-oak: {recipe: oak, complexity: quick, east: 133, north: 154, seed: 541}
+      cellar-pine: {recipe: pine, complexity: quick, east: 70, north: 90, seed: 59}
+      west-birch: {recipe: birch, complexity: quick, east: 93, north: 103, seed: 88}
+      upper-beech: {recipe: beech, complexity: quick, east: 155, north: 152, seed: 328}
+    fields:
+      lakeside-maize:
+        crop: {species: zea-mays}
+        corners: [[111, 45], [143, 46], [149, 54], [148, 72], [133, 76], [112, 70]]
+        rows: {heading: {value: 22, unit: deg}, spacing: {value: 0.88, unit: m}}
+        spacing: {value: 0.29, unit: m}
+        near: {value: 7, unit: m}
+        far: {value: 72, unit: m}
+        seed: 408
+  ecosystems:
+    west-wood:
+      seed: 547
+      complexity: quick
+      cell: {value: 12, unit: m}
+      density: {value: 98, unit: ha^-1}
+      variety: 4
+      bounds: {west: 28, south: 98, east: 81, north: 172}
+      above: 11.2
+      mixture: {oak: 3, birch: 3, beech: 2, hazel: 1}
+    north-wood:
+      seed: 438
+      complexity: quick
+      cell: {value: 12, unit: m}
+      density: {value: 106, unit: ha^-1}
+      variety: 4
+      bounds: {west: 66, south: 153, east: 221, north: 190}
+      above: 12
+      mixture: {beech: 4, pine: 4, oak: 2, birch: 2}
+    east-wood:
+      seed: 114
+      complexity: quick
+      cell: {value: 12, unit: m}
+      density: {value: 107, unit: ha^-1}
+      variety: 4
+      bounds: {west: 178, south: 98, east: 228, north: 154}
+      above: 11.1
+      mixture: {alder: 4, birch: 3, oak: 2, pine: 1}
+    waterside-grove:
+      seed: 488
+      complexity: quick
+      cell: {value: 12, unit: m}
+      density: {value: 120, unit: ha^-1}
+      variety: 4
+      bounds: {west: 102, south: 132, east: 174, north: 151}
+      above: 10.9
+      mixture: {willow: 3, alder: 4, birch: 1}
+    yard-hedge:
+      seed: 520
+      complexity: quick
+      cell: {value: 12, unit: m}
+      density: {value: 190, unit: ha^-1}
+      variety: 4
+      bounds: {west: 55, south: 39, east: 68, north: 91}
+      above: 11
+      mixture: {hazel: 7, birch: 1}
+    field-hedge:
+      seed: 223
+      complexity: quick
+      cell: {value: 12, unit: m}
+      density: {value: 180, unit: ha^-1}
+      variety: 4
+      bounds: {west: 154, south: 45, east: 166, north: 87}
+      above: 11.4
+      mixture: {hazel: 7, alder: 1}
+    backridge-woods:
+      seed: 427
+      complexity: clumps
+      cell: {value: 16, unit: m}
+      density: {value: 87, unit: ha^-1}
+      variety: 3
+      bounds: {west: 42, south: 185, east: 291, north: 237}
+      above: 20
+      mixture: {pine: 5, beech: 3, oak: 2, birch: 1}
+  world:
+    unit: 1
+    materials:
+      farm-paint: {colour: {srgb_linear: [0.45, 0.41, 0.32]}, source: eye}
+      drive-gravel: {colour: {srgb_linear: [0.28, 0.23, 0.155]}, source: eye}
+      fine-gravel: {colour: {srgb_linear: [0.33, 0.285, 0.198]}, source: eye}
+      verge-grass: {colour: {srgb_linear: [0.18, 0.29, 0.07]}, source: eye}
+      lake-rush: {colour: {srgb_linear: [0.21, 0.31, 0.095]}, source: eye}
+      dry-grass: {colour: {srgb_linear: [0.42, 0.36, 0.15]}, source: eye}
+      lake-water:
+        colour: {srgb_linear: [0.018, 0.039, 0.034]}
+        clear: {through: 1, index: 1.333, gloss: 1, rank: 0}
+        source: "freshwater refractive index"
+    imports:
+      native-ground-verge:
+        file: assets/farm-verge.gltf
+        at: [0, 0, 0]
+        materials:
+          material/0/Gravel: drive-gravel
+          material/1/FineGravel: fine-gravel
+          material/2/Verge: verge-grass
+          material/3/Rush: lake-rush
+          material/4/DryGrass: dry-grass
+        source: "self-authored gravel and vegetation on the terrain samples"
+        license: CC0-1.0
+    ocean:
+      material: lake-water
+      middle: [137, 115, 10]
+      extent: {value: 96, unit: m}
+      samples: 769
+      sea:
+        wind: {value: 5.5, unit: m/s}
+        fetch: {value: 85, unit: m}
+        depth: {value: 4.1, unit: m}
+        toward: {value: 0.95, unit: rad}
+      seed: 429
+      time: {value: 3.0, unit: s}
+      source: "authored short-fetch lake ripples"
+    voxels:
+      red-barn:
+        spec: assets/red-barn.yaml
+        at: [81,61,18.182]
+        size: {value: 0.105, unit: m}
+        turn: {value: 0, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+      entrance-gate:
+        spec: assets/field-gate.yaml
+        at: [93,45,16.308]
+        size: {value: 0.04, unit: m}
+        turn: {value: 352, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+      yard-trough:
+        spec: assets/stock-trough.yaml
+        at: [91,58,15.345]
+        size: {value: 0.04, unit: m}
+        turn: {value: 90, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+      barn-tank:
+        spec: assets/water-tank.yaml
+        at: [75,55,16.024]
+        size: {value: 0.05, unit: m}
+        turn: {value: 0, unit: deg}
+        mesh: true
+        mesh-smoothing: 0.8
+        material: farm-paint
+        source: eye
+      windpump:
+        spec: assets/windpump.yaml
+        at: [101,65,18.203]
+        size: {value: 0.06, unit: m}
+        turn: {value: 15, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+      tool-shelter:
+        spec: assets/field-shelter.yaml
+        at: [95,70,16.619]
+        size: {value: 0.05, unit: m}
+        turn: {value: 350, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+      feed-bin:
+        spec: assets/feed-bin.yaml
+        at: [88,68,16.005]
+        size: {value: 0.04, unit: m}
+        turn: {value: 0, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+      hand-pump:
+        spec: assets/hand-pump.yaml
+        at: [88,54,15.399]
+        size: {value: 0.025, unit: m}
+        turn: {value: 10, unit: deg}
+        mesh: true
+        mesh-smoothing: 0.8
+        material: farm-paint
+        source: eye
+      apple-crate:
+        spec: assets/orchard-crate.yaml
+        at: [82,55,15.13]
+        size: {value: 0.02, unit: m}
+        turn: {value: 8, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+      hay-bale-01:
+        spec: assets/round-bale.yaml
+        at: [72,50,15.572]
+        size: {value: 0.04, unit: m}
+        turn: {value: 28, unit: deg}
+        mesh: true
+        mesh-smoothing: 0.65
+        material: farm-paint
+        source: eye
+      hay-bale-02:
+        spec: assets/round-bale.yaml
+        at: [69,53,15.594]
+        size: {value: 0.04, unit: m}
+        turn: {value: 37, unit: deg}
+        mesh: true
+        mesh-smoothing: 0.65
+        material: farm-paint
+        source: eye
+      hay-bale-03:
+        spec: assets/round-bale.yaml
+        at: [70,56,15.564]
+        size: {value: 0.04, unit: m}
+        turn: {value: 10, unit: deg}
+        mesh: true
+        mesh-smoothing: 0.65
+        material: farm-paint
+        source: eye
+      lake-table:
+        spec: assets/picnic-table.yaml
+        at: [104,91,12.232]
+        size: {value: 0.03, unit: m}
+        turn: {value: 16, unit: deg}
+        mesh: true
+        material: farm-paint
+        source: eye
+  film:
+    width: 1440
+    height: 1000
+    rays: 3
+    wide: 60
+    print: {knee: 0.5, top: 4, source: eye}
+  cameras:
+    overview:
+      title: From the south rise across the farm and mere
+      location: {at: [69,-246,36.196]}
+      orientation: {look_at: [118,-157,7.196]}
+    yard:
+      title: At the gate below the red barn
+      wide: 66
+      location: {at: [97,-217,11.858]}
+      orientation: {look_at: [88,-192,10.396]}
+    shore:
+      title: At the west bank looking across the mere
+      wide: 63
+      location: {at: [99,-168,11.793]}
+      orientation: {look_at: [141,-140,5.796]}

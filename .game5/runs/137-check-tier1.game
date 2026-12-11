@@ -1,0 +1,2 @@
+# Tier 1: fast non-draw unit test and static lint sweep across engine modules.
+check-tier1 . :: sh tools/check-tier1.sh

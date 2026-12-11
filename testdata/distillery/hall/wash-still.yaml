@@ -1,0 +1,88 @@
+# Metres. A wash still of the distillery's stillhouse: a copper pot still
+# as a Scotch or Irish-style house runs one, the first of a pair, which
+# takes the wash and makes low wines. The house runs two pairs. The still
+# stands on its own axis, z, in the group "still", which stands z up; its
+# lyne arm runs out along x to its condenser, and its manway door looks
+# out along +y.
+#
+# Every size is picked, not read: no source was read for this file, and
+# no still of this size was found in what could be read. The pot holds
+# about 5,000 litres to its neck (picked: the house's order of size; the
+# manufacture test turns its profile and measures it). It is the 12,300
+# litre still of 2 December made 0.74 times as large in every length, so
+# it keeps its shape; the rivets keep their size and close up, and the
+# bolts are a fifth smaller (picked) and fewer on the smaller door.
+#
+# The pot is an onion: below its belly a half ellipse, 1.147 m across its
+# radius and 0.74 m deep; above, a shoulder falling as half a cosine wave
+# over 1.48 m to the neck's 0.333 m. The neck tapers to 0.148 m over
+# 2.22 m and bends over into the lyne arm, a swan neck, which falls about
+# 1 in 3 to a shell-and-tube condenser 3.1 m tall. The pot stands on a
+# firing ring of dark steel, rivets along its belly seam, a bolted
+# manway door on its shoulder and a bolted flange where the neck meets it.
+#
+# The copper is measured copper (Johnson and Christy, 1972, by way of
+# the refractiveindex.info database): the fired pot and its rivets
+# dulled, everything above and beside it polished.
+version: gadget-assembly/v1
+name: distillery-wash-still
+title: "A wash still of the distillery"
+sources:
+  - "https://en.wikipedia.org/wiki/Pot_still"
+  - "https://en.wikipedia.org/wiki/Talisker_distillery"
+geometry-notes: "Picked, not read: an onion pot of 5,000 litres, 2.3 m across, on a dark steel firing ring 0.78 m high; a neck tapering from 0.333 to 0.148 m radius over 2.22 m; a swan-necked lyne arm 0.133 m in radius falling to a shell-and-tube condenser 0.333 m in radius and 3.1 m tall, 2.7 m off the still's axis. The condenser's water runs in low and out high through steel pipes."
+parts:
+  - id: still
+    # rotate-deg is [x, y, z]: about x by -90, so the still's z is up
+    rotate-deg: [-90, 0, 0]
+    parts:
+      # the firing ring, which the bowl of the pot sits down into: dark
+      # steel, as the bright steel drew near-white
+      - {id: firing-ring, solid: {kind: turned, finish: dark, profile: [[0, 0], [1.0, 0], [1.0, 0.777], [0, 0.777]]}}
+      # the pot: half an ellipse below its belly, half a cosine wave above
+      - id: pot
+        at: [0, 0, 0.444]
+        solid:
+          kind: turned
+          finish: dulled-copper
+          profile: [[0.000, 0.000], [0.199, 0.011], [0.392, 0.044], [0.574, 0.099], [0.737, 0.173], [0.878, 0.264], [0.993, 0.370], [1.078, 0.487], [1.129, 0.611], [1.147, 0.740], [1.127, 0.888], [1.069, 1.036], [0.979, 1.184], [0.866, 1.332], [0.740, 1.480], [0.614, 1.628], [0.501, 1.776], [0.411, 1.924], [0.353, 2.072], [0.333, 2.220], [0, 2.220]]
+      # a row of rivet heads along the belly seam, 8 cm apart (picked)
+      - {id: belly-rivet, at: [1.143, 0, 1.184], rotate-deg: [0, 90, 0], repeat: {count: 90, turn-deg: 4}, solid: {kind: dome, finish: dulled-copper, radius: 0.014, bore: 0.007, length: 0.01}}
+      # the manway on the shoulder, on the +y side, which the set turns
+      # north toward the house's door, square to the pot there: the
+      # profile at 1.11 m up the pot is 1.024 m out and slopes 31.3
+      # degrees, so the manway's z is turned 58.7 degrees out from up. A
+      # collar of the pot's copper stands out of the curve, sunk 0.12 m
+      # into it so no edge stands off it, and the bolted door sits on it.
+      - id: manway
+        at: [0, 1.024, 1.554]
+        rotate-deg: [-58.7, 0, 0]
+        parts:
+          - {id: collar, at: [0, 0, -0.04], solid: {kind: cylinder, finish: dulled-copper, radius: 0.15, length: 0.16}}
+          - {id: door, at: [0, 0, 0.055], solid: {kind: cylinder, finish: polished-copper, radius: 0.163, length: 0.03}}
+          - {id: bolt, at: [0.14, 0, 0.08], repeat: {count: 12, turn-deg: 30}, solid: {kind: cylinder, finish: brass, radius: 0.011, length: 0.025}}
+      # the flange where the neck is bolted to the pot
+      - {id: neck-flange, at: [0, 0, 2.664], solid: {kind: ring, finish: polished-copper, radius: 0.444, bore: 0.296, length: 0.044}}
+      - {id: flange-bolt, at: [0.392, 0, 2.694], repeat: {count: 24, turn-deg: 15}, solid: {kind: cylinder, finish: brass, radius: 0.012, length: 0.04}}
+      # the neck, tapering to the swan neck's bend
+      - {id: neck, at: [0, 0, 2.642], solid: {kind: turned, finish: polished-copper, profile: [[0, 0], [0.333, 0], [0.148, 2.22], [0, 2.22]]}}
+      # the lyne arm: up out of the neck, over the bend, down to the
+      # condenser's head
+      - id: lyne-arm
+        solid:
+          kind: tube
+          finish: polished-copper
+          radius: 0.133
+          path: [[0, 0, 4.662], [0, 0, 4.958], [0.148, 0, 5.165], [0.444, 0, 5.239], [0.888, 0, 5.106], [2.22, 0, 4.514], [2.59, 0, 4.403], [2.701, 0, 4.218], [2.701, 0, 4.033]]
+      # the shell-and-tube condenser: a shell, a domed head and foot, a
+      # flange at each end, a stand of dark steel and its water pipes
+      - id: condenser
+        at: [2.701, 0, 0]
+        parts:
+          - {id: shell, at: [0, 0, 2.294], solid: {kind: cylinder, finish: polished-copper, radius: 0.333, length: 3.108}}
+          - {id: head, at: [0, 0, 3.848], solid: {kind: dome, finish: polished-copper, radius: 0.333, bore: 0.318, length: 0.259}}
+          - {id: foot, at: [0, 0, 0.74], rotate-deg: [0, 180, 0], solid: {kind: dome, finish: polished-copper, radius: 0.333, bore: 0.318, length: 0.259}}
+          - {id: flange, at: [0, 0, 0.74], repeat: {count: 2, step: [0, 0, 3.108]}, solid: {kind: ring, finish: polished-copper, radius: 0.37, bore: 0.326, length: 0.044}}
+          - {id: stand, at: [0, 0, 0.244], solid: {kind: cylinder, finish: dark, radius: 0.148, length: 0.488}}
+          - {id: water-in, solid: {kind: tube, finish: steel, radius: 0.037, path: [[0, -0.222, 1.036], [0, -0.592, 1.036], [0, -0.666, 0.962], [0, -0.666, 0.0]]}}
+          - {id: water-out, solid: {kind: tube, finish: steel, radius: 0.037, path: [[0, 0.222, 3.626], [0, 0.592, 3.626], [0, 0.666, 3.552], [0, 0.666, 0.0]]}}

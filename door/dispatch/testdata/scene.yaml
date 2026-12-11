@@ -1,0 +1,27 @@
+# a ball and a box, small, for the dispatcher's tests: the shape of
+# contrib/local-model/scene.yaml with only what names an object.
+scene:
+  name: ball
+  film:
+    wide: 60
+  cameras:
+    front:
+      location:
+        at: [0, -10, 1]
+      orientation:
+        look_at: [0, 0, 1]
+  world:
+    sky:
+      horizon: {swatch: horizon}
+    materials:
+      clay:
+        colour: {swatch: clay}
+    spheres:
+      ball:
+        material: clay
+        middle: [0, 0, 1]
+        radius: 1
+  set:
+    assets:
+      house:
+        name: the box

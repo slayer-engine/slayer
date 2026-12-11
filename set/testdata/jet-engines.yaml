@@ -1,0 +1,118 @@
+# Five jet engine displays. Each uses the same datum for its installed views.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Jet engine assembly studies
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 960, height: 570, rays: 2, wide: 38, exposure: 1.2}
+  cameras:
+    f110-assembled:
+      title: GE F110 complete display
+      location: {at: [3.209, 7.812, 2.671]}
+      orientation: {look_at: [0, 0, 0.858]}
+    f110-exposed:
+      title: GE F110 installed core
+      location: {at: [26.279, 7.673, 2.718]}
+      orientation: {look_at: [24, 0, 0.858]}
+    f110-exploded:
+      title: GE F110 exploded core
+      location: {at: [50.093, 11.858, 3.276]}
+      orientation: {look_at: [48, 0, 0.858]}
+    yj93-assembled:
+      title: GE YJ93 complete display
+      location: {at: [75.899, 9.492, 2.954]}
+      orientation: {look_at: [72, 0, 0.75]}
+    yj93-exposed:
+      title: GE YJ93 installed core
+      location: {at: [98.769, 9.323, 3.01]}
+      orientation: {look_at: [96, 0, 0.75]}
+    yj93-exploded:
+      title: GE YJ93 exploded core
+      location: {at: [122.543, 14.408, 3.688]}
+      orientation: {look_at: [120, 0, 0.75]}
+    f119-assembled:
+      title: Pratt & Whitney F119 complete display
+      location: {at: [139.152, 8.064, 2.756]}
+      orientation: {look_at: [144, 0, 0.884]}
+    f119-exposed:
+      title: Pratt & Whitney F119 installed core
+      location: {at: [170.352, 7.92, 2.804]}
+      orientation: {look_at: [168, 0, 0.884]}
+    f119-exploded:
+      title: Pratt & Whitney F119 exploded core
+      location: {at: [194.16, 12.24, 3.38]}
+      orientation: {look_at: [192, 0, 0.884]}
+    xa102-assembled:
+      title: GE XA102 concept complete display
+      location: {at: [219.588, 8.736, 3.06]}
+      orientation: {look_at: [216, 0, 1.032]}
+    xa102-exposed:
+      title: GE XA102 concept installed core
+      location: {at: [242.548, 8.58, 3.112]}
+      orientation: {look_at: [240, 0, 1.032]}
+    xa102-exploded:
+      title: GE XA102 concept exploded core
+      location: {at: [266.34, 13.26, 3.736]}
+      orientation: {look_at: [264, 0, 1.032]}
+    f135-assembled:
+      title: Pratt & Whitney F135 CTOL complete display
+      location: {at: [291.83, 9.324, 3.143]}
+      orientation: {look_at: [288, 0, 0.978]}
+    f135-exposed:
+      title: Pratt & Whitney F135 CTOL installed core
+      location: {at: [314.72, 9.157, 3.198]}
+      orientation: {look_at: [312, 0, 0.978]}
+    f135-exploded:
+      title: Pratt & Whitney F135 CTOL exploded core
+      location: {at: [338.498, 14.152, 3.864]}
+      orientation: {look_at: [336, 0, 0.978]}
+  recipes:
+    f110-assembled: {jet-display: {kind: f110}}
+    f110-exposed: {jet-display: {kind: f110, component: exposed}}
+    f110-exploded: {jet-display: {kind: f110, component: exploded}}
+    yj93-assembled: {jet-display: {kind: yj93}}
+    yj93-exposed: {jet-display: {kind: yj93, component: exposed}}
+    yj93-exploded: {jet-display: {kind: yj93, component: exploded}}
+    f119-assembled: {jet-display: {kind: f119}}
+    f119-exposed: {jet-display: {kind: f119, component: exposed}}
+    f119-exploded: {jet-display: {kind: f119, component: exploded}}
+    xa102-assembled: {jet-display: {kind: xa102}}
+    xa102-exposed: {jet-display: {kind: xa102, component: exposed}}
+    xa102-exploded: {jet-display: {kind: xa102, component: exploded}}
+    f135-assembled: {jet-display: {kind: f135}}
+    f135-exposed: {jet-display: {kind: f135, component: exposed}}
+    f135-exploded: {jet-display: {kind: f135, component: exploded}}
+  set:
+    things:
+      f110-assembled: {recipe: f110-assembled, seed: 5, complexity: demo, east: 0, north: 0}
+      f110-exposed: {recipe: f110-exposed, seed: 5, complexity: demo, east: 24, north: 0}
+      f110-exploded: {recipe: f110-exploded, seed: 5, complexity: demo, east: 48, north: 0}
+      yj93-assembled: {recipe: yj93-assembled, seed: 5, complexity: demo, east: 72, north: 0}
+      yj93-exposed: {recipe: yj93-exposed, seed: 5, complexity: demo, east: 96, north: 0}
+      yj93-exploded: {recipe: yj93-exploded, seed: 5, complexity: demo, east: 120, north: 0}
+      f119-assembled: {recipe: f119-assembled, seed: 5, complexity: demo, east: 144, north: 0}
+      f119-exposed: {recipe: f119-exposed, seed: 5, complexity: demo, east: 168, north: 0}
+      f119-exploded: {recipe: f119-exploded, seed: 5, complexity: demo, east: 192, north: 0}
+      xa102-assembled: {recipe: xa102-assembled, seed: 5, complexity: demo, east: 216, north: 0}
+      xa102-exposed: {recipe: xa102-exposed, seed: 5, complexity: demo, east: 240, north: 0}
+      xa102-exploded: {recipe: xa102-exploded, seed: 5, complexity: demo, east: 264, north: 0}
+      f135-assembled: {recipe: f135-assembled, seed: 5, complexity: demo, east: 288, north: 0}
+      f135-exposed: {recipe: f135-exposed, seed: 5, complexity: demo, east: 312, north: 0}
+      f135-exploded: {recipe: f135-exploded, seed: 5, complexity: demo, east: 336, north: 0}
+  world:
+    unit: 1
+    suns:
+      key:
+        toward: [1.1, 1.6, 2.4]
+        colour: {srgb_linear: [1.8, 1.62, 1.46]}
+        source: eye
+      fill:
+        toward: [-1.2, 1.1, 1.35]
+        colour: {srgb_linear: [0.76, 0.87, 1.0]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.08, 0.094, 0.118]}
+      zenith: {srgb_linear: [0.08, 0.094, 0.118]}
+      ground: {srgb_linear: [0.08, 0.094, 0.118]}
+      source: eye

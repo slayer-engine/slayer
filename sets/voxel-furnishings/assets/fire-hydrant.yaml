@@ -1,0 +1,17 @@
+# Painted hydrant with two hose outlets, foot flange and bonnet.
+dims: [27,26,33]
+palette:
+  1: [55,65,69] # dark
+  2: [176,58,42] # red
+  3: [243,218,162] # cream
+ops:
+  - fill: {capsule: {from: [13,13,2], to: [13,13,4], radius: 9}, paint: 1}
+  - fill: {capsule: {from: [13,13,4], to: [13,13,25], radius: 6.5}, paint: 2}
+  - fill: {capsule: {from: [5,13,17], to: [21,13,17], radius: 4}, paint: 2}
+  - fill: {capsule: {from: [4,13,17], to: [5,13,17], radius: 4}, paint: 3}
+  - fill: {capsule: {from: [22,13,17], to: [23,13,17], radius: 4}, paint: 3}
+  - fill: {capsule: {from: [13,6,18], to: [13,9,18], radius: 5}, paint: 2}
+  - fill: {capsule: {from: [13,5,18], to: [13,6,18], radius: 4}, paint: 3}
+  - fill: {ellipsoid: {centre: [13,13,25], radii: [7.5,7.5,5]}, paint: 2}
+  - fill: {box: {min: [11,11,28], max: [15,15,33]}, paint: 3}
+keep: grounded

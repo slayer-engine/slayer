@@ -1,0 +1,21 @@
+# Sidewalk utility cabinet with recessed vents and latch.
+dims: [32,22,42]
+palette:
+  1: [55,65,69] # dark
+  2: [94,119,99] # sage
+  3: [142,157,154] # zinc
+  4: [31,107,104] # teal
+ops:
+  - fill: {box: {min: [1,1,0], max: [31,21,3]}, paint: 1}
+  - fill: {box: {min: [3,3,3], max: [29,19,39]}, paint: 2}
+  - fill: {box: {min: [2,2,39], max: [30,20,41]}, paint: 3}
+  - fill: {box: {min: [5,2,6], max: [27,4,37]}, paint: 4}
+  - fill: {box: {min: [5,1,6], max: [6,3,35]}, paint: 1}
+  - fill: {box: {min: [8,1,24], max: [24,3,25]}, paint: 1}
+  - fill: {box: {min: [8,1,26], max: [24,3,27]}, paint: 1}
+  - fill: {box: {min: [8,1,28], max: [24,3,29]}, paint: 1}
+  - fill: {box: {min: [8,1,30], max: [24,3,31]}, paint: 1}
+  - fill: {box: {min: [8,1,32], max: [24,3,33]}, paint: 1}
+  - fill: {box: {min: [8,1,34], max: [24,3,35]}, paint: 1}
+  - fill: {box: {min: [22,1,13], max: [25,4,16]}, paint: 3}
+keep: grounded

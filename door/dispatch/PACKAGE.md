@@ -1,0 +1,16 @@
+# dispatch
+
+rg search terms: dispatch, dispatcher, which model answers, complexity estimate, score, tier, small middle large, escalation, escalate, never down, outcome, resolver refused, assess refused, edit mismatch, dispatch-check, dispatch-tier, dispatch-log, decisions.jsonl, words.yaml, camera or film, object move, compose, back-reference, local model, crush provider
+
+**What it is.** Picks which local model answers a request, by a mechanical count and no model. From the request text and the scene it counts the kind of action asked for (film, camera, object-move, compose, or unknown), the numbers named, the distinct directions named, the scene objects referred to (by identifier or name), and whether it refers back to an earlier request. `Score` adds them by the weights in `words.yaml`. `Choose` takes the wanted tier: the one whose band holds the score, then the first at or above it that may take the kind, else the top tier. `Answer` is the wanted tier if it has a model, else the next above that has one (the default middle tier has none, so its requests go to large). `Next` gives the next tier up that has a model after a failed outcome (resolver refused, assess refused, edit mismatch), none for a success and none from the top; it never goes down. The log line names both the tier wanted and the tier that answered.
+
+**Not yet tested on real requests.** The compose kind and the back-reference count have only been run on hand-made fixture requests. The measurement so far covers camera, film and object-move requests from the local model's fixture set only, which is not
+part of this repository.
+
+**How the kind is decided.** `words.yaml` lists words and phrases for each kind. The kind with the most distinct entries found in the request wins; a tie goes to the more complex kind, and no entry found is unknown, which goes to the top tier. The same file lists the directions, number words, back-reference words, articles and the scene sections that hold no objects. It is read and checked by pzm's yamlfile; a malformed file is refused whole.
+
+**Tiers and log.** The tiers are `dispatch-tier NAME` blocks in slayer's settings (`slayerconfig`): `model PROVIDER ID` (a crush provider and model id), `from SCORE` and `kinds ...`. A tier covers scores from its `from` up to the next tier's. A tier with no `model` line has no model and is skipped upward. With none declared there are three: small (ollama qwen3:0.6b; camera, film), middle (no model; object-move), large (crush provider bonsai, Ternary-Bonsai-27B-Abliterated-LowDeg-Q2_0.gguf; compose). Each decision and each outcome is one JSON line appended to `dispatch-log` in the settings, or `dispatch/decisions.jsonl` under SLAYER_CACHE.
+
+**Where it sits.** Imports scrith's `slayerconfig` and `diskcache`. `door` imports it for the `slayer dispatch-check` verb, which runs a cases file (a JSON array or lines: `eval.json`, `confirm.json`, the output of `object-edits/generate.rb`, or `testdata/`) through the dispatcher and writes nothing. Nothing calls a model; rash is the intended caller.
+
+**Start reading at.** `dispatch.go` for the types, `features.go` and `score.go` for the counts, `tiers.go` for the choice, `escalate.go`, then `check.go`.

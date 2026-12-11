@@ -1,0 +1,12 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {smoke: 1}
+renderer: cpu
+film: {width: 160, height: 90, rays: 1}
+fps: 6
+duration: {value: 3, unit: s}
+sound:
+  tune: ../../../../scrith/music/cheeptune/examples/sunrun.json
+  voicing: "@leap-dmg"
+outputs:
+  frames: ../../../out/first-film
+  movie: ../../../out/first-film.mp4

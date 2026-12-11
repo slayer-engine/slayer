@@ -1,0 +1,1 @@
+voxel-face-study improv :: go build -o ../bin/voxel-face-study ./cmd/voxel-face-study

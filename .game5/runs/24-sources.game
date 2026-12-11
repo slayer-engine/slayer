@@ -1,0 +1,3 @@
+# the citation shelf: fetch it, check it, verify every number against it.
+sources . :: go -C door build -o ../bin/slayer ./cmd/slayer
+sources . :: bin/slayer sources --help

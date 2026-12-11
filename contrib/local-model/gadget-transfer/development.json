@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gearbox-reduction",
+    "family": "planetary-gearbox",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "turns": [
+      {"request":"Use the exploded view recipe for the reduction exhibit.", "target":{"thing":"reduction","field":"recipe","op":"set","value":"separated"}},
+      {"request":"Move that same reduction exhibit 0.125 world units east from its current position.", "target":{"thing":"reduction","field":"east","op":"add","value":0.125}},
+      {"request":"What does 'exploded view' mean in a technical illustration?", "target":{}}
+    ]
+  },
+  {
+    "id": "gearbox-separated",
+    "family": "planetary-gearbox",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "turns": [
+      {"request":"Show the cutaway on the exhibit named separated.", "target":{"thing":"separated","field":"recipe","op":"set","value":"reduction"}},
+      {"request":"Slide separated 0.08 world units to the south, keeping its east position.", "target":{"thing":"separated","field":"north","op":"add","value":-0.08}},
+      {"request":"How does a cross-section differ from a silhouette?", "target":{}}
+    ]
+  },
+  {
+    "id": "nissan-turbo-inline",
+    "family": "inline-piston",
+    "source": "session/testdata/propulsion/nissan-l28et.yaml",
+    "turns": [
+      {"request":"Put the cutaway recipe on the exhibit named assembled.", "target":{"thing":"assembled","field":"recipe","op":"set","value":"cutaway"}},
+      {"request":"Shift the assembled exhibit east by 0.2 world units.", "target":{"thing":"assembled","field":"east","op":"add","value":0.2}},
+      {"request":"What does the word assembled mean in a museum label?", "target":{}}
+    ]
+  },
+  {
+    "id": "nissan-inline",
+    "family": "inline-piston",
+    "source": "set/testdata/propulsion/nissan-l28e.yaml",
+    "turns": [
+      {"request":"Use the assembled recipe for the exhibit named cutaway.", "target":{"thing":"cutaway","field":"recipe","op":"set","value":"assembled"}},
+      {"request":"For cutaway, set the north coordinate to 0.15 world units absolute.", "target":{"thing":"cutaway","field":"north","op":"set","value":0.15}},
+      {"request":"Where does the term cutaway come from in illustration?", "target":{}}
+    ]
+  }
+]

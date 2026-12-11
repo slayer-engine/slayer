@@ -1,0 +1,130 @@
+# Inside the stillhouse, lit through its glass, on midsummer's day at
+# 22:00, the sun low in the north-west. A study: the ground, the sea and
+# the stillhouse are distillery.yaml's, cut to what the room needs;
+# the camera is its from-the-east-end. glass-light-september.yaml is the
+# same room on the equinox, and says what is left out.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: the stillhouse lit through its glass, 21 June at 22:00
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-06-21"
+  timeofday: 2200
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  recipes:
+    stillhouse terrace: {gadget-assembly: {file: stillhouse-terrace.yaml, component: assembled}}
+    stillhouse glass: {gadget-assembly: {file: stillhouse-glass.yaml, component: assembled}}
+    wash still: {gadget-assembly: {file: wash-still.yaml, component: assembled}}
+    spirit still: {gadget-assembly: {file: spirit-still.yaml, component: assembled}}
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+      building:
+        colour: {srgb_linear: [0.2, 0.2, 0.2]}
+        source: "a stand-in: every cube's colour is its paint"
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+    voxels:
+      the stillhouse:
+        file: assets/stillhouse.vox
+        at: [1775, 1340, 225.0]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        smooth: [2]
+        source: "carved from assets/stillhouse.yaml; ground under its walls 213.5 to 218.0 m (measured), floor at 218.5 m, box 16 m tall"
+  set:
+    things:
+      the stillhouse's terrace:
+        recipe: stillhouse terrace
+        seed: 1
+        heading: {value: 103, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.3, unit: m}
+      the stillhouse's glass:
+        recipe: stillhouse glass
+        seed: 1
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 225.0, unit: m}
+      the wash still:
+        recipe: wash still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1772.631, unit: m}
+          north: {value: 1336.852, unit: m}
+          up: {value: 218.5, unit: m}
+      the spirit still:
+        recipe: spirit still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1774.251, unit: m}
+          north: {value: 1343.868, unit: m}
+          up: {value: 218.5, unit: m}
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 75
+  cameras:
+    from-the-east-end:
+      title: "inside the stillhouse, eye height, 0.3 m off its east wall, looking west between the stills at the glazed windows of its west wall"
+      wide: 75
+      location: {at: [1778.800, -1060.877, 220.15]}
+      orientation: {look_at: [1770.908, -1059.055, 221.5]}

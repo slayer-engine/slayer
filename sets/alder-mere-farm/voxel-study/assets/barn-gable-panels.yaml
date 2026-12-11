@@ -1,0 +1,9 @@
+# Gable infill follows the two roof slopes.
+dims: [116, 76, 29]
+surface-tolerance: 0
+palette: {1: [129, 51, 37]}
+ops:
+  - fill: {convex: {min: [4.8, 4.0, 0.2], max: [58.02, 8.1, 27.2], planes: [[-0.422413793, 0, 1, 2.2]]}, paint: 1}
+  - fill: {convex: {min: [57.98, 4.0, 0.2], max: [111.2, 8.1, 27.2], planes: [[0.422413793, 0, 1, 51.2]]}, paint: 1}
+  - fill: {convex: {min: [4.8, 69.0, 0.2], max: [58.02, 72.6, 27.2], planes: [[-0.422413793, 0, 1, 2.2]]}, paint: 1}
+  - fill: {convex: {min: [57.98, 69.0, 0.2], max: [111.2, 72.6, 27.2], planes: [[0.422413793, 0, 1, 51.2]]}, paint: 1}

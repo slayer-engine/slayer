@@ -1,0 +1,2 @@
+catalogue-census . :: go -C door build -o ../bin/slayer ./cmd/slayer
+catalogue-census . :: bin/slayer catalogue census

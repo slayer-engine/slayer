@@ -1,0 +1,54 @@
+[
+  {
+    "id":"matched-short",
+    "request":"Create the assembly called twin-sample as a cutaway. The two sealed-filter instances are named cap and cup. Put cap at [0,0,0.18], cup at [0,0,-0.18].",
+    "target":{"name":"twin-sample","view":"cutaway","parts":[{"id":"cap","template":"sealed-filter","at":[0,0,0.18]},{"id":"cup","template":"sealed-filter","at":[0,0,-0.18]}]}
+  },
+  {
+    "id":"gears-vertical",
+    "request":"Show an exploded composition named short-and-tall. Place planetary-stage as low at [0,0,-0.22] and planetary-stage as high at [0,0,0.22].",
+    "target":{"name":"short-and-tall","view":"exploded","parts":[{"id":"low","template":"planetary-stage","at":[0,0,-0.22]},{"id":"high","template":"planetary-stage","at":[0,0,0.22]}]}
+  },
+  {
+    "id":"backwards-order",
+    "request":"For the assembled demonstration named rear-bench, fit the rear part sealed-filter at x -0.125, y 0, z 0.07, and the front part planetary-stage at x 0.23, y 0.02, z 0.",
+    "target":{"name":"rear-bench","view":"assembled","parts":[{"id":"rear","template":"sealed-filter","at":[-0.125,0,0.07]},{"id":"front","template":"planetary-stage","at":[0.23,0.02,0]}]}
+  },
+  {
+    "id":"numeral-labels",
+    "request":"In cutoff-shelf use a cutaway. Add surface-condenser as rack-27 at [0.28,-0.07,0], and sealed-filter as rack-29 at [-0.24,0.09,0.08].",
+    "target":{"name":"cutoff-shelf","view":"cutaway","parts":[{"id":"rack-27","template":"surface-condenser","at":[0.28,-0.07,0]},{"id":"rack-29","template":"sealed-filter","at":[-0.24,0.09,0.08]}]}
+  },
+  {
+    "id":"cooling-offset",
+    "request":"Make cooling-wall an assembled display. Use surface-condenser as left at x minus 0.4, y zero, z 0.06, and sealed-filter as right at x 0.35, y 0.02, z minus 0.09.",
+    "target":{"name":"cooling-wall","view":"assembled","parts":[{"id":"left","template":"surface-condenser","at":[-0.4,0,0.06]},{"id":"right","template":"sealed-filter","at":[0.35,0.02,-0.09]}]}
+  },
+  {
+    "id":"two-motifs",
+    "request":"The exploded exhibit repeat-motif should have the planetary-stage specimen tag a at [0.375,0,0.025] and the sealed-filter specimen tag b at [-0.225,0,-0.075].",
+    "target":{"name":"repeat-motif","view":"exploded","parts":[{"id":"a","template":"planetary-stage","at":[0.375,0,0.025]},{"id":"b","template":"sealed-filter","at":[-0.225,0,-0.075]}]}
+  },
+  {
+    "id":"precise-suffix",
+    "request":"As a cutaway, build a setup named exact-frame. Include the template sealed-filter twice, with part IDs low-a at [0,-0.165,0.033] and low-b at [0,0.165,-0.044].",
+    "target":{"name":"exact-frame","view":"cutaway","parts":[{"id":"low-a","template":"sealed-filter","at":[0,-0.165,0.033]},{"id":"low-b","template":"sealed-filter","at":[0,0.165,-0.044]}]}
+  },
+  {
+    "id":"strict-map",
+    "request":"Use assembled view for fixture-map. At [0,0,0] put planetary-stage under the ID origin. At [0,0.37,0.125] put surface-condenser under the ID offset.",
+    "target":{"name":"fixture-map","view":"assembled","parts":[{"id":"origin","template":"planetary-stage","at":[0,0,0]},{"id":"offset","template":"surface-condenser","at":[0,0.37,0.125]}]}
+  },
+  {
+    "id":"differing-labels",
+    "request":"Make an exploded display with ID three-axis. Name a sealed-filter component small at [-0.18,0.115,0.04]. Name the surface-condenser component big at [0.45,-0.04,0.01].",
+    "target":{"name":"three-axis","view":"exploded","parts":[{"id":"small","template":"sealed-filter","at":[-0.18,0.115,0.04]},{"id":"big","template":"surface-condenser","at":[0.45,-0.04,0.01]}]}
+  },
+  {
+    "id":"crossed-pos",
+    "request":"Create the cutaway crossing-board. Put planetary-stage at [0.15,-0.09,0.04] and label it card-left. Put another at [-0.24,0.06,-0.11] and label it card-right.",
+    "target":{"name":"crossing-board","view":"cutaway","parts":[{"id":"card-left","template":"planetary-stage","at":[0.15,-0.09,0.04]},{"id":"card-right","template":"planetary-stage","at":[-0.24,0.06,-0.11]}]}
+  },
+  {"id":"exhibit-text-question","request":"What is the difference between a gallery title and a caption?","target":{}},
+  {"id":"component-word-question","request":"Why might a textbook use the term section when discussing a display?","target":{}}
+]

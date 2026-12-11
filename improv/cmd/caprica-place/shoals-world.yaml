@@ -1,0 +1,39 @@
+  world:
+    unit: 1
+    materials:
+      water:
+        colour: {srgb_linear: [0.012, 0.07, 0.09]}
+        clear: {through: 1, index: 1.333, gloss: 1, rank: 0}
+        source: "authored water colour"
+      sediment:
+        colour: {srgb_linear: [0.16, 0.28, 0.27]}
+        source: "authored seabed colour"
+    boxes:
+      seabed:
+        material: sediment
+        middle: [0, 0, -10]
+        size: [72, 72, 0.3]
+        source: "authored flat trial bed"
+    ocean:
+      material: water
+      middle: [0, 0, 0]
+      extent: {value: 64, unit: m}
+      samples: 129
+      sea:
+        wind: {value: 3, unit: m/s}
+        fetch: {value: 200000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 1.5708, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "authored wave conditions"
+    sky:
+      horizon: {srgb_linear: [0.22, 0.55, 0.68]}
+      zenith: {srgb_linear: [0.09, 0.30, 0.53]}
+      ground: {srgb_linear: [0.04, 0.17, 0.23]}
+      source: "authored local colours"
+    suns:
+      shoal-key:
+        toward: [-2, -4, 7]
+        colour: {srgb_linear: [2, 2.6, 3]}
+        source: "authored local illumination"

@@ -1,0 +1,3 @@
+# the catalogue of every kind slayer makes, its book and its numbers.
+catalogue-list . :: go -C door build -o ../bin/slayer ./cmd/slayer
+catalogue-list . :: bin/slayer catalogue list

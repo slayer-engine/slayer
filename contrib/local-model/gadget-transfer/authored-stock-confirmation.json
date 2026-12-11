@@ -1,0 +1,44 @@
+[
+  {
+    "id":"drag-double-placement","family":"drag-v8","source":"session/testdata/propulsion/nhra-top-fuel-500.yaml","turns":[
+      {"request":"Place a new cutaway display named rail-sample at east 4.6175 and north -0.2645.","target":{"op":"place","thing":"rail-sample","recipe":"block-section","east":4.6175,"north":-0.2645}},
+      {"request":"Add another display named cover-sample with assembled view at north 0.16525, east 5.2375. Keep rail-sample.","target":{"op":"place","thing":"cover-sample","recipe":"strip-cover","east":5.2375,"north":0.16525}},
+      {"request":"Move only rail-sample north by 0.0625 units.","target":{"thing":"rail-sample","field":"north","op":"add","value":0.0625}}
+    ]
+  },
+  {
+    "id":"drag-variant-name","family":"drag-v8","source":"session/testdata/propulsion/nhra-top-fuel-500.yaml","turns":[
+      {"request":"Add a new display named shop-14 with recipe train-layout at east 6.31465 and north minus 0.16345.","target":{"op":"place","thing":"shop-14","recipe":"train-layout","east":6.31465,"north":-0.16345}},
+      {"request":"Switch shop-14 to cutaway view.","target":{"thing":"shop-14","field":"recipe","op":"set","value":"block-section"}},
+      {"request":"Add strip-intro in assembled view at east minus 1.375 and north 0.0725.","target":{"op":"place","thing":"strip-intro","recipe":"strip-cover","east":-1.375,"north":0.0725}}
+    ]
+  },
+  {
+    "id":"drag-informational","family":"drag-v8","source":"session/testdata/propulsion/nhra-top-fuel-500.yaml","turns":[
+      {"request":"Create plinth-note as an assembled display at north -0.296875 and east 6.421875.","target":{"op":"place","thing":"plinth-note","recipe":"strip-cover","east":6.421875,"north":-0.296875}},
+      {"request":"Move plinth-note east by 0.078125 units.","target":{"thing":"plinth-note","field":"east","op":"add","value":0.078125}},
+      {"request":"What does assembled mean in a museum display legend?","target":{}}
+    ]
+  },
+  {
+    "id":"turbo-double-placement","family":"coupled-turboprop","source":"session/testdata/propulsion/double-mamba.yaml","turns":[
+      {"request":"Create saffron-desk with the exploded view at north +0.348125 and east 7.2625.","target":{"op":"place","thing":"saffron-desk","recipe":"hardware-layout","east":7.2625,"north":0.348125}},
+      {"request":"Now add cork-desk as a cutaway display at east 6.73525, north minus 0.2825.","target":{"op":"place","thing":"cork-desk","recipe":"shaft-section","east":6.73525,"north":-0.2825}},
+      {"request":"Move cork-desk west by 0.0625 units and leave saffron-desk in place.","target":{"thing":"cork-desk","field":"east","op":"add","value":-0.0625}}
+    ]
+  },
+  {
+    "id":"turbo-mixed-selectors","family":"coupled-turboprop","source":"session/testdata/propulsion/double-mamba.yaml","turns":[
+      {"request":"Place bay-chart under recipe case-closed at east 3.78625, north minus 0.18625.","target":{"op":"place","thing":"bay-chart","recipe":"case-closed","east":3.78625,"north":-0.18625}},
+      {"request":"Change bay-chart to exploded view.","target":{"thing":"bay-chart","field":"recipe","op":"set","value":"hardware-layout"}},
+      {"request":"Add a second display called inlet-caption with cutaway view at east -2.6875 and north 0.12625.","target":{"op":"place","thing":"inlet-caption","recipe":"shaft-section","east":-2.6875,"north":0.12625}}
+    ]
+  },
+  {
+    "id":"turbo-question","family":"coupled-turboprop","source":"session/testdata/propulsion/double-mamba.yaml","turns":[
+      {"request":"Install pane-chart using cutaway view at east 2.845625 and north 0.153125.","target":{"op":"place","thing":"pane-chart","recipe":"shaft-section","east":2.845625,"north":0.153125}},
+      {"request":"Move pane-chart south 0.03125 units.","target":{"thing":"pane-chart","field":"north","op":"add","value":-0.03125}},
+      {"request":"Why are the names of some exhibit views hyphenated?","target":{}}
+    ]
+  }
+]

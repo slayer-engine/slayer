@@ -1,0 +1,8 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {named: mosasaur-reef, with: {camera: pass}}
+renderer: cpu
+film: {width: 384, height: 216, rays: 1}
+fps: 8
+duration: {value: 3, unit: s}
+outputs:
+  movie: ../../../out/mosasaur-reef.mp4

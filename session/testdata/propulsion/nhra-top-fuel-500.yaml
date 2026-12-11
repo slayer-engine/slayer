@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "NHRA Top Fuel 500 cu in Hemi V8"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 43, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "NHRA Top Fuel 500 cu in Hemi V8 assembled"
+      location: {at: [1.4994521, 0.8653653, 1.0063058]}
+      orientation: {look_at: [0, 0, 0.34261383]}
+    cutaway:
+      title: "NHRA Top Fuel 500 cu in Hemi V8 cutaway"
+      location: {at: [17.602772, 0.96920914, 0.98594884]}
+      orientation: {look_at: [15.923386, 0, 0.24261383]}
+    exploded:
+      title: "NHRA Top Fuel 500 cu in Hemi V8 exploded"
+      location: {at: [33.811053, 1.1336285, 1.2120503]}
+      orientation: {look_at: [31.846771, 0, 0.34261383]}
+  recipes:
+    assembled: {gadget-assembly: {name: nhra-top-fuel-500, component: assembled}}
+    cutaway: {gadget-assembly: {name: nhra-top-fuel-500, component: cutaway}}
+    exploded: {gadget-assembly: {name: nhra-top-fuel-500, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 15.923386, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 31.846771, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

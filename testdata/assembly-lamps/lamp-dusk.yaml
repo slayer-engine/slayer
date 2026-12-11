@@ -1,0 +1,48 @@
+# a study of assembly lamps at dusk: five Edison bulbs under an oak beam
+# on the autumn equinox in groningen, seen from the south at eye height.
+# picked: the place, the day, the time and the camera; the bulbs are
+# lamp-beam.yaml's.
+#
+# at 19:52 the sun's middle is 3.0 degrees under the horizon, as slayer's
+# sun works it from the place, day and time; the set test holds it to 2
+# to 4 under.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: bulbs under a beam at dusk
+  seed: 1
+  light: sun
+  air: earth
+  groundless-air:
+    coordinate-origin: earth-mean-radius
+    reference-altitude: {value: 0, unit: m}
+    boundary: earth-standard-land
+  location:
+    lat: 53.22
+    lon: 6.57
+  date: "2026-09-21"
+  timeofday: 1952
+  utc-offset: {value: 2, unit: h}
+  film:
+    width: 270
+    height: 240
+    rays: 16
+    wide: 55
+  cameras:
+    beam:
+      title: "at eye height three metres south of the beam, looking up at the bulbs"
+      location: {at: [0, -3.2, 1.7]}
+      orientation: {look_at: [0, 0, 2.1]}
+  world:
+    unit: 1
+  recipes:
+    lamps: {gadget-assembly: {file: lamp-beam.yaml, component: assembled}}
+  set:
+    things:
+      lamps:
+        recipe: lamps
+        seed: 1
+        complexity: quick
+        position:
+          east: {value: 0, unit: m}
+          north: {value: 0, unit: m}
+          up: {value: 0, unit: m}

@@ -1,0 +1,23 @@
+# Park picnic table with A-frame legs and two slatted seats.
+dims: [65,54,27]
+palette:
+  1: [151,91,52] # cedar
+  2: [192,132,77] # lightwood
+ops:
+  - fill: {capsule: {from: [10,12,1], to: [10,22,25], radius: 1.8}, paint: 1}
+  - fill: {capsule: {from: [10,42,1], to: [10,32,25], radius: 1.8}, paint: 1}
+  - fill: {box: {min: [8,5,12], max: [12,49,15]}, paint: 1}
+  - fill: {box: {min: [8,15,22], max: [12,39,25]}, paint: 1}
+  - fill: {capsule: {from: [55,12,1], to: [55,22,25], radius: 1.8}, paint: 1}
+  - fill: {capsule: {from: [55,42,1], to: [55,32,25], radius: 1.8}, paint: 1}
+  - fill: {box: {min: [53,5,12], max: [57,49,15]}, paint: 1}
+  - fill: {box: {min: [53,15,22], max: [57,39,25]}, paint: 1}
+  - fill: {box: {min: [1,17,24], max: [64,21,27]}, paint: 2}
+  - fill: {box: {min: [1,22,24], max: [64,26,27]}, paint: 1}
+  - fill: {box: {min: [1,27,24], max: [64,31,27]}, paint: 2}
+  - fill: {box: {min: [1,32,24], max: [64,36,27]}, paint: 1}
+  - fill: {box: {min: [1,4,14], max: [64,8,16]}, paint: 2}
+  - fill: {box: {min: [1,9,14], max: [64,13,16]}, paint: 2}
+  - fill: {box: {min: [1,41,14], max: [64,45,16]}, paint: 2}
+  - fill: {box: {min: [1,46,14], max: [64,50,16]}, paint: 2}
+keep: grounded

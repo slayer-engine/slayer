@@ -1,0 +1,15 @@
+sources:
+  - key: alder-mere-dem
+    from: assets/alder-mere-dem.tif
+    licence: CC0-1.0
+    sha256: 84cd7a9bc83b4e73a25901d0467a8ebf82726dcb72073a3e2228b92f25fdc085
+    bytes: 346678
+  - key: tsis1-hsrs-p1nm
+    title: "TSIS-1 Hybrid Solar Reference Spectrum, 0.1 nm bandwidth on a 0.025 nm grid: the sun above any air at one astronomical unit"
+    by: "Coddington and others 2021, LASP LISIRD"
+    year: 2021
+    from: https://lasp.colorado.edu/lisird/latis/dap/tsis1_hsrs_p1nm.csv
+    licence: "TSIS-1 HSRS, LASP; licence not stated in the file"
+    sha256: 3dea8b6cf3969b2f1021e23555d0c9a35772df2a0e9795c44d4c85877a41b2a7
+    bytes: 5397633
+    fetched: 2026-11-15

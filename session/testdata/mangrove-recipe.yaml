@@ -1,0 +1,10 @@
+# the one recipe the member-detail tests ask of a set: a grey mangrove, from
+# the seasonal plant profiles. the tests read this text under the name
+# sets/positions.yaml, so the profile path is as seen from sets/.
+scene:
+  name: a mangrove recipe
+  recipes:
+    plant-avicennia-marina: {plant: {family: seasonal,species: avicennia-marina}}
+  set:
+    things:
+      avicennia one: {recipe: plant-avicennia-marina, seed: 3, complexity: demo, east: 11, north: 0, height: {value: 0, unit: m}}

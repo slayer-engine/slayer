@@ -1,0 +1,14 @@
+# Cast-iron hand pump with a curved handle, spout and mounting plate.
+dims: [31,34,48]
+palette:
+  1: [55,65,69] # dark
+  2: [176,58,42] # red
+  3: [47,58,57] # iron
+ops:
+  - fill: {box: {min: [8,10,0], max: [23,26,3]}, paint: 1}
+  - fill: {capsule: {from: [15,17,3], to: [15,17,36], radius: 3.4}, paint: 2}
+  - fill: {capsule: {from: [15,17,31], to: [15,17,35], radius: 4.5}, paint: 2}
+  - fill: {tube: {points: [[15,16,32],[15,9,32],[15,5,29],[15,5,26]], radius: 2}, paint: 2}
+  - fill: {tube: {points: [[15,17,38],[15,21,43],[15,26,42],[15,30,36],[15,31,29]], radius: 1.5}, paint: 3}
+  - fill: {box: {min: [11,15,34], max: [19,20,39]}, paint: 2}
+keep: grounded

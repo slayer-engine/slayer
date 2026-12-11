@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "created_at": "2026-11-30T13:14:31Z",
+  "examples": {
+    "url": "https://github.com/ml-explore/mlx-swift-examples.git",
+    "revision": "ef1084dd5692611a8758b24b07efdad5404ac3ce",
+    "patch": "patches/trainer-cli.patch",
+    "patched_files": {
+      "Tools/llm-tool/LoraCommands.swift": "99a57ebe879b146be02b7125d75ee99a41bfa78c84fcfba5926a00f1cb574ec6"
+    }
+  },
+  "dependencies": [
+    {
+      "identity": "eventsource",
+      "url": "https://github.com/mattt/EventSource.git",
+      "revision": "a3a85a85214caf642abaa96ae664e4c772a59f6e",
+      "subpath": "EventSource"
+    },
+    {
+      "identity": "gzipswift",
+      "url": "https://github.com/1024jp/GzipSwift",
+      "revision": "731037f6cc2be2ec01562f6597c1d0aa3fe6fd05",
+      "subpath": "GzipSwift"
+    },
+    {
+      "identity": "mlx-swift",
+      "url": "https://github.com/ml-explore/mlx-swift",
+      "revision": "dc43e62d7055353c7f99fa071a4e71d29dfddc44",
+      "subpath": "mlx-swift"
+    },
+    {
+      "identity": "mlx-swift-lm",
+      "url": "https://github.com/ml-explore/mlx-swift-lm.git",
+      "revision": "1c05248bb0899e2a7a4962b84d319cf12f4e12aa",
+      "subpath": "mlx-swift-lm"
+    },
+    {
+      "identity": "networkimage",
+      "url": "https://github.com/gonzalezreal/NetworkImage",
+      "revision": "2849f5323265386e200484b0d0f896e73c3411b9",
+      "subpath": "NetworkImage"
+    },
+    {
+      "identity": "progress.swift",
+      "url": "https://github.com/jkandzi/Progress.swift",
+      "revision": "fed6598735d7982058690acf8f52a0a5fdaeb3e0",
+      "subpath": "Progress.swift"
+    },
+    {
+      "identity": "swift-argument-parser",
+      "url": "https://github.com/apple/swift-argument-parser.git",
+      "revision": "cdd0ef3755280949551dc26dee5de9ddeda89f54",
+      "subpath": "swift-argument-parser"
+    },
+    {
+      "identity": "swift-asn1",
+      "url": "https://github.com/apple/swift-asn1.git",
+      "revision": "9f542610331815e29cc3821d3b6f488db8715517",
+      "subpath": "swift-asn1"
+    },
+    {
+      "identity": "swift-atomics",
+      "url": "https://github.com/apple/swift-atomics.git",
+      "revision": "b601256eab081c0f92f059e12818ac1d4f178ff7",
+      "subpath": "swift-atomics"
+    },
+    {
+      "identity": "swift-cmark",
+      "url": "https://github.com/swiftlang/swift-cmark",
+      "revision": "5d9bdaa4228b381639fff09403e39a04926e2dbe",
+      "subpath": "swift-cmark"
+    },
+    {
+      "identity": "swift-collections",
+      "url": "https://github.com/apple/swift-collections.git",
+      "revision": "7b847a3b7008b2dc2f47ca3110d8c782fb2e5c7e",
+      "subpath": "swift-collections"
+    },
+    {
+      "identity": "swift-crypto",
+      "url": "https://github.com/apple/swift-crypto.git",
+      "revision": "fa308c07a6fa04a727212d793e761460e41049c3",
+      "subpath": "swift-crypto"
+    },
+    {
+      "identity": "swift-huggingface",
+      "url": "https://github.com/huggingface/swift-huggingface.git",
+      "revision": "b721959445b617d0bf03910b2b4aced345fd93bf",
+      "subpath": "swift-huggingface"
+    },
+    {
+      "identity": "swift-jinja",
+      "url": "https://github.com/huggingface/swift-jinja.git",
+      "revision": "d81197f35f41445bc10e94600795e68c6f5e94b0",
+      "subpath": "swift-jinja"
+    },
+    {
+      "identity": "swift-markdown-ui",
+      "url": "https://github.com/gonzalezreal/swift-markdown-ui",
+      "revision": "5f613358148239d0292c0cef674a3c2314737f9e",
+      "subpath": "swift-markdown-ui"
+    },
+    {
+      "identity": "swift-nio",
+      "url": "https://github.com/apple/swift-nio.git",
+      "revision": "bdf004b44f77c56fca752cd1cf243c802f8469c9",
+      "subpath": "swift-nio"
+    },
+    {
+      "identity": "swift-numerics",
+      "url": "https://github.com/apple/swift-numerics",
+      "revision": "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+      "subpath": "swift-numerics"
+    },
+    {
+      "identity": "swift-syntax",
+      "url": "https://github.com/swiftlang/swift-syntax.git",
+      "revision": "0687f71944021d616d34d922343dcef086855920",
+      "subpath": "swift-syntax"
+    },
+    {
+      "identity": "swift-system",
+      "url": "https://github.com/apple/swift-system.git",
+      "revision": "7c6ad0fc39d0763e0b699210e4124afd5041c5df",
+      "subpath": "swift-system"
+    },
+    {
+      "identity": "swift-transformers",
+      "url": "https://github.com/huggingface/swift-transformers",
+      "revision": "b38443e44d93eca770f2eb68e2a4d0fa100f9aa2",
+      "subpath": "swift-transformers"
+    },
+    {
+      "identity": "yyjson",
+      "url": "https://github.com/ibireme/yyjson.git",
+      "revision": "8b4a38dc994a110abaec8a400615567bd996105f",
+      "subpath": "yyjson"
+    }
+  ],
+  "dependency_patches": [
+    {
+      "identity": "mlx-swift-lm",
+      "patch": "patches/qwen35-gradient.patch",
+      "patched_files": {
+        "Libraries/MLXLLM/Models/GatedDelta.swift": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+        "Libraries/MLXLLM/Models/Qwen35.swift": "63830829534053bc3bc334cef37b0fe3c1dc65cd6f40ba084025c147cf77f88b"
+      }
+    }
+  ],
+  "resolved_sha256": "27738fa21280a78ae23970a60e53725437018fcba49bb261261a8666d8c2816d",
+  "patch_sha256": {
+    "patches/trainer-cli.patch": "dde266ac64e8489c7ce2627ddddbc046c11f60c6a6d585da64211bbc6f98195f",
+    "patches/qwen35-gradient.patch": "55756cd915889267e46b42d015912b3c819e8272e768bccce1081da28ec28d96"
+  },
+  "ruby": "2.6.10",
+  "swift": "Apple Swift version6.4(swiftlang-6.4.0.27.1)",
+  "note": "Current full upstream-to-working trainer patch. Existing native-training/recorded-cli.diff remains the later loss/constraint experiment delta and is not replaced."
+}

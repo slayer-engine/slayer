@@ -1,0 +1,8 @@
+# the observatory's telescopes were made for its owner, and the one
+# comment that says so names her
+allow manufactory/manufacture/janes_observatory.go author
+
+# Game classifies the lower-case spelling of Anthropic as a session URL.
+# These files name the public provider, its Messages API or its setting.
+# The slash files that did went with slash, and its test keeps them.
+allow doc/rash-render-assistant.md sessions

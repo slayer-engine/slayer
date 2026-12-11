@@ -1,0 +1,83 @@
+--- MLXExamples/LoraCommands.swift
++++ recorded/LoraCommands.swift
+@@ -111,8 +111,8 @@
+     @Option(name: .long, help: "Number of iterations between checkpointing the adapter weights")
+     public var saveEvery = 100
+ 
+-    var parameters: LoRATrain.Parameters {
+-        var p = LoRATrain.Parameters()
++    var parameters: ExperimentLoRATrain.Parameters {
++        var p = ExperimentLoRATrain.Parameters()
+         p.batchSize = self.batchSize
+         p.iterations = self.iterations
+         p.stepsPerReport = self.stepsPerReport
+@@ -125,6 +125,7 @@
+ 
+     @MainActor
+     mutating func run() async throws {
++        MLXRandom.seed(2026113002)
+         let modelContainer: ModelContainer
+         if resume {
+             guard args.adapter.lastPathComponent == "adapters.safetensors" else {
+@@ -165,7 +166,8 @@
+             let optimizer = Adam(learningRate: learningRate)
+             let marker = "<|im_start|>assistant\n<think>\n\n</think>\n\n"
+             var answerStarts: [[Int32]: Int] = [:]
+-            for sample in train + valid {
++            var trainAnswerLengths:[Int]=[]
++            for (sampleIndex,sample) in (train + valid).enumerated() {
+                 guard let boundary = sample.range(of: marker, options: .backwards) else {
+                     throw ValidationError("Missing assistant answer boundary")
+                 }
+@@ -175,11 +177,23 @@
+                 guard shared > 1, shared < full.count else {
+                     throw ValidationError("Tokenized sample has no assistant answer")
+                 }
++                if sampleIndex<train.count { trainAnswerLengths.append(full.count-shared) }
+                 let targets = full.dropFirst().map { Int32($0) }
+                 answerStarts[targets] = shared - 1
+             }
++            let corpusMean=Float(trainAnswerLengths.reduce(0,+))/Float(trainAnswerLengths.count)
++            precondition(corpusMean.isFinite && corpusMean>0)
++            print("Experiment answer lengths: \(trainAnswerLengths)")
++            print("Experiment mean answer tokens: \(corpusMean)")
++            #if TOKEN_NORMALIZED
++            let objectiveNormalizer:Float?=corpusMean
++            print("Experiment objective: corpus-token mean")
++            #else
++            let objectiveNormalizer:Float?=nil
++            print("Experiment objective: per-answer mean")
++            #endif
+             print("Prepared \(answerStarts.count) masked training and validation sequences")
+-            try LoRATrain.train(
++            try ExperimentLoRATrain.train(
+                 model: context.model, train: train, validate: valid, optimizer: optimizer,
+                 loss: { module, inputs, targets, lengths in
+                     let model = module as! any LLMModel
+@@ -193,7 +207,7 @@
+                     let assistant = positions .>= firstAnswer
+                     let mask = realTokens.asType(.float32) * assistant.asType(.float32)
+                     let count = mask.sum()
+-                    return ((crossEntropy(logits: logits, targets: targets) * mask).sum() / count, count)
++                    return assistantObjective(logits: logits, targets: targets, mask: mask, normalizer: objectiveNormalizer)
+                 },
+                 tokenizer: context.tokenizer,
+                 parameters: parameters
+@@ -201,7 +215,7 @@
+                 print(progress)
+                 return .more
+             }
+-            try LoRATrain.saveLoRAWeights(model: context.model, url: args.adapter)
++            try ExperimentLoRATrain.saveLoRAWeights(model: context.model, url: args.adapter)
+         }
+     }
+ }
+@@ -315,7 +329,7 @@
+ 
+         let test = try loadLoRAData(directory: data, name: "test")
+         let loss = await modelContainer.perform { [batchSize] context in
+-            LoRATrain.evaluate(
++            ExperimentLoRATrain.evaluate(
+                 model: context.model, dataset: test,
+                 tokenizer: context.tokenizer, batchSize: batchSize,
+                 batchCount: 0)

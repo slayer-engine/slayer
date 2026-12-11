@@ -1,0 +1,107 @@
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Farms and rural roads
+  setting: space
+  light: none
+  world:
+    materials:
+      paint: {colour: {srgb_linear: [0.5, 0.5, 0.5]}, source: eye}
+      ground: {colour: {srgb_linear: [0.36, 0.31, 0.25]}, source: eye}
+    boxes:
+      ground: {material: ground, middle: [0, 0, -0.5], size: [240, 240, 1], source: eye}
+    voxels:
+      orchard-crate:
+        file: assets/orchard-crate.vox
+        at: [-7.2, 0, 0.28]
+        size: {value: 0.02, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      hand-pump:
+        file: assets/hand-pump.vox
+        at: [-2.4, 0, 0.6]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 0.85
+        source: eye
+      rural-mailbox:
+        file: assets/rural-mailbox.vox
+        at: [2.4, 0, 0.735]
+        size: {value: 0.03, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      round-bale:
+        file: assets/round-bale.vox
+        at: [7.2, 0, 0.7]
+        size: {value: 0.04, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 0.75
+        source: eye
+      field-gate:
+        file: assets/field-gate.vox
+        at: [-4.8, 5.7, 0.9]
+        size: {value: 0.04, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      stock-trough:
+        file: assets/stock-trough.vox
+        at: [0, 5.7, 0.44]
+        size: {value: 0.04, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      produce-stand:
+        file: assets/produce-stand.vox
+        at: [4.8, 5.7, 1.4]
+        size: {value: 0.05, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      field-shelter:
+        file: assets/field-shelter.vox
+        at: [-7.2, 11.4, 1.45]
+        size: {value: 0.05, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      water-tank:
+        file: assets/water-tank.vox
+        at: [-2.4, 11.4, 1.2]
+        size: {value: 0.05, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 0.85
+        source: eye
+      feed-bin:
+        file: assets/feed-bin.vox
+        at: [2.4, 11.4, 1.2]
+        size: {value: 0.04, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      windpump:
+        file: assets/windpump.vox
+        at: [7.2, 11.4, 2.91]
+        size: {value: 0.06, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.51, 0.61, 0.70]}
+      zenith: {srgb_linear: [0.28, 0.42, 0.57]}
+      ground: {srgb_linear: [0.23, 0.2, 0.17]}
+      source: eye
+    suns:
+      afternoon: {toward: [-4, -7, 10], colour: {srgb_linear: [2.6, 2.43, 2.20]}, source: eye}
+  film: {width: 1080, height: 960, rays: 2, wide: 53}
+  cameras:
+    collection:
+      location: {at: [7, -16, 15]}
+      orientation: {look_at: [0, 5, 0.8]}
+    close:
+      location: {at: [4, 0.3, 2.65]}
+      orientation: {look_at: [0, 5.7, 0.5]}

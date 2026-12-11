@@ -1,0 +1,15 @@
+# Metres. The warehouse's terrace: a level block whose top is the yard
+# round the house, x along the house (along the contour), z across it, y
+# up from the block's top. The ground under the house falls 4.9 m across
+# its 12 m (measured, buildings-study.yaml), so the block is all fill under
+# the house: its top stands 0.3 m over the highest ground under the walls,
+# and on the downhill side a wall of it shows, 7.5 m at the yard's edge. On
+# the uphill side the hill rises over the yard's edge, as a cut bank.
+version: gadget-assembly/v1
+name: distillery-warehouse-terrace
+title: "The level terrace the warehouse stands on"
+sources:
+  - "https://en.wikipedia.org/wiki/Terrace_(earthworks)"
+geometry-notes: "Picked: the house's 12 m by 24 m and 2 or 3 m of yard round it, so 18 m by 28 m; 10 m deep, measured to reach 2.5 m under the lowest ground the yard covers (209.0 m at its downhill corner, the top at 216.5 m)."
+parts:
+  - {id: terrace, at: [0, -5, 0], solid: {kind: box, finish: concrete, size: [28, 10, 18]}}

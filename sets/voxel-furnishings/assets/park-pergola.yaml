@@ -1,0 +1,38 @@
+# Park shade with bolted feet, crossed bracing and an open slatted roof.
+dims: [74,62,58]
+palette:
+  1: [55,65,69] # dark
+  2: [151,91,52] # cedar
+  3: [192,132,77] # lightwood
+ops:
+  - fill: {box: {min: [6,6,0], max: [12,12,2]}, paint: 1}
+  - fill: {box: {min: [7,7,2], max: [11,11,52]}, paint: 2}
+  - fill: {capsule: {from: [9,9,39], to: [18,9,48], radius: 1.6}, paint: 2}
+  - fill: {box: {min: [6,50,0], max: [12,56,2]}, paint: 1}
+  - fill: {box: {min: [7,51,2], max: [11,55,52]}, paint: 2}
+  - fill: {capsule: {from: [9,53,39], to: [18,53,48], radius: 1.6}, paint: 2}
+  - fill: {box: {min: [61,6,0], max: [67,12,2]}, paint: 1}
+  - fill: {box: {min: [62,7,2], max: [66,11,52]}, paint: 2}
+  - fill: {capsule: {from: [64,9,39], to: [55,9,48], radius: 1.6}, paint: 2}
+  - fill: {box: {min: [61,50,0], max: [67,56,2]}, paint: 1}
+  - fill: {box: {min: [62,51,2], max: [66,55,52]}, paint: 2}
+  - fill: {capsule: {from: [64,53,39], to: [55,53,48], radius: 1.6}, paint: 2}
+  - fill: {box: {min: [1,7,48], max: [73,11,53]}, paint: 2}
+  - fill: {box: {min: [1,51,48], max: [73,55,53]}, paint: 2}
+  - fill: {box: {min: [4,1,52], max: [7,61,56]}, paint: 3}
+  - fill: {box: {min: [10,1,52], max: [13,61,56]}, paint: 3}
+  - fill: {box: {min: [16,1,52], max: [19,61,56]}, paint: 3}
+  - fill: {box: {min: [22,1,52], max: [25,61,56]}, paint: 3}
+  - fill: {box: {min: [28,1,52], max: [31,61,56]}, paint: 3}
+  - fill: {box: {min: [34,1,52], max: [37,61,56]}, paint: 3}
+  - fill: {box: {min: [40,1,52], max: [43,61,56]}, paint: 3}
+  - fill: {box: {min: [46,1,52], max: [49,61,56]}, paint: 3}
+  - fill: {box: {min: [52,1,52], max: [55,61,56]}, paint: 3}
+  - fill: {box: {min: [58,1,52], max: [61,61,56]}, paint: 3}
+  - fill: {box: {min: [64,1,52], max: [67,61,56]}, paint: 3}
+  - fill: {box: {min: [70,1,52], max: [73,61,56]}, paint: 3}
+  - fill: {box: {min: [1,5,56], max: [73,7,58]}, paint: 2}
+  - fill: {box: {min: [1,21,56], max: [73,23,58]}, paint: 2}
+  - fill: {box: {min: [1,37,56], max: [73,39,58]}, paint: 2}
+  - fill: {box: {min: [1,54,56], max: [73,56,58]}, paint: 2}
+keep: grounded

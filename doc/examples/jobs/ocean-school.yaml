@@ -1,0 +1,8 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {named: ocean-school, with: {view: far, full: false}}
+renderer: cpu
+film: {width: 65, height: 33, rays: 4}
+at: {value: 17, unit: s}
+outputs:
+  picture: ../../../out/ocean-school.png
+  raw: ../../../out/ocean-school.pfm

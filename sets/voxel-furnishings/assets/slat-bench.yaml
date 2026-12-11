@@ -1,0 +1,22 @@
+# Timber park bench with iron legs and looped armrests.
+dims: [68,28,34]
+palette:
+  1: [47,58,57] # iron
+  2: [151,91,52] # cedar
+  3: [192,132,77] # lightwood
+ops:
+  - fill: {box: {min: [5,4,0], max: [9,25,2]}, paint: 1}
+  - fill: {tube: {points: [[7,7,1],[7,9,17],[7,22,17],[7,23,1]], radius: 1.7}, paint: 1}
+  - fill: {capsule: {from: [7,22,12], to: [7,24,30], radius: 1.5}, paint: 1}
+  - fill: {tube: {points: [[7,9,17],[7,8,22],[7,19,23],[7,23,20]], radius: 1.15}, paint: 1}
+  - fill: {box: {min: [57,4,0], max: [61,25,2]}, paint: 1}
+  - fill: {tube: {points: [[59,7,1],[59,9,17],[59,22,17],[59,23,1]], radius: 1.7}, paint: 1}
+  - fill: {capsule: {from: [59,22,12], to: [59,24,30], radius: 1.5}, paint: 1}
+  - fill: {tube: {points: [[59,9,17],[59,8,22],[59,19,23],[59,23,20]], radius: 1.15}, paint: 1}
+  - fill: {box: {min: [1,5,16], max: [67,9,18]}, paint: 2}
+  - fill: {box: {min: [1,10,16], max: [67,14,18]}, paint: 3}
+  - fill: {box: {min: [1,15,16], max: [67,19,18]}, paint: 2}
+  - fill: {box: {min: [1,20,16], max: [67,24,18]}, paint: 2}
+  - fill: {box: {min: [1,21,22], max: [67,24,26]}, paint: 2}
+  - fill: {box: {min: [1,22,27], max: [67,25,31]}, paint: 3}
+keep: grounded

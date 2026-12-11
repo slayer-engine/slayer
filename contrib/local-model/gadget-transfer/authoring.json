@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gearbox-new-view",
+    "family": "planetary-gearbox",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "turns": [
+      {"request":"Add a separate exhibit named service-display showing the exploded view at world east 1.8 and north 0.35.", "target":{"op":"place","thing":"service-display","recipe":"separated","east":1.8,"north":0.35}},
+      {"request":"Shift service-display west by 0.125 world units.", "target":{"thing":"service-display","field":"east","op":"add","value":-0.125}},
+      {"request":"What does exploded mean in the title of a diagram?", "target":{}}
+    ]
+  },
+  {
+    "id": "gearbox-named-recipe",
+    "family": "planetary-gearbox",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "turns": [
+      {"request":"Create a display called bench-section using the recipe ID reduction at east 2.6 and north minus 0.25.", "target":{"op":"place","thing":"bench-section","recipe":"reduction","east":2.6,"north":-0.25}},
+      {"request":"Show the exploded view on bench-section, preserving its position.", "target":{"thing":"bench-section","field":"recipe","op":"set","value":"separated"}},
+      {"request":"What is a good caption for a mechanical display?", "target":{}}
+    ]
+  },
+  {
+    "id": "inline-new-view",
+    "family": "inline-piston",
+    "source": "set/testdata/propulsion/nissan-l28e.yaml",
+    "turns": [
+      {"request":"Place a new exhibit called inspection-bay with the cutaway view, absolute east 7.5 and north 0.2.", "target":{"op":"place","thing":"inspection-bay","recipe":"cutaway","east":7.5,"north":0.2}},
+      {"request":"Set inspection-bay's north coordinate to exactly minus 0.1.", "target":{"thing":"inspection-bay","field":"north","op":"set","value":-0.1}},
+      {"request":"Why do museum displays sometimes use a label with several languages?", "target":{}}
+    ]
+  },
+  {
+    "id": "turbo-new-view",
+    "family": "inline-piston",
+    "source": "session/testdata/propulsion/nissan-l28et.yaml",
+    "turns": [
+      {"request":"Add a new exhibit named gallery-copy showing the assembled view. Its east coordinate should be 6.25 and its north coordinate should be 0.", "target":{"op":"place","thing":"gallery-copy","recipe":"assembled","east":6.25,"north":0}},
+      {"request":"Give gallery-copy the exploded view at its existing position.", "target":{"thing":"gallery-copy","field":"recipe","op":"set","value":"exploded"}},
+      {"request":"Does a gallery normally label the front or the back of each exhibit?", "target":{}}
+    ]
+  }
+]

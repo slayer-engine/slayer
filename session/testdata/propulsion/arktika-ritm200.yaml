@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "Arktika (Project 22220, RITM-200) propulsion train"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 51, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "Arktika (Project 22220, RITM-200) propulsion train assembled"
+      location: {at: [9.86716, 9.065592, 7.019196]}
+      orientation: {look_at: [0, -0.2664, 0.4629440]}
+    cutaway:
+      title: "Arktika (Project 22220, RITM-200) propulsion train cutaway"
+      location: {at: [115.68522, 10.185431, 7.5059462]}
+      orientation: {look_at: [104.634, -0.2664, 0.162944]}
+    exploded:
+      title: "Arktika (Project 22220, RITM-200) propulsion train exploded"
+      location: {at: [222.49398, 11.95851, 8.9840988]}
+      orientation: {look_at: [209.568, -0.2664, 0.4629440]}
+  recipes:
+    assembled: {gadget-assembly: {name: arktika-ritm200, component: assembled}}
+    cutaway: {gadget-assembly: {name: arktika-ritm200, component: cutaway}}
+    exploded: {gadget-assembly: {name: arktika-ritm200, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 104.784, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 209.568, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

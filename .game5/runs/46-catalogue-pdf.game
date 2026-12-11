@@ -1,0 +1,2 @@
+catalogue-pdf . :: go -C door build -o ../bin/slayer ./cmd/slayer
+catalogue-pdf . :: bin/slayer catalogue pdf

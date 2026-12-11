@@ -1,0 +1,62 @@
+[
+  {
+    "id": "radial-pairs-a",
+    "family": "radial-linkage",
+    "request": "Build an assembled display named ivory-trestle. Give the radial-link-rod the ID wing at [0.14,-0.043,0.015] and the radial-master-rod the ID heel at [-0.192,0.06,-0.009].",
+    "target": {"name":"ivory-trestle","view":"assembled","parts":[{"id":"wing","template":"radial-link-rod","at":[0.14,-0.043,0.015]},{"id":"heel","template":"radial-master-rod","at":[-0.192,0.06,-0.009]}]}
+  },
+  {
+    "id": "radial-pairs-b",
+    "family": "radial-linkage",
+    "request": "On the cutaway called bolt-shadow, put a radial-master-rod at [-0.11,0.06,0.02] under the ID card-04. At [0.135,0.06,0.02] put the radial-link-rod under card-07.",
+    "target": {"name":"bolt-shadow","view":"cutaway","parts":[{"id":"card-04","template":"radial-master-rod","at":[-0.11,0.06,0.02]},{"id":"card-07","template":"radial-link-rod","at":[0.135,0.06,0.02]}]}
+  },
+  {
+    "id": "radial-pairs-c",
+    "family": "radial-linkage",
+    "request": "Use two radial-master-rod samples for the exploded view flint-label. Their IDs are dot at x 0.12, y 0, z 0.087 and dash at x -0.12, y 0, z -0.087.",
+    "target": {"name":"flint-label","view":"exploded","parts":[{"id":"dot","template":"radial-master-rod","at":[0.12,0,0.087]},{"id":"dash","template":"radial-master-rod","at":[-0.12,0,-0.087]}]}
+  },
+  {
+    "id": "radial-pairs-d",
+    "family": "radial-linkage",
+    "request": "Name the exhibit fork-line and show it assembled. I want an ID of u for radial-link-rod at [0,0.13,0.02] and an ID of v for radial-link-rod at [0,-0.14,0.02].",
+    "target": {"name":"fork-line","view":"assembled","parts":[{"id":"u","template":"radial-link-rod","at":[0,0.13,0.02]},{"id":"v","template":"radial-link-rod","at":[0,-0.14,0.02]}]}
+  },
+  {
+    "id": "radial-question",
+    "family": "radial-linkage",
+    "request": "What would a label saying radial-link-rod refer to in a display catalogue?",
+    "target": {}
+  },
+  {
+    "id": "opposed-pairs-a",
+    "family": "opposed-piston",
+    "request": "For the exploded exhibit split-shelf, position opposed-diesel-wet-liner under the ID ash at [-0.13,0.1,0.065]. Put opposed-diesel-piston under the ID elm at [0.155,0.07,-0.06].",
+    "target": {"name":"split-shelf","view":"exploded","parts":[{"id":"ash","template":"opposed-diesel-wet-liner","at":[-0.13,0.1,0.065]},{"id":"elm","template":"opposed-diesel-piston","at":[0.155,0.07,-0.06]}]}
+  },
+  {
+    "id": "opposed-pairs-b",
+    "family": "opposed-piston",
+    "request": "Show the display named tangent-board in cutaway view. Opposed-diesel-piston goes at x minus 0.205, y 0.05, z zero and is called lime-2. Opposed-diesel-wet-liner goes at x 0.205, y 0.05, z zero and is called lime-4.",
+    "target": {"name":"tangent-board","view":"cutaway","parts":[{"id":"lime-2","template":"opposed-diesel-piston","at":[-0.205,0.05,0]},{"id":"lime-4","template":"opposed-diesel-wet-liner","at":[0.205,0.05,0]}]}
+  },
+  {
+    "id": "opposed-pairs-c",
+    "family": "opposed-piston",
+    "request": "Assemble a display with the name olive-slip. Add an opposed-diesel-wet-liner instance named rim at [0,0.15,0.04] and another opposed-diesel-wet-liner instance named lip at [0,-0.15,-0.04]. Use assembled view.",
+    "target": {"name":"olive-slip","view":"assembled","parts":[{"id":"rim","template":"opposed-diesel-wet-liner","at":[0,0.15,0.04]},{"id":"lip","template":"opposed-diesel-wet-liner","at":[0,-0.15,-0.04]}]}
+  },
+  {
+    "id": "opposed-pairs-d",
+    "family": "opposed-piston",
+    "request": "Use exploded view. Name this setup twill-grid. There should be two opposed-diesel-piston components: q at [0.18,-0.03,0.073] and w at [-0.18,-0.03,-0.073].",
+    "target": {"name":"twill-grid","view":"exploded","parts":[{"id":"q","template":"opposed-diesel-piston","at":[0.18,-0.03,0.073]},{"id":"w","template":"opposed-diesel-piston","at":[-0.18,-0.03,-0.073]}]}
+  },
+  {
+    "id": "opposed-question",
+    "family": "opposed-piston",
+    "request": "Is opposed-diesel-piston a hyphenated label in this catalogue?",
+    "target": {}
+  }
+]

@@ -1,0 +1,51 @@
+# The arched stack off the distillery's shore, carved by `slayer voxels
+# carve` into sea-stack-west.vox. Its kind is Vágar's own: a long ridge of
+# flood basalt standing in the sea with an arch worn through it, as the
+# larger of the Drangarnir is (described, not copied: every size here is
+# picked by eye). Two fifths of a metre a cube: 64 m long, 28 m through,
+# 76 m to the top of its turf. Lava flow on lava flow with thin red tuff
+# between, the flows thicker low down, capped with turf.
+dims: [160, 70, 190]
+keep: grounded
+palette:
+  1: [74, 72, 70]
+  2: [58, 56, 55]
+  3: [96, 72, 62]
+  4: [30, 34, 28]
+  5: [78, 104, 52]
+ops:
+  # the ridge: long east to west, thick at its foot, a ragged crest
+  - fill:
+      ellipsoid: {centre: [80, 35, 60], radii: [74, 28, 70]}
+      noise: {seed: 21, scale: 22, amount: 9, octaves: 5}
+      paint: 5
+  # its higher west shoulder
+  - fill:
+      ellipsoid: {centre: [46, 36, 120], radii: [34, 22, 66]}
+      noise: {seed: 22, scale: 16, amount: 7, octaves: 5}
+      paint: 5
+  # the arch, worn through the ridge north to south, its crown 30 m up
+  - carve:
+      ellipsoid: {centre: [96, 35, 28], radii: [24, 40, 46]}
+      noise: {seed: 23, scale: 9, amount: 3, octaves: 4}
+  # the sea takes the foot of the arch flat
+  - carve:
+      box: {min: [70, 0, 0], max: [122, 70, 6]}
+  # a notch in the crest east of the shoulder
+  - carve:
+      ellipsoid: {centre: [118, 35, 128], radii: [20, 40, 22]}
+      noise: {seed: 24, scale: 8, amount: 3, octaves: 3}
+bands:
+  - {below: 7, paint: 4}
+  - {below: 31, paint: 1}
+  - {below: 32, paint: 3}
+  - {below: 58, paint: 2}
+  - {below: 60, paint: 3}
+  - {below: 84, paint: 1}
+  - {below: 85, paint: 3}
+  - {below: 105, paint: 2}
+  - {below: 106, paint: 3}
+  - {below: 124, paint: 1}
+  - {below: 125, paint: 3}
+  - {below: 142, paint: 2}
+  - {below: 162, paint: 1}

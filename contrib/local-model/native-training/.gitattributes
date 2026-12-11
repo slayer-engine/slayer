@@ -1,0 +1,2 @@
+# Unified diffs retain the context prefix on otherwise empty lines.
+*.diff -whitespace

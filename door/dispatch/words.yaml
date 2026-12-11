@@ -1,0 +1,72 @@
+# The words the dispatcher counts. A word is lower case letters and
+# digits; a phrase is words with single spaces. A request is split into
+# words the same way, so punctuation and capitals do not matter.
+#
+# kinds: the words that say which action a request asks for. The kind
+# with the most distinct entries found wins; a tie goes to the later
+# kind in the order film, camera, object-move, compose.
+kinds:
+  - name: film
+    words: [film, pixel, pixels, ray, rays, picture, preview, frame, still,
+            portrait, landscape, wide, across, exposure, resolution,
+            width, height, size]
+  - name: camera
+    words: [camera, aim, aims, aiming, look, looking, target, lens, pan,
+            tilt, zoom]
+  - name: object-move
+    words: [move, moves, shift, nudge, slide, push, drag, left, right,
+            screen, shot, image, view, farther, further]
+  - name: compose
+    words: [add, adds, adding, create, creating, build, compose,
+            composing, insert, spawn, introduce, another, new, "put in",
+            "place a", "place an", "set up"]
+
+# directions: each direction, with the words that name it. A request that
+# names one direction in two ways has named it once.
+directions:
+  - name: east
+    words: [east, eastward, eastwards]
+  - name: west
+    words: [west, westward, westwards]
+  - name: north
+    words: [north, northward, northwards]
+  - name: south
+    words: [south, southward, southwards]
+  - name: up
+    words: [up, upward, upwards, higher, above, raise, raised]
+  - name: down
+    words: [down, downward, downwards, lower, below, beneath, lowered]
+  - name: left
+    words: [left, leftward, leftwards]
+  - name: right
+    words: [right, rightward, rightwards]
+
+# quantities: number words. Digits are counted without being listed.
+quantities: [one, two, three, four, five, six, seven, eight, nine, ten,
+             eleven, twelve, half, quarter]
+
+# back: words that refer to an earlier request. They count only when
+# there is an earlier request in the session.
+back: [again, back, that, it, same, previous, earlier, before, undo,
+       those, them, "once more"]
+
+# articles: left off the front of an object's name when it is looked for.
+articles: [the, a, an]
+
+# weights: what each feature adds to a request's score. A kind adds its
+# own weight; unknown is a request no kind was found for. Each count adds
+# its weight once for every one counted, and back once if the request
+# refers to an earlier one. Whole numbers, none below nothing.
+weights:
+  film: 1
+  camera: 1
+  object-move: 3
+  compose: 6
+  unknown: 6
+  quantity: 1
+  direction: 1
+  object: 2
+  back: 2
+
+# scene-skip: the sections of a scene's world that hold no objects.
+scene-skip: [materials, sky]

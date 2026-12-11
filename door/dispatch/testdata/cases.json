@@ -1,0 +1,21 @@
+[
+  {
+    "id": "portrait",
+    "request": "Use a portrait film 96 pixels across and 144 high. Use three rays along each side of a pixel. Leave the camera and its aim alone.",
+    "expected": {"width":96,"height":144,"rays":3,"at":[0,-10,1],"look_at":[0,0,1]}
+  },
+  {
+    "id": "west-down",
+    "request": "Make a 104 by 72 picture with one ray along each side of a pixel. Shift the front camera one metre west and half a metre down. Keep aiming at the centre of the ball.",
+    "expected": {"width":104,"height":72,"rays":1,"at":[-1,-10,0.5],"look_at":[0,0,1]}
+  },
+  {
+    "id": "add-a-cube",
+    "request": "Add a red cube above the ball and create a lamp."
+  },
+  {
+    "id": "move-it-again",
+    "request": "Move it back again two metres further.",
+    "previous": "Move the red sensor one metre left."
+  }
+]

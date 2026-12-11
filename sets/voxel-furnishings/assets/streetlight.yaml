@@ -1,0 +1,14 @@
+# Tapered pole and curved arm with a pale lamp lens.
+dims: [20,40,101]
+palette:
+  1: [55,65,69] # dark
+  2: [47,58,57] # iron
+  3: [243,218,162] # cream
+ops:
+  - fill: {box: {min: [6,26,0], max: [14,34,2]}, paint: 1}
+  - fill: {capsule: {from: [10,30,2], to: [10,30,12], radius: 4}, paint: 2}
+  - fill: {capsule: {from: [10,30,10], to: [10,30,77], radius: 2.35}, paint: 2}
+  - fill: {tube: {points: [[10,30,73],[10,30,85],[10,28,92],[10,23,95],[10,15,95],[10,10,94]], radius: 1.8}, paint: 2}
+  - fill: {ellipsoid: {centre: [10,9,93], radii: [5,8,2.7]}, paint: 1}
+  - fill: {ellipsoid: {centre: [10,8,92], radii: [3.5,5.5,1.8]}, paint: 3}
+keep: grounded

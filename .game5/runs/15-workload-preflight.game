@@ -1,0 +1,1 @@
+workload-preflight . :: ./bin/slayer workload-preflight --help

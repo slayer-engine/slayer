@@ -1,0 +1,2 @@
+demo . :: go -C door build -o ../bin/slayer ./cmd/slayer
+demo . :: bin/slayer demo show

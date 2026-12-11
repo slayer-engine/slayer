@@ -1,0 +1,89 @@
+# The warehouse of the distillery, carved by `slayer voxels carve` into
+# warehouse.vox. A tenth of a metre a cube, as the stillhouse; x across
+# from its west wall (downhill) to its east, y along from its south gable
+# to its north, z up; the set turns it 13 degrees along the contour.
+#
+# Wider and lower than the stillhouse: walls 12 m by 24 m and 0.5 m
+# thick, 6 m to the eaves over a floor 1.5 m up a plinth, room for barrels
+# racked three and four high. Faroese in its skin the other way from the
+# stillhouse: walls of rendered basalt, lime-pale, on a base of bare
+# basalt, the old storehouses of Tórshavn's harbour being stone where the
+# dwellings were timber; a slate roof, which the brief allows, so the two
+# roofs tell apart from above (the grass would swallow a second turf
+# roof). The pitch, 3 in 5 (31 degrees), is picked, lower for slate.
+#
+# Mostly dark, as a bonded warehouse is: one wide door in the west wall,
+# open, and four small high windows in each long wall under the eaves.
+# The ceiling is flat at 5.8 m; the slopes are cut by spheres a million
+# cubes wide, as the stillhouse's.
+dims: [126, 246, 120]
+keep: grounded
+palette:
+  1: [176, 172, 162]
+  2: [50, 54, 60]
+  3: [214, 212, 204]
+  4: [80, 78, 74]
+  5: [92, 90, 86]
+  6: [96, 72, 50]
+  7: [40, 34, 30]
+ops:
+  # the plinth, bare basalt, 1.5 m under the floor
+  - fill:
+      box: {min: [3, 3, 0], max: [123, 243, 15]}
+      paint: 4
+  # the walls, rendered, to the eaves
+  - fill:
+      box: {min: [3, 3, 15], max: [123, 243, 73]}
+      paint: 1
+  # the floor
+  - fill:
+      box: {min: [8, 8, 13], max: [118, 238, 15]}
+      paint: 5
+  # the roof's mass, slate, 0.3 m over every wall
+  - fill:
+      box: {min: [0, 0, 73], max: [126, 246, 120]}
+      paint: 2
+  # its underside, boards: the soffit and the ceiling
+  - fill:
+      box: {min: [0, 0, 73], max: [126, 246, 75]}
+      paint: 6
+  # the gables, rendered up into the roof
+  - fill:
+      box: {min: [3, 3, 73], max: [123, 8, 120]}
+      paint: 1
+  - fill:
+      box: {min: [3, 238, 73], max: [123, 243, 120]}
+      paint: 1
+  # the west slope: everything above the plane through the eaves (x 3,
+  # z 75) rising 0.6 a cube east
+  - carve:
+      ellipsoid: {centre: [-514493, 123, 857568], radii: [1000000, 1000000, 1000000]}
+  # the east slope, its mirror: the ridge meets at x 63, z 111
+  - carve:
+      ellipsoid: {centre: [514619, 123, 857568], radii: [1000000, 1000000, 1000000]}
+  # the room: walls 0.5 m thick, 5.8 m to the ceiling
+  - carve:
+      box: {min: [8, 8, 15], max: [118, 238, 73]}
+  # the door in the west wall, 3.6 m wide and 4 m tall, open, in a tarred
+  # timber frame
+  - fill: {box: {min: [2, 104, 15], max: [9, 142, 56]}, paint: 7}
+  - carve: {box: {min: [2, 105, 15], max: [9, 141, 55]}}
+  # the high windows, 0.8 m wide and 0.6 m tall, 4.6 m over the floor,
+  # each in a white frame: four in the west wall, clear of the door
+  - fill: {box: {min: [2, 29, 60], max: [9, 39, 68]}, paint: 3}
+  - carve: {box: {min: [2, 30, 61], max: [9, 38, 67]}}
+  - fill: {box: {min: [2, 69, 60], max: [9, 79, 68]}, paint: 3}
+  - carve: {box: {min: [2, 70, 61], max: [9, 78, 67]}}
+  - fill: {box: {min: [2, 171, 60], max: [9, 181, 68]}, paint: 3}
+  - carve: {box: {min: [2, 172, 61], max: [9, 180, 67]}}
+  - fill: {box: {min: [2, 211, 60], max: [9, 221, 68]}, paint: 3}
+  - carve: {box: {min: [2, 212, 61], max: [9, 220, 67]}}
+  # and four in the east wall opposite
+  - fill: {box: {min: [117, 29, 60], max: [124, 39, 68]}, paint: 3}
+  - carve: {box: {min: [117, 30, 61], max: [124, 38, 67]}}
+  - fill: {box: {min: [117, 69, 60], max: [124, 79, 68]}, paint: 3}
+  - carve: {box: {min: [117, 70, 61], max: [124, 78, 67]}}
+  - fill: {box: {min: [117, 171, 60], max: [124, 181, 68]}, paint: 3}
+  - carve: {box: {min: [117, 172, 61], max: [124, 180, 67]}}
+  - fill: {box: {min: [117, 211, 60], max: [124, 221, 68]}, paint: 3}
+  - carve: {box: {min: [117, 212, 61], max: [124, 220, 67]}}

@@ -1,0 +1,90 @@
+# a field of maize sown on made ground, for session's test that every
+# plant stands on the drawn ground, and a picture of the crop close up:
+# the distillery's window, its made ground and its grass, with a field of
+# 24 by 12 m on the slope where its arbor stands, nothing else on it but
+# two people for scale. the ground falls about 1 in 2.3 there, toward 285
+# degrees, so the rows run along the slope, at 15 degrees.
+#
+# there is no synthetic terrain a set can name: the one synthetic model,
+# the terrain package's fixture, rises 62 m a metre to the south. the
+# slope here is the survey's, and the made ground on it is made.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: a field of maize to stand
+  seed: 1
+  light: sun
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-07-30"
+  timeofday: 1400
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      level: 0.5
+      layers:
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "the distillery's"
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "the distillery's"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  set:
+    things:
+      # a person two metres south of the field's south end, the camera's
+      # mark, and one in its middle
+      the study's foot: {kind: human-scale-2m, seed: 1, east: 1664.4, north: 1291.5}
+      the study's heart: {kind: human-scale-2m, seed: 2, east: 1668.0, north: 1305.0}
+    fields:
+      the study:
+        crop: {species: zea-mays}
+        # 24 m along the rows and 12 across, about (1668, 1305)
+        corners:
+          - [1659.10, 1294.96]
+          - [1670.69, 1291.86]
+          - [1676.90, 1315.04]
+          - [1665.31, 1318.14]
+        rows:
+          heading: {value: 15, unit: deg}
+          spacing: {value: 0.76, unit: m}
+        spacing: {value: 0.17, unit: m}
+        near: {value: 12, unit: m}
+        far: {value: 40, unit: m}
+        seed: 3
+  film:
+    width: 540
+    height: 480
+    rays: 2
+    wide: 55
+  cameras:
+    close:
+      title: "at eye height beside the person south of the field, looking north along the rows"
+      wide: 60
+      location:
+        loc_relative:
+          object: the study's foot
+          standoff_x: 1.6
+          standoff_y: -1.9
+          standoff_z: 1.6
+      orientation: {point_to: the study's heart, alpha: -4}
+    above:
+      title: "twelve metres up off the field's west side, down across the rows"
+      wide: 55
+      location:
+        loc_relative:
+          object: the study's heart
+          standoff_x: -18
+          standoff_y: 2
+          standoff_z: 12
+      orientation: {point_to: the study's heart, alpha: -30}

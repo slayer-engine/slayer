@@ -1,0 +1,9 @@
+native-local-sources-check . :: ruby contrib/local-model/native-operators/check-sources.rb
+native-local-freeze . :: ruby contrib/local-model/native-operators/freeze-source.rb
+native-local-audits . :: ruby contrib/local-model/native-operators/check-audits.rb
+native-local-verify-rebuild . :: ruby contrib/local-model/native-operators/verify-rebuild.rb
+native-action-boundary-check . :: ruby contrib/local-model/native-operators/clients/actions/boundary-mutations.rb
+native-local-install-action . :: ruby contrib/local-model/native-operators/install-action-client.rb
+native-local-verify-action . :: ruby contrib/local-model/native-operators/verify-action-client.rb
+native-human-action . :: zsh contrib/local-model/native-operators/call-action.sh
+native-local-catalog . :: ruby contrib/local-model/native-operators/catalog-experiments.rb

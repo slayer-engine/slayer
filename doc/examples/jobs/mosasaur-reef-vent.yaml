@@ -1,0 +1,15 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene:
+  named: mosasaur-reef
+  with:
+    camera: wide
+    shelf: true
+    reef-shoulder: true
+    reef-vent: true
+    light: earth
+    surface: waves
+renderer: cpu
+film: {width: 640, height: 384, rays: 1, exposure: 4.7}
+at: {value: 1.15, unit: s}
+outputs:
+  picture: mosasaur-reef-vent.png

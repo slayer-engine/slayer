@@ -1,0 +1,106 @@
+{
+  "scene": {
+    "name": "Compact authorship studio",
+    "setting": "space",
+    "light": "none",
+    "film": {
+      "width": 320,
+      "height": 192,
+      "rays": 2,
+      "wide": 46,
+      "exposure": 1
+    },
+    "cameras": {
+      "studio": {
+        "location": {
+          "at": [
+            7,
+            -13,
+            6
+          ]
+        },
+        "orientation": {
+          "look_at": [
+            0,
+            0,
+            1.1
+          ]
+        }
+      }
+    },
+    "set": {
+      "things": {}
+    },
+    "world": {
+      "unit": 1,
+      "materials": {
+        "red": {
+          "colour": {
+            "srgb_linear": [
+              0.58,
+              0.05,
+              0.04
+            ]
+          },
+          "source": "eye"
+        },
+        "blue": {
+          "colour": {
+            "srgb_linear": [
+              0.05,
+              0.16,
+              0.55
+            ]
+          },
+          "source": "eye"
+        },
+        "gold": {
+          "colour": {
+            "srgb_linear": [
+              0.63,
+              0.37,
+              0.06
+            ]
+          },
+          "source": "eye"
+        },
+        "pale": {
+          "colour": {
+            "srgb_linear": [
+              0.68,
+              0.64,
+              0.53
+            ]
+          },
+          "source": "eye"
+        }
+      },
+      "boxes": {},
+      "spheres": {},
+      "lamps": {
+        "key": {
+          "at": [
+            -4,
+            -5,
+            7
+          ],
+          "temperature": 4900,
+          "strength": 65,
+          "radius": 0.5,
+          "source": "eye"
+        },
+        "fill": {
+          "at": [
+            4,
+            -1,
+            3.5
+          ],
+          "temperature": 6300,
+          "strength": 20,
+          "radius": 0.75,
+          "source": "eye"
+        }
+      }
+    }
+  }
+}

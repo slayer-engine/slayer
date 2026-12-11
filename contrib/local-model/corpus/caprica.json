@@ -1,0 +1,86 @@
+[
+  {
+    "id": "01-binary-transfer",
+    "group": "binary-amber",
+    "split": "valid",
+    "prompt": "Render a wide black field. Place a small, blown-white star with blue outer glow near the left edge, below centre. Trail several increasingly faint, soft pink and charcoal wisps horizontally to the right. Put a tiny companion speck far to the right. Leave most of the picture black.",
+    "source_job": "doc/examples/system-book/half-portrait/01-binary-transfer-job.yaml"
+  },
+  {
+    "id": "02-amber-crown",
+    "group": "binary-amber",
+    "split": "valid",
+    "prompt": "Render a wide view with a banded cream and pale-blue giant low and a little right of centre. Crop its dark lower edge. Light an upper-left crescent, and hang soft clumps of violet and cyan emission above its cloud tops against a smoky mauve-black background.",
+    "source_job": "doc/examples/system-book/half-portrait/02-amber-crown-job.yaml"
+  },
+  {
+    "id": "03-azure",
+    "group": "azure",
+    "split": "train",
+    "prompt": "Make a quiet near-near-square portrait of a blue banded gas giant. Show the complete globe, centered, about half the frame height, in almost black space with only faint stars. Use muted navy, slate blue and teal cloud belts that slant down toward the right. Keep lighting soft, the top darker, the lower left gently lit, and avoid a bright rim or a visible star.",
+    "source_job": "doc/examples/system-book/half-portrait/03-azure-job.yaml"
+  },
+  {
+    "id": "04-azure-flock",
+    "group": "azure",
+    "split": "train",
+    "prompt": "Make a wide twilight shot above a blue cloud sea. A large pale pterosaur glides toward the right in the foreground with one wing tipped up. Scatter smaller silhouettes above and behind it. Put a tiny warm sun and a fainter cool point high in the clear navy sky.",
+    "source_job": "doc/examples/system-book/half-portrait/04-azure-flock-job.yaml"
+  },
+  {
+    "id": "05-fresno-halo",
+    "group": "fresno",
+    "split": "test",
+    "prompt": "Center a small, complete dark reddish lava globe in a near-square black frame. Trace its irregular polygonal crust with bright orange-white molten seams. Add a restrained, soft red halo close to the globe and leave broad black space around it.",
+    "source_job": "doc/examples/system-book/half-portrait/05-fresno-halo-job.yaml"
+  },
+  {
+    "id": "06-fresno-close",
+    "group": "fresno",
+    "split": "test",
+    "prompt": "Show a tight near-square crop of a lava globe, with its curved horizon crossing the upper quarter and dark space above. Fill the foreground with large burnt-umber crust plates divided by thick, bright golden-white seams. Let the brightest seams glow more strongly toward the bottom right.",
+    "source_job": "doc/examples/system-book/half-portrait/06-fresno-close-job.yaml"
+  },
+  {
+    "id": "07-caprica-quarter",
+    "group": "caprica",
+    "split": "train",
+    "prompt": "Center a complete planet large in a near-square black frame. A rough near-vertical day-night boundary runs just left of centre. The right side has warm amber cloud tops and a slender bright rim. The left side is dim blue charcoal with faint surface features.",
+    "source_job": "doc/examples/system-book/half-portrait/07-caprica-quarter-job.yaml"
+  },
+  {
+    "id": "08-caprica-night",
+    "group": "caprica",
+    "split": "train",
+    "prompt": "Show a complete Earth-like planet against black space and a few faint stars. Its left half fades almost entirely into shadow. Reveal muted blue ocean, dark green ground and mottled pale clouds on the right, with a very soft blue limb.",
+    "source_job": "doc/examples/system-book/half-portrait/08-caprica-night-job.yaml"
+  },
+  {
+    "id": "09-caprica-deck",
+    "group": "caprica",
+    "split": "train",
+    "prompt": "Make a tight near-square orbital crop. A warm orange cloud deck fills the right two thirds and sweeps beyond the right and lower edges. Keep black space on the left of a bright curved limb. Show ridges and a small textured cloud whorl near the centre-right, fading to shadow farther right.",
+    "source_job": "doc/examples/system-book/half-portrait/09-caprica-deck-job.yaml"
+  },
+  {
+    "id": "10-caprica-terminator",
+    "group": "caprica",
+    "split": "train",
+    "prompt": "Frame a large planet cut off by the left and bottom of a near-square image, with its bright orange limb bowing around the top-right. Place a ragged, nearly vertical shadow boundary left of centre. Show textured amber cloud tops to its right and dim blue charcoal to its left.",
+    "source_job": "doc/examples/system-book/half-portrait/10-caprica-terminator-job.yaml"
+  },
+  {
+    "id": "11-caprica-fresno",
+    "group": "fresno",
+    "split": "test",
+    "prompt": "Place a half-lit blue and green cloud-covered planet low in a near-square view, with the right side lit and the left nearly black. A very small glowing white-orange body hangs directly above it. Scatter many sharp faint stars through the black sky and give the larger planet a thin pale rim.",
+    "source_job": "doc/examples/system-book/half-portrait/11-caprica-fresno-job.yaml"
+  },
+  {
+    "id": "12-amber",
+    "group": "binary-amber",
+    "split": "valid",
+    "prompt": "Center a large complete gas giant in a near-square portrait. Use bright cream, pearl gray and warm tan cloud bands running diagonally upward to the right. Light most of the globe, and put a soft white halo just behind its upper-left edge against otherwise black space.",
+    "source_job": "doc/examples/system-book/half-portrait/12-amber-job.yaml"
+  }
+]

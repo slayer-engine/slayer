@@ -1,0 +1,940 @@
+{
+  "schema": 1,
+  "programs": {
+    "single-operator": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/SingleRequest.swift",
+          "sha256": "8d704880c23d36077ed5fb8a53879f4fcac978855ada9c6d77efe637e1cb0bd2",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleRequest.swift"
+        },
+        {
+          "path": "src/shared/SingleOperator.swift",
+          "sha256": "ef3f6f5e8f89e09bfc530db7c65fe2fc44c786cffb86266016bff6728408332b",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleOperator.swift"
+        }
+      ],
+      "status": "qualified direct final readout",
+      "origin_run": "qwen35-single-operator.20261130-081202-f403c4"
+    },
+    "single-early": {
+      "sources": [
+        {
+          "path": "src/single-early/ProbeModel.swift",
+          "sha256": "c297541fc6bfdb5ef9e9b923c1f8cbff92988f3cc5e7ecf2467c125b58bc0497",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/PrefixSchedule.swift",
+          "sha256": "bb1f5dc07fb9b03c3ed45d5a9650f2050782147e3af6e17479a43697ad4b5870",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixSchedule.swift"
+        },
+        {
+          "path": "src/shared/PrefixTypes.swift",
+          "sha256": "ac2694bbfa7f67eba91cf07cd6cefcd61db16816d5dd2c3da349ab4871bef1a2",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixTypes.swift"
+        },
+        {
+          "path": "src/shared/PrefixLibrary.swift",
+          "sha256": "08a105797191d010380501b9bd8fe0df903e1d1f12c764af968126f96eef8a12",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixLibrary.swift"
+        },
+        {
+          "path": "src/shared/DirectEarlyRequest.swift",
+          "sha256": "cc3fe28b99ecf3c0a25a8e4d5edc8e7f8bcc41b25b29b573acdbe9367b013640",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyRequest.swift"
+        },
+        {
+          "path": "src/shared/DirectEarlyOperator.swift",
+          "sha256": "4a61c1b4e254c6be4e6bbd577e7a750e3a5d7adc386688e42d727cbc68ba3904",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyOperator.swift"
+        }
+      ],
+      "status": "qualified direct early readout",
+      "origin_run": "qwen35-single-early.20261130-103557-8b4fb6"
+    },
+    "intent-operator": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/NoopHead.swift"
+        },
+        {
+          "path": "src/intent-operator/OperatorLibrary.swift",
+          "sha256": "46a71745144629e5b0a2eaa0162d16142a8f9d9f475818eb668a73d8df83ada9",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/SingleRequest.swift",
+          "sha256": "8d704880c23d36077ed5fb8a53879f4fcac978855ada9c6d77efe637e1cb0bd2",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/SingleRequest.swift"
+        },
+        {
+          "path": "src/shared/IntentChoice.swift",
+          "sha256": "002eaabf6092a9ec43aeb4ef6add6c64f702073928353df1fddf85097f9a1fbd",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentChoice.swift"
+        },
+        {
+          "path": "src/shared/IntentHead.swift",
+          "sha256": "d5b891465fe3e961f52d56e378877f72dbd02957135babd13c66cf4c70491367",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentHead.swift"
+        },
+        {
+          "path": "src/shared/IntentGenerate.swift",
+          "sha256": "3f63d839a714ff5726ebf611f336f282b3b020e5dcf9989c152a8c12c23648d0",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentGenerate.swift"
+        },
+        {
+          "path": "src/shared/IntentOperator.swift",
+          "sha256": "4a7a3786d268315ca00fcdceb292476353fc0f83a14bab48d5ffef9607d5398e",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentOperator.swift"
+        }
+      ],
+      "status": "native preserved; action-refiner candidate rejected on fresh96",
+      "origin_run": "qwen35-action-intent-scoped.20261130-114225-a55d42"
+    },
+    "bounded-stream": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/StreamRequest.swift",
+          "sha256": "489eb161483cebbab77bc9ca6aabe2a5378100559044672666f68c9aefd84ba9",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamRequest.swift"
+        },
+        {
+          "path": "src/shared/StreamDeadline.swift",
+          "sha256": "7be6c5b3b3053b9161b0545ed88bf2745c3ae9eedaa1a98cbed0cca60a89fdd1",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamDeadline.swift"
+        },
+        {
+          "path": "src/shared/BoundedStream.swift",
+          "sha256": "1e42ce478e784c6d75fb258ca84492ec16f6e45a42c2a2f821f8eb388b445183",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/BoundedStream.swift"
+        }
+      ],
+      "status": "qualified bounded transport",
+      "origin_run": "qwen35-bounded-stream.20261130-123840-048fc2"
+    },
+    "feature-export": {
+      "sources": [
+        {
+          "path": "src/feature-export/ProbeModel.swift",
+          "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+          "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/Common.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/FeatureExport.swift",
+          "sha256": "994138322e8767be4e32037318e12121c28ec523964f07a69e66556a09129d5a",
+          "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/FeatureExport.swift"
+        }
+      ],
+      "status": "qualified feature extraction",
+      "origin_run": "qwen35-definition-noop-fit.20261130-122620-365193"
+    },
+    "fit-heads": {
+      "sources": [
+        {
+          "path": "src/shared/Ridge.swift",
+          "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+          "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/Ridge.swift"
+        },
+        {
+          "path": "src/shared/FitHeads.swift",
+          "sha256": "1d878c708ab777c37157ad5f997c8090cf702fafeb5bff143c85115765fe48e3",
+          "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/FitHeads.swift"
+        }
+      ],
+      "status": "audited CPU readout learner",
+      "origin_run": "qwen35-definition-noop-fit.20261130-122620-365193"
+    },
+    "early-feature-export-696": {
+      "sources": [
+        {
+          "path": "src/feature-export/ProbeModel.swift",
+          "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+          "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/Common.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/Transport.swift",
+          "sha256": "15864b9ca9b774f9756b4492d68e94fa217b179275a767f09bc9e7c3b53971da",
+          "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/Transport.swift"
+        },
+        {
+          "path": "src/shared/EarlyFeatureExport.swift",
+          "sha256": "8d95241a5f7002d6755e00f1c794af1a47fb69ffa87476f707014e3be5f73610",
+          "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/EarlyFeatureExport.swift"
+        }
+      ],
+      "status": "diagnostic only; no J advantage observed",
+      "origin_run": "qwen35-early-action-features.20261130-120939-d1b0dc"
+    },
+    "batched-operator": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/SingleRequest.swift",
+          "sha256": "8d704880c23d36077ed5fb8a53879f4fcac978855ada9c6d77efe637e1cb0bd2",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleRequest.swift"
+        },
+        {
+          "path": "batch/BatchPlan.swift",
+          "sha256": "28f14dbf190a93ae36127641dfdc8ad3bfb0a270ff57586cee6af207920b0f6f",
+          "origin": "Maintained bounded batch experiment"
+        },
+        {
+          "path": "batch/BatchedOperator.swift",
+          "sha256": "2340f81bf685af08b0784a713d59dc5282b95a69190718f84545e3cb34ec5d99",
+          "origin": "Maintained bounded batch experiment"
+        },
+        {
+          "path": "src/shared/StreamDeadline.swift",
+          "sha256": "7be6c5b3b3053b9161b0545ed88bf2745c3ae9eedaa1a98cbed0cca60a89fdd1",
+          "origin": "Maintained bounded batch experiment"
+        }
+      ]
+    },
+    "gadget-intent-prefix": {
+      "sources": [
+        {
+          "path": "src/single-early/ProbeModel.swift",
+          "sha256": "c297541fc6bfdb5ef9e9b923c1f8cbff92988f3cc5e7ecf2467c125b58bc0497",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/PrefixSchedule.swift",
+          "sha256": "bb1f5dc07fb9b03c3ed45d5a9650f2050782147e3af6e17479a43697ad4b5870",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixSchedule.swift"
+        },
+        {
+          "path": "src/shared/PrefixTypes.swift",
+          "sha256": "ac2694bbfa7f67eba91cf07cd6cefcd61db16816d5dd2c3da349ab4871bef1a2",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixTypes.swift"
+        },
+        {
+          "path": "src/shared/PrefixLibrary.swift",
+          "sha256": "08a105797191d010380501b9bd8fe0df903e1d1f12c764af968126f96eef8a12",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixLibrary.swift"
+        },
+        {
+          "path": "src/shared/DirectEarlyRequest.swift",
+          "sha256": "cc3fe28b99ecf3c0a25a8e4d5edc8e7f8bcc41b25b29b573acdbe9367b013640",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyRequest.swift"
+        },
+        {
+          "path": "src/intent-prefix/IntentPrefixStudy.swift",
+          "sha256": "bf11344a77b9efb2030118aa69e9041f75bad509cfe8dbf112d92bde1b2c2a3b",
+          "origin": "repository study source"
+        }
+      ],
+      "status": "experimental gadget intent layer cutoff",
+      "origin_run": "qwen35-gadget-intent-prefix"
+    },
+    "gadget-intent-features": {
+      "sources": [
+        {
+          "path": "src/single-early/ProbeModel.swift",
+          "sha256": "c297541fc6bfdb5ef9e9b923c1f8cbff92988f3cc5e7ecf2467c125b58bc0497",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/PrefixSchedule.swift",
+          "sha256": "bb1f5dc07fb9b03c3ed45d5a9650f2050782147e3af6e17479a43697ad4b5870",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixSchedule.swift"
+        },
+        {
+          "path": "src/shared/PrefixTypes.swift",
+          "sha256": "ac2694bbfa7f67eba91cf07cd6cefcd61db16816d5dd2c3da349ab4871bef1a2",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixTypes.swift"
+        },
+        {
+          "path": "src/intent-readout/IntentFeatures.swift",
+          "sha256": "7c99e975af92d7b064e0c061884c686433beb24eef32d2859e8163db064b4164",
+          "origin": "repository study source"
+        }
+      ],
+      "status": "experimental intent readout",
+      "origin_run": "qwen35-gadget-intent-readout"
+    },
+    "fit-gadget-intent-readout": {
+      "sources": [
+        {
+          "path": "src/shared/Ridge.swift",
+          "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+          "origin": "repository study source"
+        },
+        {
+          "path": "src/intent-readout/FitIntentReadout.swift",
+          "sha256": "eebcd88dcc11e5bbfeba3d85199b21312f05161c23a06cb4498906654f49cec3",
+          "origin": "repository study source"
+        }
+      ],
+      "status": "experimental intent readout",
+      "origin_run": "qwen35-gadget-intent-readout"
+    }
+  },
+  "audits": {
+    "single-request": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/SingleRequest.swift",
+          "sha256": "8d704880c23d36077ed5fb8a53879f4fcac978855ada9c6d77efe637e1cb0bd2",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleRequest.swift"
+        },
+        {
+          "path": "src/audits/SingleRequestAudit.swift",
+          "sha256": "efdaaf0af9e4c9f750813b3ec0e125bb0bb73e95d3027f580e26ef000e471bef",
+          "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleRequestAudit.swift"
+        }
+      ]
+    },
+    "early-request": {
+      "sources": [
+        {
+          "path": "src/single-early/ProbeModel.swift",
+          "sha256": "c297541fc6bfdb5ef9e9b923c1f8cbff92988f3cc5e7ecf2467c125b58bc0497",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/PrefixSchedule.swift",
+          "sha256": "bb1f5dc07fb9b03c3ed45d5a9650f2050782147e3af6e17479a43697ad4b5870",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixSchedule.swift"
+        },
+        {
+          "path": "src/shared/PrefixTypes.swift",
+          "sha256": "ac2694bbfa7f67eba91cf07cd6cefcd61db16816d5dd2c3da349ab4871bef1a2",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixTypes.swift"
+        },
+        {
+          "path": "src/shared/PrefixLibrary.swift",
+          "sha256": "08a105797191d010380501b9bd8fe0df903e1d1f12c764af968126f96eef8a12",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixLibrary.swift"
+        },
+        {
+          "path": "src/shared/DirectEarlyRequest.swift",
+          "sha256": "cc3fe28b99ecf3c0a25a8e4d5edc8e7f8bcc41b25b29b573acdbe9367b013640",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyRequest.swift"
+        },
+        {
+          "path": "src/audits/DirectEarlyAudit.swift",
+          "sha256": "e8a54f1da8c5c0b0528f946aacd6730b703b701b80e10c505b7b4925a1910e6c",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyAudit.swift"
+        }
+      ]
+    },
+    "prefix-schedule": {
+      "sources": [
+        {
+          "path": "src/single-early/ProbeModel.swift",
+          "sha256": "c297541fc6bfdb5ef9e9b923c1f8cbff92988f3cc5e7ecf2467c125b58bc0497",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/PrefixSchedule.swift",
+          "sha256": "bb1f5dc07fb9b03c3ed45d5a9650f2050782147e3af6e17479a43697ad4b5870",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixSchedule.swift"
+        },
+        {
+          "path": "src/shared/PrefixTypes.swift",
+          "sha256": "ac2694bbfa7f67eba91cf07cd6cefcd61db16816d5dd2c3da349ab4871bef1a2",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixTypes.swift"
+        },
+        {
+          "path": "src/shared/PrefixLibrary.swift",
+          "sha256": "08a105797191d010380501b9bd8fe0df903e1d1f12c764af968126f96eef8a12",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixLibrary.swift"
+        },
+        {
+          "path": "src/shared/DirectEarlyRequest.swift",
+          "sha256": "cc3fe28b99ecf3c0a25a8e4d5edc8e7f8bcc41b25b29b573acdbe9367b013640",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyRequest.swift"
+        },
+        {
+          "path": "src/audits/PrefixScheduleAudit.swift",
+          "sha256": "4f320dad8acc6db5f2caa86f225b4c66496a96628c78932c809350e4c9fb7b23",
+          "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixScheduleAudit.swift"
+        }
+      ]
+    },
+    "intent-choice": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/NoopHead.swift"
+        },
+        {
+          "path": "src/intent-operator/OperatorLibrary.swift",
+          "sha256": "46a71745144629e5b0a2eaa0162d16142a8f9d9f475818eb668a73d8df83ada9",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/SingleRequest.swift",
+          "sha256": "8d704880c23d36077ed5fb8a53879f4fcac978855ada9c6d77efe637e1cb0bd2",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/SingleRequest.swift"
+        },
+        {
+          "path": "src/shared/IntentChoice.swift",
+          "sha256": "002eaabf6092a9ec43aeb4ef6add6c64f702073928353df1fddf85097f9a1fbd",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentChoice.swift"
+        },
+        {
+          "path": "src/shared/IntentHead.swift",
+          "sha256": "d5b891465fe3e961f52d56e378877f72dbd02957135babd13c66cf4c70491367",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentHead.swift"
+        },
+        {
+          "path": "src/shared/IntentGenerate.swift",
+          "sha256": "3f63d839a714ff5726ebf611f336f282b3b020e5dcf9989c152a8c12c23648d0",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentGenerate.swift"
+        },
+        {
+          "path": "src/audits/IntentChoiceAudit.swift",
+          "sha256": "1ae000732cbb6282f71e532b16b73660077f91c771d19a26255b13fdf7a983b4",
+          "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentChoiceAudit.swift"
+        }
+      ]
+    },
+    "stream-request": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/StreamRequest.swift",
+          "sha256": "489eb161483cebbab77bc9ca6aabe2a5378100559044672666f68c9aefd84ba9",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamRequest.swift"
+        },
+        {
+          "path": "src/shared/StreamDeadline.swift",
+          "sha256": "7be6c5b3b3053b9161b0545ed88bf2745c3ae9eedaa1a98cbed0cca60a89fdd1",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamDeadline.swift"
+        },
+        {
+          "path": "src/audits/StreamRequestAudit.swift",
+          "sha256": "7b3372e6b5f2c5c499706dfbba002a0e43e2d90b9edd4e2c689b78a7198344cb",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamRequestAudit.swift"
+        }
+      ]
+    },
+    "stream-deadline-probe": {
+      "sources": [
+        {
+          "path": "src/single-operator/ProbeModel.swift",
+          "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/ProbeModel.swift"
+        },
+        {
+          "path": "src/shared/GatedDelta.swift",
+          "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/GatedDelta.swift"
+        },
+        {
+          "path": "src/shared/Common.swift",
+          "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/Common.swift"
+        },
+        {
+          "path": "src/shared/FullHeadProjection.swift",
+          "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/FullHeadProjection.swift"
+        },
+        {
+          "path": "src/shared/OperatorProjection.swift",
+          "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorProjection.swift"
+        },
+        {
+          "path": "src/shared/NoopFeature.swift",
+          "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopFeature.swift"
+        },
+        {
+          "path": "src/shared/NoopHead.swift",
+          "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopHead.swift"
+        },
+        {
+          "path": "src/single-operator/OperatorLibrary.swift",
+          "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorLibrary.swift"
+        },
+        {
+          "path": "src/shared/StreamRequest.swift",
+          "sha256": "489eb161483cebbab77bc9ca6aabe2a5378100559044672666f68c9aefd84ba9",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamRequest.swift"
+        },
+        {
+          "path": "src/shared/StreamDeadline.swift",
+          "sha256": "7be6c5b3b3053b9161b0545ed88bf2745c3ae9eedaa1a98cbed0cca60a89fdd1",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamDeadline.swift"
+        },
+        {
+          "path": "src/audits/StreamDeadlineProbe.swift",
+          "sha256": "1adae48f35b85721b0c7a198e18c6d0d35b398dfdf659072a1a8059d944fd3d7",
+          "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamDeadlineProbe.swift"
+        }
+      ]
+    },
+    "batch-plan": {
+      "sources": [
+        {
+          "path": "batch/BatchPlan.swift",
+          "sha256": "28f14dbf190a93ae36127641dfdc8ad3bfb0a270ff57586cee6af207920b0f6f",
+          "origin": "New maintained batching experiment"
+        },
+        {
+          "path": "batch/BatchPlanAudit.swift",
+          "sha256": "d4201b83b7ff599d000e1d6da649fb6c2f78fd654998d77185d7a7f527e02cda",
+          "origin": "New maintained batching experiment"
+        }
+      ]
+    }
+  },
+  "imported_at": "2026-11-30T13:23:17Z"
+}

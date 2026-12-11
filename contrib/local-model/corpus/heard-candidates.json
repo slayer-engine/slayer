@@ -1,0 +1,147 @@
+[
+  {
+    "id": "house-of-suns-keck",
+    "prompt": "Make a ground-level night still at an observatory on a barren ridge. Put a large pale gray segmented dome just right of centre, facing the viewer at an angle, with a dark open slit and a smaller square tower behind it. Keep the foreground dark ochre and the sky deep blue with many faint stars.",
+    "reference": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/cases/house-of-suns-keck-0/frame-005848.png",
+    "frame": 5848,
+    "seconds": 243.66666666666666,
+    "authored_source": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/screenplay.json",
+    "shot_index": 37,
+    "target": {
+      "stage": "kecks",
+      "eye": [
+        65,
+        16,
+        -110
+      ],
+      "look": [
+        0,
+        48,
+        30
+      ],
+      "wide_degrees": 75,
+      "exposure": 1.4,
+      "sun_altitude_range": [
+        -15,
+        -15
+      ],
+      "interior": false
+    }
+  },
+  {
+    "id": "owl",
+    "prompt": "Look down into a huge partly open telescope enclosure at dusk. Put a curved dark shell on the left and expose the central steel lattice. Cluster low geometric buildings around its base, with four or five warm pools of light on the cold blue-gray ground. Use a rusty dark sky with faint stars.",
+    "reference": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/cases/owl-0/frame-001920.png",
+    "frame": 1920,
+    "seconds": 80.0,
+    "authored_source": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/screenplay.json",
+    "shot_index": 16,
+    "target": {
+      "stage": "owl",
+      "eye": [
+        290,
+        150,
+        -355
+      ],
+      "look": [
+        0,
+        38,
+        45
+      ],
+      "wide_degrees": 68,
+      "exposure": 2.0,
+      "sun_altitude_range": [
+        -12,
+        -12
+      ],
+      "interior": null
+    }
+  },
+  {
+    "id": "found-something-keck-night-laser",
+    "prompt": "Make a wide night view over a dark uneven summit. Place two small observatory domes and their low connecting structures close to the horizon, slightly to the right. Keep the foreground nearly black and the buildings subdued. Use a deep blue sky with scattered stars and restrained warm glints.",
+    "reference": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/cases/found-something-keck-night-laser-0/frame-001484.png",
+    "frame": 1484,
+    "seconds": 61.833333333333336,
+    "authored_source": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/screenplay.json",
+    "shot_index": 12,
+    "target": {
+      "stage": "kecks",
+      "eye": [
+        100,
+        45,
+        210
+      ],
+      "look": [
+        -30,
+        13,
+        0
+      ],
+      "wide_degrees": 68,
+      "exposure": 1.4,
+      "sun_altitude_range": [
+        2.5,
+        1.5
+      ],
+      "interior": false
+    }
+  },
+  {
+    "id": "elt-everywhere-above-us",
+    "prompt": "Center a large pale dome on a flat dusty plateau beneath a very dense star field. Frame the entire dome close enough to see tall segmented ribs and an open dark slit on the upper right. Give the shell warm side light and keep the surroundings spare.",
+    "reference": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/cases/elt-everywhere-above-us-0/frame-006024.png",
+    "frame": 6024,
+    "seconds": 251.0,
+    "authored_source": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/screenplay.json",
+    "shot_index": 38,
+    "target": {
+      "stage": "elt",
+      "eye": [
+        75,
+        32,
+        -116
+      ],
+      "look": [
+        0,
+        44,
+        -6
+      ],
+      "wide_degrees": 70,
+      "exposure": 1.4,
+      "sun_altitude_range": [
+        -15,
+        -15
+      ],
+      "interior": false
+    }
+  },
+  {
+    "id": "rubin-sunset",
+    "prompt": "Use a low distant view of an observatory at the end of dusk. Set a squat dark blocky dome just left of centre and several smaller structures along a low brown ridge. Put a small warm disk near the right horizon. Leave the foreground nearly black and the starry sky muted brown-red.",
+    "reference": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/cases/rubin-sunset-0/frame-001048.png",
+    "frame": 1048,
+    "seconds": 43.666666666666664,
+    "authored_source": "frames/2026-11-18-heard-v11-heroes-oxcart-rays4/screenplay.json",
+    "shot_index": 7,
+    "target": {
+      "stage": "rubin",
+      "eye": [
+        70,
+        10,
+        125
+      ],
+      "look": [
+        0,
+        9,
+        -70
+      ],
+      "wide_degrees": 68,
+      "exposure": 1.7,
+      "sun_altitude_range": [
+        5,
+        -2
+      ],
+      "interior": false
+    }
+  }
+]

@@ -1,0 +1,3 @@
+# the last check before a release is tagged; its README is
+# tools/ship-ready/README.md
+ship-ready . :: /bin/sh tools/ship-ready/ship-ready.sh

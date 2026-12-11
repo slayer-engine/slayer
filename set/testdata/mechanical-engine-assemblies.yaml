@@ -1,0 +1,88 @@
+# Installed and exploded views of the five mechanical engines.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Mechanical engine assemblies
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 1040, height: 650, rays: 2, wide: 38, exposure: 1.22}
+  cameras:
+    merlin-assembled:
+      title: Rolls-Royce Merlin V12 assembled
+      location: {at: [2.48, 3.22, 2.1]}
+      orientation: {look_at: [0, 0, 0.46]}
+    merlin-exploded:
+      title: Rolls-Royce Merlin V12 exploded
+      location: {at: [36.44, 5.3, 3.75]}
+      orientation: {look_at: [32, 0, 0.56]}
+    shvetsov-assembled:
+      title: Shvetsov ASh-73TK assembled
+      location: {at: [66.2, 3.68, 1.78]}
+      orientation: {look_at: [64, 0, 0.79]}
+    shvetsov-exploded:
+      title: Shvetsov ASh-73TK exploded
+      location: {at: [100.27, 3.65, 2.78]}
+      orientation: {look_at: [96, 0, 0.6]}
+    kuznetsov-assembled:
+      title: Kuznetsov NK-12 assembled
+      location: {at: [138.4, 12.8, 6.1]}
+      orientation: {look_at: [128, 0, 2.48]}
+    kuznetsov-exploded:
+      title: Kuznetsov NK-12 exploded
+      location: {at: [173.7, 12.9, 7.65]}
+      orientation: {look_at: [160, 1, 2.62]}
+    ducati-assembled:
+      title: Ducati Desmosedici Stradale assembled
+      location: {at: [193.43, 1.45, 1.02]}
+      orientation: {look_at: [192, 0, 0.27]}
+    ducati-exploded:
+      title: Ducati Desmosedici Stradale exploded
+      location: {at: [226.28, 2.78, 2.2]}
+      orientation: {look_at: [224, 0, 0.4]}
+    detroit-assembled:
+      title: Detroit Diesel 8V-71 assembled
+      location: {at: [258.5, 2.82, 1.89]}
+      orientation: {look_at: [256, 0, 0.46]}
+    detroit-exploded:
+      title: Detroit Diesel 8V-71 exploded
+      location: {at: [292.75, 4.77, 3.78]}
+      orientation: {look_at: [288, 0, 0.55]}
+  recipes:
+    merlin-assembled: {gadget-engine: {kind: merlin-v12}}
+    merlin-exploded: {gadget-engine: {kind: merlin-v12, component: exploded}}
+    shvetsov-assembled: {gadget-engine: {kind: shvetsov-ash-73tk}}
+    shvetsov-exploded: {gadget-engine: {kind: shvetsov-ash-73tk, component: exploded}}
+    kuznetsov-assembled: {gadget-engine: {kind: kuznetsov-nk-12}}
+    kuznetsov-exploded: {gadget-engine: {kind: kuznetsov-nk-12, component: exploded}}
+    ducati-assembled: {gadget-engine: {kind: desmosedici-stradale}}
+    ducati-exploded: {gadget-engine: {kind: desmosedici-stradale, component: exploded}}
+    detroit-assembled: {gadget-engine: {kind: detroit-diesel-8v-71}}
+    detroit-exploded: {gadget-engine: {kind: detroit-diesel-8v-71, component: exploded}}
+  set:
+    things:
+      merlin-assembled: {recipe: merlin-assembled, seed: 5, complexity: demo, east: 0, north: 0}
+      merlin-exploded: {recipe: merlin-exploded, seed: 5, complexity: demo, east: 32, north: 0}
+      shvetsov-assembled: {recipe: shvetsov-assembled, seed: 5, complexity: demo, east: 64, north: 0}
+      shvetsov-exploded: {recipe: shvetsov-exploded, seed: 5, complexity: demo, east: 96, north: 0}
+      kuznetsov-assembled: {recipe: kuznetsov-assembled, seed: 5, complexity: demo, east: 128, north: 0}
+      kuznetsov-exploded: {recipe: kuznetsov-exploded, seed: 5, complexity: demo, east: 160, north: 0}
+      ducati-assembled: {recipe: ducati-assembled, seed: 5, complexity: demo, east: 192, north: 0}
+      ducati-exploded: {recipe: ducati-exploded, seed: 5, complexity: demo, east: 224, north: 0}
+      detroit-assembled: {recipe: detroit-assembled, seed: 5, complexity: demo, east: 256, north: 0}
+      detroit-exploded: {recipe: detroit-exploded, seed: 5, complexity: demo, east: 288, north: 0}
+  world:
+    unit: 1
+    suns:
+      key:
+        toward: [1.4, 1.8, 2.4]
+        colour: {srgb_linear: [1.85, 1.65, 1.49]}
+        source: eye
+      fill:
+        toward: [-1.4, 0.3, 1.45]
+        colour: {srgb_linear: [0.72, 0.90, 1.17]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.08, 0.094, 0.118]}
+      zenith: {srgb_linear: [0.08, 0.094, 0.118]}
+      ground: {srgb_linear: [0.08, 0.094, 0.118]}
+      source: eye

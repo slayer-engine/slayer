@@ -1,0 +1,55 @@
+# The 1955–56 concept shown in North American Rockwell SD72-SH-0003,
+# Exhibit 2. The four attached effects and the exterior are visual studies.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Four exhausts on the early WS-110A study
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 1120, height: 700, rays: 2, wide: 42, exposure: 1}
+  cameras:
+    flight:
+      title: Early WS-110A with its floating wing panels
+      location: {at: [-79, 30, 50]}
+      orientation: {look_at: [0, -4, 0]}
+    tail:
+      title: Close view of the four afterburner plumes
+      location: {at: [24, -64, 21]}
+      orientation: {look_at: [0, -11, 0]}
+    plan:
+      title: Canards, pod tails and floating wing panels
+      location: {at: [25, 62, 103]}
+      orientation: {look_at: [0, -4, 0]}
+    turbojet:
+      title: YJ93 display mounted afterburner
+      location: {at: [-160.5, 15, 5.5]}
+      orientation: {look_at: [-163.4, 0, 0.65]}
+    turbofan:
+      title: F110 display mounted afterburner
+      location: {at: [162.2, 13, 4.9]}
+      orientation: {look_at: [157.45, 0, 0.8]}
+  recipes:
+    early-concept: {jet-display: {kind: ws110a-study, afterburner: true}}
+    yj93-lit: {jet-display: {kind: yj93, afterburner: true}}
+    f110-lit: {jet-display: {kind: f110, afterburner: true}}
+  set:
+    things:
+      aircraft: {recipe: early-concept, seed: 5, complexity: demo, east: 0, north: 0}
+      turbojet: {recipe: yj93-lit, seed: 5, complexity: demo, east: -162, north: 0}
+      turbofan: {recipe: f110-lit, seed: 5, complexity: demo, east: 159, north: 0}
+  world:
+    unit: 1
+    suns:
+      sunset:
+        toward: [-1.8, 1.2, 0.9]
+        colour: {srgb_linear: [1.77, 1.27, 0.9]}
+        source: eye
+      sky-fill:
+        toward: [1.5, -0.65, 1.8]
+        colour: {srgb_linear: [0.54, 0.71, 1.03]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.17, 0.135, 0.17]}
+      zenith: {srgb_linear: [0.048, 0.068, 0.114]}
+      ground: {srgb_linear: [0.037, 0.049, 0.077]}
+      source: eye

@@ -1,0 +1,2 @@
+sources-fetch . :: go -C door build -o ../bin/slayer ./cmd/slayer
+sources-fetch . :: bin/slayer sources fetch

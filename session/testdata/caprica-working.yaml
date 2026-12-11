@@ -1,0 +1,115 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+# One fictional system, reduced: a wind-fed binary with a dropped dwarf, a
+# rocky planet that circles it, and Azure, a blue ice-rich giant, with one
+# wisp of wind and one spot. Distances in the map are in thousands of
+# kilometres. The other caprica-*.yaml files here add to this one.
+scene:
+  name: Caprica and the wind-fed binary
+  seed: 271
+  setting: space
+  light: none
+  film:
+    width: 1280
+    height: 800
+    rays: 2
+    exposure: 0.00006
+    wide: 36
+    print: {knee: 0.72, top: 5, source: eye}
+  cameras:
+    transfer:
+      title: A long arc of wind curls from the blue-white primary toward the dwarf
+      location: {at: [-9365550.73927, 2360402.89876, 880497.173294]}
+      orientation: {look_at: [-7058664.5976, 1601816.01642, 0]}
+      wide: 38
+    azure-orbit:
+      title: Azure, a blue ice-rich giant (proposed)
+      location: {at: [-3830600, 2213848.79561, 60]}
+      orientation: {look_at: [-3830749.61307, 2213848.79561, 0]}
+      wide: 40
+  world:
+    unit: 1000000
+    sky:
+      stars: {seed: 29, share: 0.06, size: 0.5, bright: 0.9}
+      source: eye
+    binaries:
+      pair:
+        generate:
+          primary: {mass: 2.45, age: 1.2e7}
+          companion: {mass: 0.62, temperature: 7400, radius: 0.0122}
+          separation: 9.2
+          eccentricity: 0.16
+          drop:
+            mass: 0.1
+            temperature: 3000
+            age: 1.0e9
+            distance: 48
+            phase: 8
+            made_up: true
+        drop_at: [-374.139656, -1027.940256, 0]
+        time: 4
+    bodies:
+      caprica:
+        generate:
+          mass: 1
+          makeup: {metal: 0.32, rock: 0.6798, ice: 0.0002, gas: 0}
+          tilt: 0
+          flux: 1
+          age: 4.5e9
+          seed: 1
+          locked: true
+          air_look:
+            height_km: 17
+            loss_per_km: 0.006
+            colour: [0.26, 0.59, 1]
+            made_up: true
+          clouds:
+            base: 3
+            top: 18
+            cover: 0.49
+            loss: 0.18
+            weather: soft-bands
+            storm_turn: 0.8
+            made_up: true
+        circles: pair
+        phase: 70
+        detail: 5
+      azure:
+        generate:
+          mass: 17.15
+          makeup: {metal: 0.03, rock: 0.12, ice: 0.70, gas: 0.15}
+          day: 16
+          tilt: 20
+          distance: 20
+          sun: {mass: 2.45, luminosity: 50.6292440418}
+          age: 1.2e7
+          seed: 29
+          giant_look:
+            made_up: true
+            paints: [[0.03, 0.08, 0.2], [0.12, 0.42, 0.65], [0.58, 0.85, 0.9], [0.08, 0.25, 0.5], [0.25, 0.65, 0.75], [0.04, 0.12, 0.3], [0.45, 0.7, 0.85]]
+            roil: 0.09
+            shear: 5
+            grain: 0.06
+            fine: 0.04
+            mottle: 0.4
+            jets: 14
+        middle: [-3830749.61307, 2213848.79561, 0]
+        detail: 3
+    spots:
+      polar-light:
+        at: [-6863858.80009, 2228389.366, 365]
+        aim: [227.525248413, 20.7908954755, -195]
+        cone: 27
+        soft: 9
+        temperature: 13000
+        strength: 5.4e9
+        source: eye
+    wisps:
+      wind-core-01:
+        middle: [-6822984.88263, 2212992.20728, 0]
+        radius: 109593.8
+        thick: 0.000009
+        seed: 10
+        scale: 21544.08
+        amount: 0.83
+        colour: {srgb_linear: [0.85, 0.26, 0.11]}
+        source: eye

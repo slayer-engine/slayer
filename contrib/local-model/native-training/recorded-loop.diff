@@ -1,0 +1,141 @@
+--- MLXLLM/LoraTrain.swift
++++ recorded/ExperimentTrain.swift
+@@ -3,12 +3,24 @@
+ import Foundation
+ import MLX
+ import MLXLMCommon
++import MLXLLM
+ import MLXNN
+ import MLXOptimizers
+ 
+-/// Equivalent to `lora.py/iterate_batches()`. Used internally by ``LoRATrain``.
+-struct LoRABatchIterator: Sequence, IteratorProtocol {
++/// Equivalent to `lora.py/iterate_batches()`. Used internally by ``ExperimentLoRATrain``.
++struct ExperimentRandom: RandomNumberGenerator {
++ var state:UInt64=2026113002
++ mutating func next()->UInt64 {
++  state &+= 0x9e3779b97f4a7c15
++  var z=state
++  z=(z ^ (z>>30)) &* 0xbf58476d1ce4e5b9
++  z=(z ^ (z>>27)) &* 0x94d049bb133111eb
++  return z ^ (z>>31)
++ }
++}
+ 
++struct ExperimentBatchIterator: Sequence, IteratorProtocol {
++
+     let dataset: [String]
+     let batchSize: Int
+     let tokenizer: Tokenizer
+@@ -17,6 +29,7 @@
+ 
+     var indices: [Int]
+     var index = 0
++    var generator=ExperimentRandom()
+ 
+     public init(dataset: [String], tokenizer: Tokenizer, batchSize: Int, train: Bool) {
+         self.dataset = dataset
+@@ -26,7 +39,7 @@
+ 
+         self.indices = Array(0 ..< dataset.count)
+         if train {
+-            indices.shuffle()
++            indices.shuffle(using: &generator)
+         }
+     }
+ 
+@@ -36,7 +49,7 @@
+                 return nil
+             }
+ 
+-            indices.shuffle()
++            indices.shuffle(using: &generator)
+             index = 0
+         }
+ 
+@@ -61,6 +74,7 @@
+             batchArray[j, 0 ..< l] = MLXArray(b)
+         }
+ 
++        if train { print("Experiment train rows: \(Array(indices[index..<endIndex]))") }
+         index = endIndex
+ 
+         return (batchArray[0..., .stride(to: -1)], batchArray[0..., 1...], MLXArray(lengths))
+@@ -76,10 +90,10 @@
+ /// let (model, tokenizer) = try await LLM.load(configuration: ModelConfiguration.mistral7B4bit)
+ ///
+ /// // add LoRALinear adapter layers
+-/// LoRATrain.convert(model: model, layers: Array(model.loraLinearLayers().suffix(4)))
++/// ExperimentLoRATrain.convert(model: model, layers: Array(model.loraLinearLayers().suffix(4)))
+ ///
+ /// // optionally load LoRA weights
+-/// try LoRATrain.loadLoRAWeights(model: model, url: ...)
++/// try ExperimentLoRATrain.loadLoRAWeights(model: model, url: ...)
+ ///
+ /// // load the train/validation data
+ /// let train = try loadLoRAData(directory: data, name: "train")
+@@ -87,9 +101,9 @@
+ ///
+ /// // train
+ /// let optimizer = Adam(learningRate: 1e-5)
+-/// try await LoRATrain.train(
++/// try await ExperimentLoRATrain.train(
+ ///     model: model, train: train, validate: valid, optimizer: optimizer, tokenizer: tokenizer,
+-///     parameters: LoRATrain.Parameters()
++///     parameters: ExperimentLoRATrain.Parameters()
+ /// ) { progress in
+ ///     print(progress)
+ ///     return .more
+@@ -105,7 +119,7 @@
+ ///     againts a test dataset
+ /// - use the in memory model as a normal `LLMModel` and evaluate a prompt
+ ///
+-public enum LoRATrain {
++public enum ExperimentLoRATrain {
+ 
+     public typealias LoraLossFunction = (Module, MLXArray, MLXArray, MLXArray) -> (
+         MLXArray, MLXArray
+@@ -189,7 +203,7 @@
+         var allLosses = [Float]()
+         var tokenCount = 0
+ 
+-        for (iteration, (inputs, targets, lengths)) in LoRABatchIterator(
++        for (iteration, (inputs, targets, lengths)) in ExperimentBatchIterator(
+             dataset: dataset, tokenizer: tokenizer, batchSize: batchSize, train: false
+         ).enumerated() {
+             let (losses, tokens) = loss(model, inputs, targets, lengths)
+@@ -262,6 +276,9 @@
+     ) throws {
+         // def train(model, train_set, val_set, optimizer, loss, tokenizer, args)
+ 
++        let available=Set(model.trainableParameters().flattened().map { $0.0 })
++        precondition(frozenAdapterKeys.isSubset(of:available), "Missing constrained adapter keys")
++        print("Constrained adapter keys: \(frozenAdapterKeys.sorted())")
+         let lossValueGrad = valueAndGrad(model: model) { model, arrays in
+             let (ce, ntoks) = loss(model, arrays[0], arrays[1], arrays[2])
+             return [ce, ntoks]
+@@ -272,7 +289,7 @@
+ 
+         var start = Date.timeIntervalSinceReferenceDate
+ 
+-        for (iteration, (inputs, targets, lengths)) in LoRABatchIterator(
++        for (iteration, (inputs, targets, lengths)) in ExperimentBatchIterator(
+             dataset: train, tokenizer: tokenizer, batchSize: parameters.batchSize, train: true
+         ).enumerated() {
+             // forward and backward pass
+@@ -281,7 +298,14 @@
+             let tokens = resultArray[1]
+ 
+             // model update
+-            optimizer.update(model: model, gradients: grad)
++            let projected=constrainAdapterGradient(grad)
++            if iteration==0 || iteration+1==parameters.iterations {
++                let original=grad.flattened().filter { frozenAdapterKeys.contains($0.0) }.map { max(abs($0.1)) }
++                let after=projected.flattened().filter { frozenAdapterKeys.contains($0.0) }.map { max(abs($0.1)) }
++                print("Constraint audit step \(iteration+1): before \(stacked(original).max().item(Float.self)), after \(stacked(after).max().item(Float.self)), tensors \(original.count)")
++            }
++            optimizer.update(model:model,gradients:projected)
++
+             eval(model, optimizer, lvalue)
+ 
+             // record loss

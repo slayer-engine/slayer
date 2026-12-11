@@ -1,0 +1,136 @@
+# Mighty Fine Spirits, as a test and a picture keep it: the distillery's
+# ground, sea and arbor on the hill, with the cameras standing off things
+# founded on the ground. The arbor and the people by it are written with
+# east and north and no up, so they stand on the ground the picture draws,
+# beds and flutes and all. The two eye-height cameras say standoff_over:
+# ground, so their 1.65 is over the ground where they stand; the outside
+# camera does not, and is 15 m over the person's feet. The arched stack and
+# the spire,
+# which the distillery carves as voxels, are left out here: their files are
+# large. The cameras that look from the air or from the water are left out.
+#
+# places are metres in the terrain window: east from its west edge, north
+# from its south edge; a camera's north is that less the window's 2400 m.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: mighty fine spirits, founded
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1919
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    # every face steeper than 1 in 2 is stepped in ledges a few metres apart
+    # (beds) and cut by gullies (flutes), to read as the stepped green
+    # hillsides of Vágar
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  recipes:
+    arbor: {gadget-assembly: {file: arbor.yaml, component: assembled}}
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+  set:
+    things:
+      # its walk runs toward 237 degrees, through the valley mouth, the one
+      # notch in the coastal rim, 200 m up the slope from the place
+      the arbor:
+        recipe: arbor
+        seed: 1
+        complexity: quick
+        heading: {value: 147, unit: deg}
+        east: 1666.7
+        north: 1308.2
+      # a person 1.5 m behind the arbor's east end, on the ground, for
+      # cameras to stand off, who also gives the picture its scale
+      the arbor's foot: {kind: human-scale-2m, seed: 1, east: 1668, north: 1309}
+      # a second person, halfway along the walk
+      the arbor's middle: {kind: human-scale-2m, seed: 2, east: 1641.6, north: 1291.8}
+      # a mark for cameras to point at, founded on the bed where the
+      # distillery's arched stack stands
+      the stack's heart: {kind: human-scale-2m, seed: 1, east: 661, north: 655}
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 55
+  cameras:
+    the arbor:
+      title: "inside the arbor near its east end, at eye height, looking west down the walk and out to the sea"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: -3.77
+          standoff_y: -2.45
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the stack's heart, alpha: -1}
+    the arbor from outside:
+      title: "from the slope 40 m behind the arbor and 15 m to its south side, 15 m up from the person's feet, down the whole walk to the valley mouth and the sea beyond"
+      wide: 55
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 41.7
+          standoff_y: 9.2
+          standoff_z: 15
+      orientation: {point_to: the arbor's middle, alpha: -10}
+    the arbor from the side:
+      title: "a working view: 30 m off the middle of the walk on its south side, eye height, to see where its posts meet the slope"
+      wide: 70
+      location:
+        loc_relative:
+          object: the arbor's middle
+          standoff_x: 16.3
+          standoff_y: -25.2
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the arbor's middle, alpha: 0}

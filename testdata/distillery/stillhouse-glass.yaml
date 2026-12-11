@@ -1,0 +1,39 @@
+# Metres. The glass of the stillhouse's windows: a pane of float glass in
+# each of the seven of its west wall and the three of its south gable.
+# The house is carved in voxels, and a voxel grid wears one material, its
+# paints only colours, so its windows cannot be glass: these are panes.
+#
+# The set stands this at the house's grid's middle (east 1775, north
+# 1340, up 225 m), turned with the house, heading 13: x runs across the
+# house toward its east wall, y up, z along it toward its south gable.
+#
+# The grid is 96 by 186 by 160 cubes of 0.1 m about that middle, so a
+# cube face at index i is (i - 48) / 10 m across, (i - 93) / 10 m along
+# toward the north and (i - 80) / 10 m up (assets/stillhouse.yaml; and
+# scene/voxel/vox: a file's y, north, is the grid's minus z).
+#
+# Each opening is 1.4 m wide and 7 m tall, cubes 25 to 95 up, its middle
+# 2 m under the grid's. Each pane stands just outside its window's bars
+# and is 4 mm thick.
+#
+# The west wall's are 2.2 m apart along it, the middle one at the house's
+# middle; its bars are cubes 4 to 5 across, -4.4 to -4.3 m, so its panes
+# stand at -4.405 m across.
+#
+# The south gable's are 2.6 m apart across it; its bars are cubes 4 to 5
+# along, -8.9 to -8.8 m, so its panes stand at -8.905 m along, z 8.905.
+version: gadget-assembly/v1
+name: distillery-stillhouse-glass
+title: "The panes of the stillhouse's windows"
+sources:
+  - "https://en.wikipedia.org/wiki/Float_glass"
+geometry-notes: "Read from assets/stillhouse.yaml: seven openings in the west wall and three in the south gable, each 1.4 m wide and 7 m tall from 1 m over the floor. Picked: one pane a window, 4 mm thick, just outside its glazing bars."
+parts:
+  - id: west-pane
+    at: [-4.405, -2.0, 6.6]
+    repeat: {count: 7, step: [0, 0, -2.2]}
+    solid: {kind: box, finish: float-glass, size: [0.004, 7.0, 1.4]}
+  - id: south-pane
+    at: [-2.6, -2.0, 8.905]
+    repeat: {count: 3, step: [2.6, 0, 0]}
+    solid: {kind: box, finish: float-glass, size: [1.4, 7.0, 0.004]}

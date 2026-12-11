@@ -1,0 +1,235 @@
+# Mighty Fine Spirits, with its willows: the flowering distillery of
+# distillery.yaml beside this file, its wisteria canopy and jacarandas,
+# and two weeping willows on the downhill side of the walk, one at each
+# end of the arbor, 8 m off the walk's middle line, as the sketch's
+# corridor of jacaranda and willow asks. The north willow is in spring,
+# its leaves just open; the south one in autumn.
+#
+# a bourbon house on Vágar by Gásadalur, on the ground of the place. laid
+# out from the 2 December layout sketch, read flipped left to right: the
+# sea to the west, the buildings east.
+#
+# places are metres in the terrain window: east from its west edge, north
+# from its south edge; a camera's north is that less the window's 2400 m.
+# the place is at east 1500, north 1200; the arbor stands 200 m up the
+# slope from it, where the sea shows.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: mighty fine spirits, with its willows
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1919
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    # the hills of the Faroes are flood basalt, flow on flow, so every
+    # face steeper than 1 in 2 is stepped in ledges a few metres apart
+    # (beds) and cut by gullies (flutes): picked by eye.
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  recipes:
+    arbor: {gadget-assembly: {file: arbor.yaml, component: assembled}}
+    # the wisteria over the arbor: the arbor's own span, 30 m along its
+    # x from its north end, 3.2 m between its post rows, its top the
+    # purlins' top at 2.94 m (purlins at 2.92, 0.04 deep). a trunk at each
+    # of its 13 posts a side, 2.5 m apart, twining up it; hung from the
+    # arbor, so it brings no posts of its own.
+    arbor wisteria:
+      kind: japanese-wisteria
+      canopy:
+        length: {value: 30, unit: m}
+        width: {value: 3.2, unit: m}
+        height: {value: 2.94, unit: m}
+        trunks: 13
+        hung: true
+    # the weeping willow of the seasonal book, Salix x sepulcralis: in
+    # spring at its leaf-out, its leaves just open in their spring colour,
+    # and in autumn in its yellow.
+    willow in spring:
+      plant: {family: seasonal,species: salix-sepulcralis}
+      season: leaf-out
+    willow in autumn:
+      plant: {family: seasonal,species: salix-sepulcralis}
+      season: autumn
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+      basalt:
+        colour: {srgb_linear: [0.07, 0.07, 0.065]}
+        source: eye
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+    voxels:
+      # both rocks stand on the line from the arbor through the valley
+      # mouth, the one notch in the coastal rim, so the arbor sees them
+      the arched stack:
+        file: assets/sea-stack-west.vox
+        at: [661, 655, 26]
+        size: {value: 0.4, unit: m}
+        turn: {value: 70, unit: deg}
+        material: basalt
+        source: "carved from the distillery's sea-stack-west.yaml; placed by eye in the sea off the cliffs, its foot about 12 m under the water"
+      the spire:
+        file: assets/sea-spire-west.vox
+        at: [751, 615, 19.2]
+        size: {value: 0.4, unit: m}
+        turn: {value: 0, unit: deg}
+        material: basalt
+        source: "carved from the distillery's sea-spire-west.yaml; placed by eye beside the stack, its foot about 12 m under the water"
+  set:
+    things:
+      the arbor:
+        recipe: arbor
+        seed: 1
+        complexity: quick
+        # along the slope, toward 195 degrees, on its terrace, raised
+        # 0.8 m so the terrace clears the grass on its uphill side.
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # the wisteria stands where the arbor stands, turned as it is, so
+      # the canopy's span is the arbor's walk
+      the wisteria:
+        recipe: arbor wisteria
+        seed: 11
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # a mark for cameras to stand off: a person 1.5 m behind the
+      # arbor's north end, on the ground, who also gives the picture scale
+      the arbor's foot: {kind: human-scale-2m, seed: 1, east: 1672.3, north: 1325.0}
+      # a second person, on the slope at the middle of the walk
+      the arbor's middle: {kind: human-scale-2m, seed: 2, east: 1668.0, north: 1309.0}
+      # the jacarandas, uphill at 0, 15 and 30 m along the walk, 7 m off
+      # its middle line. (fiction for the latitude: jacaranda would not
+      # survive a frost.)
+      jacaranda 1: {kind: jacaranda, seed: 21, east: 1678.66, north: 1321.69}
+      jacaranda 2: {kind: jacaranda, seed: 23, east: 1674.78, north: 1307.20}
+      jacaranda 3: {kind: jacaranda, seed: 25, east: 1670.90, north: 1292.72}
+      # the willows, downhill at 0 and 30 m along the walk, 8 m off its
+      # middle line: the walk runs from the arbor's place toward 195
+      # degrees, and downhill is toward 285, so 8 m that way is 7.73 m
+      # west and 2.07 m north, and 30 m along is 7.76 m west and 28.98 m
+      # south
+      willow in spring: {recipe: willow in spring, seed: 31, complexity: quick, east: 1664.17, north: 1325.57}
+      willow in autumn: {recipe: willow in autumn, seed: 33, complexity: quick, east: 1656.41, north: 1296.59}
+      # a mark for cameras to point at, founded on the bed under the
+      # arched stack and hidden inside its rock
+      the stack's heart: {kind: human-scale-2m, seed: 1, east: 661, north: 655}
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 55
+  cameras:
+    the-spring-willow:
+      # 25 m down the hill from the north willow, toward 285 degrees, at
+      # eye height over its foot, so over the falling ground: the ground
+      # 25 m north of it, along the walk, rose above eye height. looking
+      # back up at it, the arbor and the hill behind
+      title: "the north willow whole, in spring, from 25 m down the hill, the arbor and the hill behind it"
+      wide: 55
+      location:
+        loc_relative:
+          object: willow in spring
+          standoff_x: -24.15
+          standoff_y: 6.47
+          standoff_z: 1.65
+      orientation: {point_to: willow in spring, alpha: 9}
+    the-autumn-willow:
+      # 25 m south of the south willow, along the hill's contour, a little
+      # over eye height over its foot in case the ground rises there,
+      # looking back toward 15 degrees at it
+      title: "the south willow whole, in autumn, from 25 m along the hill, the arbor behind it"
+      wide: 55
+      location:
+        loc_relative:
+          object: willow in autumn
+          standoff_x: -6.47
+          standoff_y: -24.15
+          standoff_z: 2.5
+      orientation: {point_to: willow in autumn, alpha: 8}
+    the-willow-shoots:
+      # under the north willow's crown, 1.5 m down the hill from its
+      # trunk, looking down the hill toward the sea and up 15 degrees,
+      # through the shoots hanging on its downhill side
+      title: "under the spring willow's crown, its shoots hanging close against the sky over the sea"
+      wide: 60
+      location:
+        loc_relative:
+          object: willow in spring
+          standoff_x: -1.45
+          standoff_y: 0.39
+          standoff_z: 1.7
+      orientation: {point_to: the stack's heart, alpha: 15}
+    the-arbor-posts:
+      # on the terrace in the first bay, 1.25 m along the walk and 1 m
+      # uphill of its middle line, at eye height, looking down the hill
+      # toward the north willow, the downhill posts at 0 and 2.5 m about
+      # 18 and 34 degrees either side, and down a little to their feet
+      title: "on the terrace between the arbor's first posts, at eye height, the downhill posts and the wisteria trunks braided round them, the spring willow beyond"
+      wide: 75
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 0.24
+          standoff_y: -2.97
+          standoff_z: 2.45
+      orientation: {point_to: willow in spring, alpha: -8}
+    the-arbor:
+      title: "on the terrace near the arbor's north end, at eye height, the posts on the downhill side framing the valley mouth and the arched stack in the sea"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: -1.16
+          standoff_y: -4.35
+          standoff_z: 2.45
+      orientation: {point_to: the stack's heart, alpha: -3}

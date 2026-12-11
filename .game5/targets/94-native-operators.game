@@ -1,0 +1,1 @@
+native-local-operators . :: ruby contrib/local-model/native-operators/build.rb

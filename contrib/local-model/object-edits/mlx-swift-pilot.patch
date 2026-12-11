@@ -1,0 +1,65 @@
+diff --git a/Tools/llm-tool/LoraCommands.swift b/Tools/llm-tool/LoraCommands.swift
+index c66b1e5..b92acc0 100644
+--- a/Tools/llm-tool/LoraCommands.swift
++++ b/Tools/llm-tool/LoraCommands.swift
+@@ -153,0 +154 @@ struct LoRATrainCommand: AsyncParsableCommand {
++        precondition(batchSize == 1, "The Slayer answer mask uses batches of one")
+@@ -155,0 +157,16 @@ struct LoRATrainCommand: AsyncParsableCommand {
++            let marker = "<|im_start|>assistant\n<think>\n\n</think>\n\n"
++            var answerStarts: [[Int32]: Int] = [:]
++            for sample in train + valid {
++                guard let boundary = sample.range(of: marker, options: .backwards) else {
++                    throw ValidationError("Missing assistant answer boundary")
++                }
++                let prompt = context.tokenizer.encode(text: String(sample[..<boundary.upperBound]))
++                let full = context.tokenizer.encode(text: sample)
++                let shared = zip(prompt, full).prefix { $0.0 == $0.1 }.count
++                guard shared > 1, shared < full.count else {
++                    throw ValidationError("Tokenized sample has no assistant answer")
++                }
++                let targets = full.dropFirst().map { Int32($0) }
++                answerStarts[targets] = shared - 1
++            }
++            print("Prepared \(answerStarts.count) masked training and validation sequences")
+@@ -157,0 +175,14 @@ struct LoRATrainCommand: AsyncParsableCommand {
++                loss: { module, inputs, targets, lengths in
++                    let model = module as! any LLMModel
++                    let logits = model(inputs, cache: nil).asType(.float32)
++                    let positions = MLXArray(0 ..< inputs.dim(1))[.newAxis, 0...]
++                    let realTokens = positions .< lengths[0..., .newAxis]
++                    let targetIDs = targets.asArray(Int32.self)
++                    guard let firstAnswer = answerStarts[targetIDs] else {
++                        fatalError("Missing tokenized assistant boundary")
++                    }
++                    let assistant = positions .>= firstAnswer
++                    let mask = realTokens.asType(.float32) * assistant.asType(.float32)
++                    let count = mask.sum()
++                    return ((crossEntropy(logits: logits, targets: targets) * mask).sum() / count, count)
++                },
+@@ -262 +293,8 @@ struct LoRATestCommand: AsyncParsableCommand {
+-        let (modelContainer, _) = try await args.load()
++        let modelAdapter = try LoRAContainer.from(directory: args.adapter)
++        let modelContainer = try await args.args.load(
++            defaultModel: defaultModel, modelFactory: LLMModelFactory.shared)
++        try await modelContainer.perform { context in
++            context.model.freeze()
++            try context.model.load(adapter: modelAdapter)
++        }
++        print("Reloaded adapter weights from \(args.adapter.path())")
+@@ -296 +334,9 @@ struct LoRAEvalCommand: AsyncParsableCommand {
+-        let (modelContainer, _) = try await args.load()
++        let modelContainer = try await args.args.load(
++            defaultModel: defaultModel, modelFactory: LLMModelFactory.shared)
++        if FileManager.default.fileExists(atPath: args.adapter.path()) {
++            let adapter = try LoRAContainer.from(directory: args.adapter)
++            try await modelContainer.perform { context in
++                context.model.freeze()
++                try context.model.load(adapter: adapter)
++            }
++        }
+@@ -304 +350 @@ struct LoRAEvalCommand: AsyncParsableCommand {
+-        let prompt = prompt.prompt ?? defaultPrompt
++        let prompt = try prompt.resolvePrompt(configuration: .init(id: args.args.model ?? defaultModel, defaultPrompt: defaultPrompt))
+@@ -313 +359 @@ struct LoRAEvalCommand: AsyncParsableCommand {
+-            let input = try await context.processor.prepare(input: .init(prompt: prompt))
++            let input = LMInput(tokens: MLXArray(context.tokenizer.encode(text: prompt)))

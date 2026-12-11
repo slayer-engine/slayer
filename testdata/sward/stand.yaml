@@ -1,0 +1,63 @@
+# a sward stood on made ground, for session's test that the blades stand
+# on the drawn ground and the cover hands off across their band: the
+# distillery's window, made ground and grass, with nothing else on it, no
+# sea and no air, and the sward's camera of after.yaml a little higher,
+# 2.5 m over the made ground, so ground made for a slightly different
+# eye cannot rise over it.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: a sward to stand
+  seed: 1
+  light: sun
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1500
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      level: 0.5
+      layers:
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "the distillery's"
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "the distillery's"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+          mottle: {span: 0.4, alternate: [0.15, 0.19, 0.07], relief: 0.02}
+          sward:
+            height: {value: 0.085, unit: m}
+            spread: 0.4
+            width: {value: 0.003, unit: m}
+            # under 4898 blades a square metre every tuft roots over its
+            # widest foot, 3.5 cm, so this is the worst any density stands
+            density: 2000
+            bend: 0.45
+            colours: [[0.24, 0.437, 0.078], [0.304, 0.51, 0.102]]
+            dry: {share: 0.08, reflectance: [0.51, 0.53, 0.2]}
+            tussocks: {share: 0.002, height: {value: 0.25, unit: m}}
+            near: {value: 8, unit: m}
+            seed: 3
+  film:
+    width: 540
+    height: 480
+    rays: 1
+    wide: 55
+  cameras:
+    the sward:
+      title: "low on the slope above the cliffs, looking south-east along the grass"
+      wide: 55
+      location: {at: [800, -1400, 83]}
+      orientation: {look_at: [1023, -1600, 50]}

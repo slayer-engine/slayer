@@ -1,0 +1,50 @@
+[
+  {
+    "id": "lm2500-open-view", "family": "marine-turbine", "source": "sets/gadgets/propulsion/ge-lm2500.yaml",
+    "turns": [
+      {"request":"Add an exhibit named dock-section at east 19.5 and north minus 0.55 with the cutaway view.", "target":{"op":"place","thing":"dock-section","recipe":"m2500-section","east":19.5,"north":-0.55}},
+      {"request":"Move dock-section 0.18 world units east relative to its present position.", "target":{"thing":"dock-section","field":"east","op":"add","value":0.18}},
+      {"request":"What kinds of signs help visitors find a display in a large hall?", "target":{}}
+    ]
+  },
+  {
+    "id": "lm2500-literal", "family": "marine-turbine", "source": "sets/gadgets/propulsion/ge-lm2500.yaml",
+    "turns": [
+      {"request":"Put a new exhibit called museum-bay at world east 28 and north 0.375. Use recipe ID m2500-complete.", "target":{"op":"place","thing":"museum-bay","recipe":"m2500-complete","east":28,"north":0.375}},
+      {"request":"Show the exploded view on museum-bay. Leave its placement alone.", "target":{"thing":"museum-bay","field":"recipe","op":"set","value":"m2500-parts"}},
+      {"request":"Why do captions under exhibits sometimes include a date?", "target":{}}
+    ]
+  },
+  {
+    "id": "lm2500-noop-first", "family": "marine-turbine", "source": "sets/gadgets/propulsion/ge-lm2500.yaml",
+    "turns": [
+      {"request":"Which part of a printed exhibit label usually goes in italics?", "target":{}},
+      {"request":"At east 14.25 north minus 0.4, place an exhibit called labeled-copy with the assembled view.", "target":{"op":"place","thing":"labeled-copy","recipe":"m2500-complete","east":14.25,"north":-0.4}},
+      {"request":"Set the absolute north coordinate of labeled-copy to minus 0.65.", "target":{"thing":"labeled-copy","field":"north","op":"set","value":-0.65}}
+    ]
+  },
+  {
+    "id": "lm1600-exploded-view", "family": "marine-turbine", "source": "sets/gadgets/propulsion/ge-lm1600.yaml",
+    "turns": [
+      {"request":"Place a second display called floor-parts at east 23.75 and north 0.8, showing the exploded view.", "target":{"op":"place","thing":"floor-parts","recipe":"training-rack","east":23.75,"north":0.8}},
+      {"request":"Shift floor-parts to the south by 0.12 world units from its current location.", "target":{"thing":"floor-parts","field":"north","op":"add","value":-0.12}},
+      {"request":"What is a common reason to use a neutral display background?", "target":{}}
+    ]
+  },
+  {
+    "id": "lm1600-literal", "family": "marine-turbine", "source": "sets/gadgets/propulsion/ge-lm1600.yaml",
+    "turns": [
+      {"request":"Add a new exhibit named low-stand. Set it to the exact recipe ID training-section at world east 8.25 north minus 0.125.", "target":{"op":"place","thing":"low-stand","recipe":"training-section","east":8.25,"north":-0.125}},
+      {"request":"For low-stand, switch to the assembled view. Keep its east and north coordinates.", "target":{"thing":"low-stand","field":"recipe","op":"set","value":"training-case"}},
+      {"request":"What does the term exploded view mean on an illustration label?", "target":{}}
+    ]
+  },
+  {
+    "id": "lm1600-noop-first", "family": "marine-turbine", "source": "sets/gadgets/propulsion/ge-lm1600.yaml",
+    "turns": [
+      {"request":"What kind of background lighting is common in mechanical museum exhibits?", "target":{}},
+      {"request":"Create an exhibit called viewing-bench from the cutaway view. Put it at east 15.625 and north 0.5.", "target":{"op":"place","thing":"viewing-bench","recipe":"training-section","east":15.625,"north":0.5}},
+      {"request":"Set viewing-bench to an absolute east coordinate of 15.4.", "target":{"thing":"viewing-bench","field":"east","op":"set","value":15.4}}
+    ]
+  }
+]

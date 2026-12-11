@@ -1,0 +1,7 @@
+# what slayer is made of: the files git tracks, by kind (go, go tests,
+# metal, objective-c, markdown and the rest), with each kind's files,
+# lines and share of the lines. it reads and changes nothing. the tool
+# is its own module, so it is built there and run here, where git tracks
+# the whole of slayer.
+code-breakdown . :: go -C tools build -o ../bin/breakdown ./breakdown
+code-breakdown . :: bin/breakdown

@@ -1,0 +1,2 @@
+sources-verify . :: go -C door build -o ../bin/slayer ./cmd/slayer
+sources-verify . :: bin/slayer sources verify

@@ -1,0 +1,22 @@
+  world:
+    unit: 1
+    materials:
+      basin:
+        colour: {srgb_linear: [0.19, 0.23, 0.15]}
+        source: "authored Caprica local trial"
+    boxes:
+      foundation:
+        material: basin
+        middle: [0, 3800, -0.25]
+        size: [25000, 17000, 0.3]
+        source: "authored flat trial pad"
+    sky:
+      horizon: {srgb_linear: [0.49, 0.56, 0.68]}
+      zenith: {srgb_linear: [0.17, 0.26, 0.47]}
+      ground: {srgb_linear: [0.2, 0.18, 0.15]}
+      source: "authored Caprica local trial"
+    suns:
+      basin-key:
+        toward: [-4, -5, 7]
+        colour: {srgb_linear: [3, 2.8, 2.4]}
+        source: "authored local illumination"

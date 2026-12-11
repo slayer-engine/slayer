@@ -1,0 +1,5 @@
+# a cube of eight cubes, every one filled, for the voxels verb's example
+dims: [2, 2, 2]
+palette: {1: [200, 200, 200]}
+ops:
+  - fill: {box: {min: [0, 0, 0], max: [2, 2, 2]}, paint: 1}

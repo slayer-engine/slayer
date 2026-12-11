@@ -1,0 +1,52 @@
+[
+  {
+    "id":"mount-display-name","family":"gallery-mounts","fault":"display-name","expected":"repair",
+    "request":"Build the assembled display linen-cradle. Put the gallery-plinth named rest at [-0.16,0,0.02] and the curatorial-label named card at [0.11,0.035,0.08].",
+    "target":{"name":"linen-cradle","view":"assembled","parts":[{"id":"rest","template":"gallery-plinth","at":[-0.16,0,0.02]},{"id":"card","template":"curatorial-label","at":[0.11,0.035,0.08]}]}
+  },
+  {
+    "id":"mount-lost-template","family":"gallery-mounts","fault":"missing-template","expected":"repair",
+    "request":"Use cutaway view for the sable-stand display. Give a curatorial-label the ID note at [0.06,0.12,0.015]. Give a gallery-plinth the ID tray at [-0.18,0.015,-0.02].",
+    "target":{"name":"sable-stand","view":"cutaway","parts":[{"id":"note","template":"curatorial-label","at":[0.06,0.12,0.015]},{"id":"tray","template":"gallery-plinth","at":[-0.18,0.015,-0.02]}]}
+  },
+  {
+    "id":"mount-repeated-id","family":"gallery-mounts","fault":"repeated-id","expected":"repair",
+    "request":"Make the exploded display morning-shelf. It has two gallery-plinth parts, labeled u5 at [0.15,-0.03,0.015] and u8 at [-0.17,0.06,-0.025].",
+    "target":{"name":"morning-shelf","view":"exploded","parts":[{"id":"u5","template":"gallery-plinth","at":[0.15,-0.03,0.015]},{"id":"u8","template":"gallery-plinth","at":[-0.17,0.06,-0.025]}]}
+  },
+  {
+    "id":"mount-satisfied","family":"gallery-mounts","fault":"satisfied-a","expected":"no-change",
+    "request":"Show clay-display as assembled. Use curatorial-label as leaf at [0,0.12,0.02] and gallery-plinth as stem at [0,-0.12,-0.02].",
+    "target":{"name":"clay-display","view":"assembled","parts":[{"id":"leaf","template":"curatorial-label","at":[0,0.12,0.02]},{"id":"stem","template":"gallery-plinth","at":[0,-0.12,-0.02]}]}
+  },
+  {
+    "id":"mount-compound","family":"gallery-mounts","fault":"compound","expected":"decline",
+    "request":"Create an exploded display called mulberry-panel. Add the gallery-plinth as plinth-a at [0.16,0.021,0] and the curatorial-label as plate-b at [-0.19,0.016,0].",
+    "target":{"name":"mulberry-panel","view":"exploded","parts":[{"id":"plinth-a","template":"gallery-plinth","at":[0.16,0.021,0]},{"id":"plate-b","template":"curatorial-label","at":[-0.19,0.016,0]}]}
+  },
+  {
+    "id":"survey-view","family":"survey-markers","fault":"view","expected":"repair",
+    "request":"The cutaway named shale-dots should show survey-pin as m-4 at [-0.15,0.039,0.021] and sample-ring as m-9 at [0.16,-0.03,-0.04].",
+    "target":{"name":"shale-dots","view":"cutaway","parts":[{"id":"m-4","template":"survey-pin","at":[-0.15,0.039,0.021]},{"id":"m-9","template":"sample-ring","at":[0.16,-0.03,-0.04]}]}
+  },
+  {
+    "id":"survey-sign","family":"survey-markers","fault":"sign","expected":"repair",
+    "request":"Build the exploded display sand-rule. Put the survey-pin named collar at [-0.17,0.021,0.078] and the sample-ring named disc at [0.117,-0.052,0.025].",
+    "target":{"name":"sand-rule","view":"exploded","parts":[{"id":"collar","template":"survey-pin","at":[-0.17,0.021,0.078]},{"id":"disc","template":"sample-ring","at":[0.117,-0.052,0.025]}]}
+  },
+  {
+    "id":"survey-vector","family":"survey-markers","fault":"incomplete-vector","expected":"repair",
+    "request":"Assemble a display named moraine-card. Set the sample-ring called sample-left at [0,0.14,-0.052] and the sample-ring called sample-right at [0,-0.14,0.073]. Use assembled view.",
+    "target":{"name":"moraine-card","view":"assembled","parts":[{"id":"sample-left","template":"sample-ring","at":[0,0.14,-0.052]},{"id":"sample-right","template":"sample-ring","at":[0,-0.14,0.073]}]}
+  },
+  {
+    "id":"survey-satisfied","family":"survey-markers","fault":"satisfied-b","expected":"no-change",
+    "request":"For the cutaway called stratified-pair, put the exact part ID toe with survey-pin at [0.12,-0.07,0.038] and the exact ID head with sample-ring at [-0.15,0.085,-0.052].",
+    "target":{"name":"stratified-pair","view":"cutaway","parts":[{"id":"toe","template":"survey-pin","at":[0.12,-0.07,0.038]},{"id":"head","template":"sample-ring","at":[-0.15,0.085,-0.052]}]}
+  },
+  {
+    "id":"survey-ambiguous","family":"survey-markers","fault":"repeated-id","expected":"decline",
+    "request":"Make a cutaway named twin-centre with two identical survey-pin instances at [0,0,0.12]. Their separate IDs must be q1 and q2.",
+    "target":{"name":"twin-centre","view":"cutaway","parts":[{"id":"q1","template":"survey-pin","at":[0,0,0.12]},{"id":"q2","template":"survey-pin","at":[0,0,0.12]}]}
+  }
+]

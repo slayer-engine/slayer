@@ -1,0 +1,31 @@
+# Metres. The arbor of the distillery: a walk 60 m long, 3.2 m between its
+# posts and 2.6 m to its rafters, its length along x from its east end (x
+# 0) to its mouth on the sea (x 60), y up. Oak posts, beams and rafters,
+# the wisteria to be grown along it. A stand-in for the light: the frame
+# whose shadows fall on the walk. The twisting old trunks on the posts are
+# to come as voxel parts.
+version: gadget-assembly/v1
+name: distillery-arbor
+title: "The wisteria arbor of the distillery"
+sources:
+  - "https://en.wikipedia.org/wiki/Pergola"
+geometry-notes: "From the sketch of 2 December 2026: a corridor of jacaranda and willow over a wisteria arbor a person can walk through, open to the sunset. A pergola of the usual proportions, picked: posts 0.15 m square at 2.5 m, two beams along the top, rafters every 0.5 m across, purlins every 0.4 m along. Straight for now; the sketch's curve comes when the ground does."
+parts:
+  - id: north-posts
+    at: [0, 1.3, 1.6]
+    parts:
+      - {id: post, at: [0, 0, 0], repeat: {count: 25, step: [2.5, 0, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 2.6, 0.15]}}
+  - id: south-posts
+    at: [0, 1.3, -1.6]
+    parts:
+      - {id: post, at: [0, 0, 0], repeat: {count: 25, step: [2.5, 0, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 2.6, 0.15]}}
+  - {id: north-beam, at: [30, 2.68, 1.6], solid: {kind: box, finish: weathered-oak, size: [60.4, 0.16, 0.1]}}
+  - {id: south-beam, at: [30, 2.68, -1.6], solid: {kind: box, finish: weathered-oak, size: [60.4, 0.16, 0.1]}}
+  - id: rafters
+    at: [0, 2.82, 0]
+    parts:
+      - {id: rafter, at: [0, 0, 0], repeat: {count: 121, step: [0.5, 0, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+  - id: purlins
+    at: [30, 2.92, -1.6]
+    parts:
+      - {id: purlin, at: [0, 0, 0], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [60.4, 0.04, 0.04]}}

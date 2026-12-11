@@ -1,0 +1,63 @@
+# Roadside stand with timber framing, awning and inset produce trays.
+dims: [61, 39, 56]
+palette:
+  1: [151, 91, 52]
+  2: [192, 132, 77]
+  3: [243, 218, 162]
+  4: [92, 127, 58]
+  5: [176, 58, 42]
+  6: [229, 166, 50]
+ops:
+  - fill: {box: {min: [4,5,0], max: [8,9,50]}, paint: 1}
+  - fill: {box: {min: [4,31,0], max: [8,35,50]}, paint: 1}
+  - fill: {box: {min: [53,5,0], max: [57,9,50]}, paint: 1}
+  - fill: {box: {min: [53,31,0], max: [57,35,50]}, paint: 1}
+  - fill: {box: {min: [3,3,18], max: [58,36,21]}, paint: 2}
+  - fill: {box: {min: [4,30,2], max: [57,35,19]}, paint: 1}
+  - fill: {box: {min: [8,7,21], max: [20,22,25]}, paint: 1}
+  - carve: {box: {min: [9,8,22], max: [19,21,26]}}
+  - fill: {capsule: {from: [10, 10, 23], to: [10, 10, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [10, 14, 23], to: [10, 14, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [10, 18, 23], to: [10, 18, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [13, 10, 23], to: [13, 10, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [13, 14, 23], to: [13, 14, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [13, 18, 23], to: [13, 18, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [16, 10, 23], to: [16, 10, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [16, 14, 23], to: [16, 14, 24], radius: 1.55}, paint: 5}
+  - fill: {capsule: {from: [16, 18, 23], to: [16, 18, 24], radius: 1.55}, paint: 5}
+  - fill: {box: {min: [23,7,21], max: [35,22,25]}, paint: 1}
+  - carve: {box: {min: [24,8,22], max: [34,21,26]}}
+  - fill: {capsule: {from: [25, 10, 23], to: [25, 10, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [25, 14, 23], to: [25, 14, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [25, 18, 23], to: [25, 18, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [28, 10, 23], to: [28, 10, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [28, 14, 23], to: [28, 14, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [28, 18, 23], to: [28, 18, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [31, 10, 23], to: [31, 10, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [31, 14, 23], to: [31, 14, 24], radius: 1.55}, paint: 6}
+  - fill: {capsule: {from: [31, 18, 23], to: [31, 18, 24], radius: 1.55}, paint: 6}
+  - fill: {box: {min: [38,7,21], max: [50,22,25]}, paint: 1}
+  - carve: {box: {min: [39,8,22], max: [49,21,26]}}
+  - fill: {capsule: {from: [40, 10, 23], to: [40, 10, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [40, 14, 23], to: [40, 14, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [40, 18, 23], to: [40, 18, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [43, 10, 23], to: [43, 10, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [43, 14, 23], to: [43, 14, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [43, 18, 23], to: [43, 18, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [46, 10, 23], to: [46, 10, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [46, 14, 23], to: [46, 14, 24], radius: 1.55}, paint: 4}
+  - fill: {capsule: {from: [46, 18, 23], to: [46, 18, 24], radius: 1.55}, paint: 4}
+  - fill: {box: {min: [1,2,47], max: [60,35,50]}, paint: 3}
+  - fill: {box: {min: [1,2,45], max: [4,22,49]}, paint: 4}
+  - fill: {box: {min: [7,2,45], max: [10,22,49]}, paint: 4}
+  - fill: {box: {min: [13,2,45], max: [16,22,49]}, paint: 4}
+  - fill: {box: {min: [19,2,45], max: [22,22,49]}, paint: 4}
+  - fill: {box: {min: [25,2,45], max: [28,22,49]}, paint: 4}
+  - fill: {box: {min: [31,2,45], max: [34,22,49]}, paint: 4}
+  - fill: {box: {min: [37,2,45], max: [40,22,49]}, paint: 4}
+  - fill: {box: {min: [43,2,45], max: [46,22,49]}, paint: 4}
+  - fill: {box: {min: [49,2,45], max: [52,22,49]}, paint: 4}
+  - fill: {box: {min: [55,2,45], max: [58,22,49]}, paint: 4}
+  - fill: {box: {min: [4,26,50], max: [57,35,54]}, paint: 1}
+  - fill: {box: {min: [13,24,50], max: [48,27,56]}, paint: 2}
+keep: grounded

@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vaults construction version 2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "world", "epoch", "entities"],
+  "properties": {
+    "version": {"const": 2},
+    "world": {"$ref": "#/$defs/id"},
+    "epoch": {
+      "type": "object",
+      "required": ["label", "tick-unit"],
+      "additionalProperties": false,
+      "properties": {
+        "label": {"type": "string", "pattern": "\\S"},
+        "tick-unit": {"$ref": "#/$defs/id"}
+      }
+    },
+    "entities": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 1024,
+      "propertyNames": {"$ref": "#/$defs/path"},
+      "additionalProperties": {"$ref": "#/$defs/entity"}
+    },
+    "relations": {
+      "$ref": "#/$defs/namedMap",
+      "additionalProperties": {"$ref": "#/$defs/relation"}
+    },
+    "recipes": {
+      "$ref": "#/$defs/namedMap",
+      "additionalProperties": {"$ref": "#/$defs/recipe"}
+    },
+    "pins": {
+      "$ref": "#/$defs/namedMap",
+      "additionalProperties": {"$ref": "#/$defs/path"}
+    },
+    "views": {
+      "$ref": "#/$defs/namedMap",
+      "additionalProperties": {"$ref": "#/$defs/view"}
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{0,63}$"},
+    "path": {"type": "string", "pattern": "^[a-z][a-z0-9-]{0,63}(/[a-z][a-z0-9-]{0,63}){0,63}$"},
+    "pathOrRoot": {"anyOf": [{"$ref": "#/$defs/path"}, {"const": ""}]},
+    "namedMap": {
+      "type": "object",
+      "maxProperties": 1024,
+      "propertyNames": {"$ref": "#/$defs/id"}
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "scale"],
+      "properties": {
+        "kind": {"$ref": "#/$defs/id"},
+        "scale": {"enum": [
+          "universe", "supercluster", "local-cluster", "galaxy", "stellar-neighborhood",
+          "locally-bound-system", "planetary-body", "terrestrial", "locale", "parque", "sitcom", "ronin"
+        ]},
+        "label": {"type": "string"},
+        "placement": {"type": "string"},
+        "asset-status": {"type": "string"}
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "from", "to"],
+      "properties": {
+        "kind": {"enum": ["wormhole", "reference-distance"]},
+        "from": {"$ref": "#/$defs/path"},
+        "to": {"$ref": "#/$defs/path"},
+        "evidence": {"type": "string"},
+        "distance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value", "unit"],
+          "properties": {
+            "value": {"type": "number", "exclusiveMinimum": 0},
+            "unit": {"const": "light-year"}
+          }
+        }
+      },
+      "if": {"properties": {"kind": {"const": "reference-distance"}}},
+      "then": {"required": ["distance"]}
+    },
+    "recipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "version"],
+      "properties": {
+        "kind": {"$ref": "#/$defs/id"},
+        "version": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,63}$"},
+        "parent": {"$ref": "#/$defs/pathOrRoot"},
+        "seed": {"type": "integer", "minimum": 0, "maximum": 18446744073709551615},
+        "count": {"type": "integer", "minimum": 0, "maximum": 4294967295},
+        "parameters": {
+          "$ref": "#/$defs/namedMap",
+          "additionalProperties": {"type": "string"}
+        }
+      }
+    },
+    "view": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["anchor", "tick"],
+      "dependentRequired": {"target": ["light-path"], "light-path": ["target"]},
+      "properties": {
+        "anchor": {"$ref": "#/$defs/pathOrRoot"},
+        "target": {"$ref": "#/$defs/path"},
+        "light-path": {"enum": ["direct", "wormhole"]},
+        "tick": {"type": "integer", "minimum": -9223372036854775808, "maximum": 9223372036854775807},
+        "description": {"type": "string"},
+        "placement": {"type": "string"},
+        "dependencies": {
+          "type": "array",
+          "maxItems": 1024,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/path"}
+        }
+      }
+    }
+  }
+}

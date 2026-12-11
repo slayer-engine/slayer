@@ -1,0 +1,250 @@
+[
+  {
+    "id": "north-decimal",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "family": "planetary-gearbox",
+    "turns": [
+      {
+        "request": "Place north-stand with the exploded view at east 1.625 and north minus 0.03125.",
+        "target": {
+          "op": "place",
+          "thing": "north-stand",
+          "recipe": "separated",
+          "east": 1.625,
+          "north": -0.03125
+        }
+      },
+      {
+        "request": "Move north-stand east by 0.075 units.",
+        "target": {
+          "thing": "north-stand",
+          "field": "east",
+          "op": "add",
+          "value": 0.075
+        }
+      },
+      {
+        "request": "What is a scale line on a floor plan?",
+        "target": {
+        }
+      }
+    ]
+  },
+  {
+    "id": "reverse-order",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "family": "planetary-gearbox",
+    "turns": [
+      {
+        "request": "Create a cutaway exhibit named reverse-rack. Its north coordinate is 0.0625 and its east coordinate is 2.75.",
+        "target": {
+          "op": "place",
+          "thing": "reverse-rack",
+          "recipe": "reduction",
+          "east": 2.75,
+          "north": 0.0625
+        }
+      },
+      {
+        "request": "Set reverse-rack north to exactly 0.125.",
+        "target": {
+          "thing": "reverse-rack",
+          "field": "north",
+          "op": "set",
+          "value": 0.125
+        }
+      },
+      {
+        "request": "Why do exhibit titles sometimes specify a view?",
+        "target": {
+        }
+      }
+    ]
+  },
+  {
+    "id": "label-with-digits",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "family": "planetary-gearbox",
+    "turns": [
+      {
+        "request": "Display shelf-12 uses recipe separated at east 3.125, north -0.1875. Add that new exhibit.",
+        "target": {
+          "op": "place",
+          "thing": "shelf-12",
+          "recipe": "separated",
+          "east": 3.125,
+          "north": -0.1875
+        }
+      },
+      {
+        "request": "Switch shelf-12 to the cutaway view.",
+        "target": {
+          "thing": "shelf-12",
+          "field": "recipe",
+          "op": "set",
+          "value": "reduction"
+        }
+      },
+      {
+        "request": "What does a museum inventory code identify?",
+        "target": {
+        }
+      }
+    ]
+  },
+  {
+    "id": "printed-sign",
+    "source": "set/testdata/planetary-gearbox.yaml",
+    "family": "planetary-gearbox",
+    "turns": [
+      {
+        "request": "Create signed-rack using recipe reduction at +2.046875 east and +0.9375 north.",
+        "target": {
+          "op": "place",
+          "thing": "signed-rack",
+          "recipe": "reduction",
+          "east": 2.046875,
+          "north": 0.9375
+        }
+      },
+      {
+        "request": "Shift signed-rack west by 0.0875 from its current east position.",
+        "target": {
+          "thing": "signed-rack",
+          "field": "east",
+          "op": "add",
+          "value": -0.0875
+        }
+      },
+      {
+        "request": "When would a drawing label include a plus sign?",
+        "target": {
+        }
+      }
+    ]
+  },
+  {
+    "id": "piston-negative",
+    "source": "set/testdata/propulsion/nissan-l28e.yaml",
+    "family": "inline-piston",
+    "turns": [
+      {
+        "request": "Put a cutaway exhibit named piston-bay at east 5.375, north negative 0.0625.",
+        "target": {
+          "op": "place",
+          "thing": "piston-bay",
+          "recipe": "cutaway",
+          "east": 5.375,
+          "north": -0.0625
+        }
+      },
+      {
+        "request": "Change piston-bay to the assembled view.",
+        "target": {
+          "thing": "piston-bay",
+          "field": "recipe",
+          "op": "set",
+          "value": "assembled"
+        }
+      },
+      {
+        "request": "Why are cutaway demonstrations used in instruction?",
+        "target": {
+        }
+      }
+    ]
+  },
+  {
+    "id": "nominal-vs-actual",
+    "source": "set/testdata/propulsion/nissan-l28e.yaml",
+    "family": "inline-piston",
+    "turns": [
+      {
+        "request": "Add actual-bench for the exploded view. Ignore the nominal east mark 6.5. Use actual east 6.75 and north minus 0.15625.",
+        "target": {
+          "op": "place",
+          "thing": "actual-bench",
+          "recipe": "exploded",
+          "east": 6.75,
+          "north": -0.15625
+        }
+      },
+      {
+        "request": "Move actual-bench 0.2 world units north.",
+        "target": {
+          "thing": "actual-bench",
+          "field": "north",
+          "op": "add",
+          "value": 0.2
+        }
+      },
+      {
+        "request": "What does nominal mean when a chart also gives a measured value?",
+        "target": {
+        }
+      }
+    ]
+  },
+  {
+    "id": "nearby-decimals",
+    "source": "session/testdata/propulsion/nissan-l28et.yaml",
+    "family": "inline-piston",
+    "turns": [
+      {
+        "request": "Create a display called draft-rack with the assembled view. Set east to 8.1875 and north to 0.21875.",
+        "target": {
+          "op": "place",
+          "thing": "draft-rack",
+          "recipe": "assembled",
+          "east": 8.1875,
+          "north": 0.21875
+        }
+      },
+      {
+        "request": "Use absolute north coordinate 0.3 for draft-rack.",
+        "target": {
+          "thing": "draft-rack",
+          "field": "north",
+          "op": "set",
+          "value": 0.3
+        }
+      },
+      {
+        "request": "How does a curator decide which side of a display to label?",
+        "target": {
+        }
+      }
+    ]
+  },
+  {
+    "id": "decimal-full-stop",
+    "source": "session/testdata/propulsion/nissan-l28et.yaml",
+    "family": "inline-piston",
+    "turns": [
+      {
+        "request": "At north -0.28125, add a new cutaway display named quiet-bay. Its absolute east coordinate is 7.4375.",
+        "target": {
+          "op": "place",
+          "thing": "quiet-bay",
+          "recipe": "cutaway",
+          "east": 7.4375,
+          "north": -0.28125
+        }
+      },
+      {
+        "request": "Move quiet-bay 0.05 units east.",
+        "target": {
+          "thing": "quiet-bay",
+          "field": "east",
+          "op": "add",
+          "value": 0.05
+        }
+      },
+      {
+        "request": "What does the term axis mean on a chart?",
+        "target": {
+        }
+      }
+    ]
+  }
+]

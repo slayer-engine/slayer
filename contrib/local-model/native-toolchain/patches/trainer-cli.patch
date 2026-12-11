@@ -1,0 +1,134 @@
+diff --git a/Tools/llm-tool/LoraCommands.swift b/Tools/llm-tool/LoraCommands.swift
+index c66b1e5..552b882 100644
+--- a/Tools/llm-tool/LoraCommands.swift
++++ b/Tools/llm-tool/LoraCommands.swift
+@@ -125,19 +125,28 @@ struct LoRATrainCommand: AsyncParsableCommand {
+ 
+     @MainActor
+     mutating func run() async throws {
+-        let (modelContainer, modelAdapter) = try await args.load()
+-        await modelContainer.perform { [args] context in
+-            args.describe(model: context.model)
+-        }
+-
+-        memory.start()
+-
++        let modelContainer: ModelContainer
+         if resume {
+-            print("Loading pretrained adapters from \(args.adapter.path())")
++            guard args.adapter.lastPathComponent == "adapters.safetensors" else {
++                throw ValidationError("--resume requires a path ending in adapters.safetensors")
++            }
++            let directory = args.adapter.deletingLastPathComponent()
++            let modelAdapter = try LoRAContainer.from(directory: directory)
++            modelContainer = try await args.args.load(
++                defaultModel: defaultModel, modelFactory: LLMModelFactory.shared)
+             try await modelContainer.perform { context in
++                context.model.freeze()
+                 try context.model.load(adapter: modelAdapter)
+             }
++            print("Loaded pretrained adapters from \(args.adapter.path())")
++        } else {
++            (modelContainer, _) = try await args.load()
++        }
++
++        await modelContainer.perform { [args] context in
++            args.describe(model: context.model)
+         }
++        memory.start()
+ 
+         // load the train/validation data
+         let train = try loadLoRAData(directory: data, name: "train")
+@@ -151,10 +160,41 @@ struct LoRATrainCommand: AsyncParsableCommand {
+         }
+ 
+         // train
++        precondition(batchSize == 1, "The Slayer answer mask uses batches of one")
+         try await modelContainer.perform { [args, parameters, learningRate] context in
+             let optimizer = Adam(learningRate: learningRate)
++            let marker = "<|im_start|>assistant\n<think>\n\n</think>\n\n"
++            var answerStarts: [[Int32]: Int] = [:]
++            for sample in train + valid {
++                guard let boundary = sample.range(of: marker, options: .backwards) else {
++                    throw ValidationError("Missing assistant answer boundary")
++                }
++                let prompt = context.tokenizer.encode(text: String(sample[..<boundary.upperBound]))
++                let full = context.tokenizer.encode(text: sample)
++                let shared = zip(prompt, full).prefix { $0.0 == $0.1 }.count
++                guard shared > 1, shared < full.count else {
++                    throw ValidationError("Tokenized sample has no assistant answer")
++                }
++                let targets = full.dropFirst().map { Int32($0) }
++                answerStarts[targets] = shared - 1
++            }
++            print("Prepared \(answerStarts.count) masked training and validation sequences")
+             try LoRATrain.train(
+                 model: context.model, train: train, validate: valid, optimizer: optimizer,
++                loss: { module, inputs, targets, lengths in
++                    let model = module as! any LLMModel
++                    let logits = model(inputs, cache: nil).asType(.float32)
++                    let positions = MLXArray(0 ..< inputs.dim(1))[.newAxis, 0...]
++                    let realTokens = positions .< lengths[0..., .newAxis]
++                    let targetIDs = targets.asArray(Int32.self)
++                    guard let firstAnswer = answerStarts[targetIDs] else {
++                        fatalError("Missing tokenized assistant boundary")
++                    }
++                    let assistant = positions .>= firstAnswer
++                    let mask = realTokens.asType(.float32) * assistant.asType(.float32)
++                    let count = mask.sum()
++                    return ((crossEntropy(logits: logits, targets: targets) * mask).sum() / count, count)
++                },
+                 tokenizer: context.tokenizer,
+                 parameters: parameters
+             ) { progress in
+@@ -259,7 +299,14 @@ struct LoRATestCommand: AsyncParsableCommand {
+ 
+     @MainActor
+     mutating func run() async throws {
+-        let (modelContainer, _) = try await args.load()
++        let modelAdapter = try LoRAContainer.from(directory: args.adapter)
++        let modelContainer = try await args.args.load(
++            defaultModel: defaultModel, modelFactory: LLMModelFactory.shared)
++        try await modelContainer.perform { context in
++            context.model.freeze()
++            try context.model.load(adapter: modelAdapter)
++        }
++        print("Reloaded adapter weights from \(args.adapter.path())")
+         await modelContainer.perform { [args] context in
+             args.describe(model: context.model)
+         }
+@@ -293,7 +340,15 @@ struct LoRAEvalCommand: AsyncParsableCommand {
+ 
+     @MainActor
+     mutating func run() async throws {
+-        let (modelContainer, _) = try await args.load()
++        let modelContainer = try await args.args.load(
++            defaultModel: defaultModel, modelFactory: LLMModelFactory.shared)
++        if FileManager.default.fileExists(atPath: args.adapter.path()) {
++            let adapter = try LoRAContainer.from(directory: args.adapter)
++            try await modelContainer.perform { context in
++                context.model.freeze()
++                try context.model.load(adapter: adapter)
++            }
++        }
+         await modelContainer.perform { [args] context in
+             args.describe(model: context.model)
+         }
+@@ -301,7 +356,7 @@ struct LoRAEvalCommand: AsyncParsableCommand {
+         memory.start()
+ 
+         let defaultPrompt = await modelContainer.configuration.defaultPrompt
+-        let prompt = prompt.prompt ?? defaultPrompt
++        let prompt = try prompt.resolvePrompt(configuration: .init(id: args.args.model ?? defaultModel, defaultPrompt: defaultPrompt))
+ 
+         if !generate.quiet {
+             print("Starting generation ...")
+@@ -310,7 +365,7 @@ struct LoRAEvalCommand: AsyncParsableCommand {
+ 
+         // generate and print the result
+         let (result, _) = try await modelContainer.perform { [generate] context in
+-            let input = try await context.processor.prepare(input: .init(prompt: prompt))
++            let input = LMInput(tokens: MLXArray(context.tokenizer.encode(text: prompt)))
+             return try await generate.generate(input: input, context: context)
+         }
+ 

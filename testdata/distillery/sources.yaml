@@ -1,0 +1,21 @@
+# What the distillery reads from the source shelf, copied from slayer's own
+# list.
+sources:
+  - key: copernicus-glo30-n62-w008
+    title: "Copernicus DEM GLO-30, 1 arc-second surface heights, tile N62 W008 (Vágar and Streymoy, the Faroe Islands)"
+    by: "European Space Agency and Airbus Defence and Space, under the Copernicus programme"
+    year: 2021
+    from: https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N62_00_W008_00_DEM/Copernicus_DSM_COG_10_N62_00_W008_00_DEM.tif
+    licence: "open access under the Copernicus DEM licence, with attribution: (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. the wording is recalled, not read from the licence page"
+    sha256: 850c114ba84f0c6dacccf4dce5d54425cb13980145f8d18000b7bcdfdac265e5
+    bytes: 1949524
+    fetched: 2026-12-02
+  - key: tsis1-hsrs-p1nm
+    title: "TSIS-1 Hybrid Solar Reference Spectrum, 0.1 nm bandwidth on a 0.025 nm grid: the sun above any air at one astronomical unit"
+    by: "Coddington and others 2021, LASP LISIRD"
+    year: 2021
+    from: https://lasp.colorado.edu/lisird/latis/dap/tsis1_hsrs_p1nm.csv
+    licence: "TSIS-1 HSRS, LASP; licence not stated in the file"
+    sha256: 3dea8b6cf3969b2f1021e23555d0c9a35772df2a0e9795c44d4c85877a41b2a7
+    bytes: 5397633
+    fetched: 2026-11-15

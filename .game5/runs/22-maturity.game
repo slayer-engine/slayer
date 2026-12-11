@@ -1,0 +1,2 @@
+maturity . :: go -C door build -o ../bin/slayer ./cmd/slayer
+maturity . :: bin/slayer catalogue maturity

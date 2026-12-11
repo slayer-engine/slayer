@@ -1,0 +1,1 @@
+prima-build . :: go -C door build -p=1 -o ../bin/slayer ./cmd/slayer

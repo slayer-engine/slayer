@@ -1,0 +1,36 @@
+{
+  "contract": "slayer-studio-subjects-v1",
+  "base": {
+    "id": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "storage": "BF16"
+  },
+  "studio_anchor_sha256": "0ccf51e97a473190d5b1ff344d15e221f9212ece37158c3d4ee8df97e03836a8",
+  "splits": {
+    "training_rows": 36,
+    "training_families": 9,
+    "development_rows": 6,
+    "development_families": 3,
+    "final_rows": 10,
+    "final_families": 5
+  },
+  "training_plan": {
+    "layers": 4,
+    "rank": 8,
+    "scale": 10,
+    "batch": 1,
+    "iterations": 72,
+    "learning_rate": 0.00008,
+    "schedule": "ordered-v1",
+    "seed": 229234,
+    "loss": "assistant-only",
+    "run_status": "unstarted"
+  },
+  "evaluation": {
+    "max_tokens": 384,
+    "seed": 2702,
+    "temperature": 0,
+    "tries": 1,
+    "run_status": "unstarted"
+  }
+}

@@ -1,0 +1,61 @@
+# rows of tall painted terraces climbing a steep coast, reduced: one stand
+# of the habit contour, the climb saying its shape, with the foot where the
+# first row starts. four rows of two runs each, a lane 4 m wide between
+# one row and the next. the ground's window is kept as the set named it, so
+# the stand reads as it did; the tests read the stand and do not draw it.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: terraces on a steep coast
+  seed: 1
+  light: sun
+  air: earth
+  location:
+    lat: 22.2135
+    lon: 114.2450
+  timeofday: 1600
+  sun:
+    azimuth: 237.97
+    altitude: 19.83
+  terrain:
+    from: copernicus-glo30-n22-e114
+    lat: 22.2140
+    lon: 114.2450
+    across: 1000
+    down: 800
+    step: 10
+    smooth: 20
+    sea: {value: 0.5, unit: m}
+  film:
+    width: 960
+    height: 540
+    rays: 2
+    wide: 50
+    print:
+      knee: 0.7
+      top: 8
+      source: eye
+  cameras:
+    water:
+      title: "from the water, 300 m off the town, looking up the face"
+      location:
+        at: [60, -330, 40]
+      orientation:
+        look_at: [400, -330, 45]
+  set:
+    things:
+      the foot: {kind: human-scale-2m, seed: 1, east: 345, north: 520}
+    stands:
+      the town:
+        kind: terrace-portofino
+        habit: contour
+        count: 8
+        seed: 7
+        complexity: quick
+        within: {of: the foot, from: 0, to: 360, near: 0, far: 400}
+        climb:
+          rows: 4
+          runs: 2
+          lane: {value: 4, unit: m}
+          door: downhill
+  world:
+    unit: 1

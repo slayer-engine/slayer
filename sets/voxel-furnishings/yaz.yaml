@@ -1,0 +1,12 @@
+version: 1
+world: voxel-furnishings
+scene: mission.yaml
+cameras:
+  mission: {name: collection, scene: mission.yaml}
+  mission-close: {name: close, scene: mission.yaml}
+  farm: {name: collection, scene: farm.yaml}
+  farm-close: {name: close, scene: farm.yaml}
+  resolution-comparison: {name: comparison, scene: resolutions.yaml}
+  hydrant-close: {name: hydrant-close, scene: mission.yaml}
+  streetlight-close: {name: streetlight-close, scene: mission.yaml}
+  mesh-finish: {name: comparison, scene: mesh-finish.yaml}

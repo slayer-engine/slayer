@@ -1,0 +1,33 @@
+# Slatted wooden produce crate with skids and cutout end handles.
+dims: [43,34,28]
+palette:
+  1: [104,68,45] # earth
+  2: [151,91,52] # cedar
+  3: [192,132,77] # wood
+ops:
+  - fill: {box: {min: [2,1,0], max: [6,33,4]}, paint: 1}
+  - fill: {box: {min: [36,1,0], max: [40,33,4]}, paint: 1}
+  - fill: {box: {min: [1,2,4], max: [42,7,7]}, paint: 2}
+  - fill: {box: {min: [1,8,4], max: [42,13,7]}, paint: 2}
+  - fill: {box: {min: [1,14,4], max: [42,19,7]}, paint: 2}
+  - fill: {box: {min: [1,20,4], max: [42,25,7]}, paint: 2}
+  - fill: {box: {min: [1,26,4], max: [42,31,7]}, paint: 2}
+  - fill: {box: {min: [2,2,6], max: [6,6,26]}, paint: 2}
+  - fill: {box: {min: [2,28,6], max: [6,32,26]}, paint: 2}
+  - fill: {box: {min: [37,2,6], max: [41,6,26]}, paint: 2}
+  - fill: {box: {min: [37,28,6], max: [41,32,26]}, paint: 2}
+  - fill: {box: {min: [1,1,7], max: [42,3,12]}, paint: 3}
+  - fill: {box: {min: [1,31,7], max: [42,33,12]}, paint: 3}
+  - fill: {box: {min: [1,2,7], max: [3,32,12]}, paint: 3}
+  - fill: {box: {min: [40,2,7], max: [42,32,12]}, paint: 3}
+  - fill: {box: {min: [1,1,13], max: [42,3,18]}, paint: 3}
+  - fill: {box: {min: [1,31,13], max: [42,33,18]}, paint: 3}
+  - fill: {box: {min: [1,2,13], max: [3,32,18]}, paint: 3}
+  - fill: {box: {min: [40,2,13], max: [42,32,18]}, paint: 3}
+  - fill: {box: {min: [1,1,19], max: [42,3,24]}, paint: 3}
+  - fill: {box: {min: [1,31,19], max: [42,33,24]}, paint: 3}
+  - fill: {box: {min: [1,2,19], max: [3,32,24]}, paint: 3}
+  - fill: {box: {min: [40,2,19], max: [42,32,24]}, paint: 3}
+  - carve: {box: {min: [1,11,20], max: [3,23,23]}}
+  - carve: {box: {min: [40,11,20], max: [42,23,23]}}
+keep: grounded

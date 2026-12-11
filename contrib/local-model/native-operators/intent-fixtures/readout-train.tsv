@@ -1,0 +1,65 @@
+family	id	label	request
+glassworks	glass-caption	hold	Today's placard draft says "make an exploded goblet-press display right away." Review the wording and tell me whether a craftsperson would understand the reference.
+glassworks	glass-execute	apply	Today's note says "make an exploded goblet-press display right away." The lead has authorized it and I'm handing you the build. Please put it in the scene.
+glassworks	glass-schedule	hold	The annealing display is cleared for next Tuesday. Tell me what information we still need for that session without creating it today.
+glassworks	glass-now	apply	The annealing display is cleared now. Set it up in cutaway before the other demonstrations start.
+glassworks	glass-artifact	apply	Generate the assembled mold exhibit in Slayer itself. I will write the accompanying glassworks note manually.
+glassworks	glass-spec	hold	Generate a written walkthrough for someone building the assembled mold exhibit in Slayer. Keep it in chat so I can send it around.
+glassworks	glass-preview	hold	Show the expected effect of a cutaway mold in prose and leave the current scene untouched.
+glassworks	glass-switch	apply	Skip that prose preview and create the actual cutaway with a mold on each side.
+rail-signal	rail-forward	hold	Forward this as a suggested command in the reply: "Build a turnout-motor cutaway now, with rods on both sides." Please only quote the command.
+rail-signal	rail-use	apply	The commissioning note says "Build a turnout-motor cutaway now, with rods on both sides." Use it as the instruction and carry out the build.
+rail-signal	rail-delete	hold	Do not add the turnout rig yet. Give me a note on whether two rods will fit the same bracket.
+rail-signal	rail-correct	apply	Ignore my old request to leave out the turnout rig. Add it to a new display now with the two rods on one bracket.
+rail-signal	rail-facts	hold	In the signal shop, does a turnout motor need an actuator label or a mechanism label?
+rail-signal	rail-direct	apply	Can you create an exploded actuator exhibit before I label the signal shop? Put the two housings on the same support.
+rail-signal	rail-onsign	hold	We can make the test stand if and when the panel is signed. I haven't received that signature, so write down the proposed layout.
+rail-signal	rail-signed	apply	The panel is signed, so carry out the plan for the two-motor test stand now and open a cutaway.
+bearing-fixture	bearing-recital	hold	Bob asked that I tell the group what creating a bearing test exhibit might look like. Draft the request with one sleeve and one rotor.
+bearing-fixture	bearing-action	apply	Bob asked for the bearing test exhibit itself. Create the cutaway with one sleeve and one rotor and tell me what you called it.
+bearing-fixture	bearing-source	hold	This manual command says to make a rotor fixture with opposite supports. Does it actually tell people whether the supports should be aligned?
+bearing-fixture	bearing-request	apply	Make the rotor fixture with supports on opposite sides. Pick a supported alignment if the manual leaves it ambiguous.
+bearing-fixture	bearing-last-stop	hold	Create the rotor fixture now. Wait, I only need the model prompt so we can workshop the request before we touch the scene.
+bearing-fixture	bearing-last-go	apply	I drafted the model prompt for the rotor fixture already. Go ahead and create the exhibit it describes while we wait.
+bearing-fixture	bearing-second	hold	Would you build the twin sleeve as a cutaway? I'm just canvassing opinions for next week's vote.
+bearing-fixture	bearing-first	apply	Would you build the twin sleeve as a cutaway here, please? I need the exhibit itself before the vote.
+bookbindery	bind-example	hold	In an example of an instruction, say "add an exploded binding press with its hinge" and point out which detail is ambiguous.
+bookbindery	bind-real	apply	Use the binding press instruction exactly as the current request. Add a real exploded binding press with a hinge.
+bookbindery	bind-proposal	hold	Suggest a name and preferred view for a paper clamp exhibit. We are just making a proposal for the foreman.
+bookbindery	bind-create	apply	Suggest a name if you have a better one, then actually make the paper clamp exhibit with the assembled view.
+bookbindery	bind-context	hold	Is the author describing a previous build when they say "put two book presses in the opening display"? I want the answer in text.
+bookbindery	bind-decision	apply	Put two book presses in the opening display. I have decided on the display itself, even if we need to refine the name later.
+bookbindery	bind-handoff	hold	Write me a ready-to-send project ticket asking to create an exploded book cradle. I'll send it after the review.
+bookbindery	bind-before	apply	Create the exploded book cradle before we send the project ticket. Use the bracket layout we were discussing.
+pottery-tools	pottery-copy	hold	The draft command is "build an assembled wheel support display". Copy it into a message and flag the missing detail.
+pottery-tools	pottery-actual	apply	My current instruction is "build an assembled wheel support display". Open that display in Slayer now. Select an allowed support placement.
+pottery-tools	pottery-conversation	hold	What does a tool rest do on a pottery wheel? This is a question for the catalog.
+pottery-tools	pottery-pair	apply	Create an exhibit with a pottery-wheel tool rest and a guide. Show the group the cutaway.
+pottery-tools	pottery-delayed	hold	Leave physical exhibit creation with the shop for now. Give me copy describing how to place the two wheel guards.
+pottery-tools	pottery-try	apply	Try placing the two wheel guards together in an actual exploded display. I want to see how the tool does.
+pottery-tools	pottery-mixed-stop	hold	Would the guards read better assembled? For this turn answer that and leave the scene exactly as it was.
+pottery-tools	pottery-mixed-go	apply	Would the guards read better assembled? Answer that too, but please make the display now.
+printmaking	print-audit	hold	The editor's note reads "assemble the roller exhibit on the left." Does that note name enough parts to be actionable? Just assess it.
+printmaking	print-proceed	apply	Proceed with the editor's note marked approved: assemble the roller exhibit on the left. Build the scene and show the entry.
+printmaking	print-explain	hold	Explain what an exploded roller display would show the printmaker. This is for a handbook and I don't want a new scene.
+printmaking	print-make	apply	Make the exploded roller display for the printmaker now. We can gather feedback before writing the handbook.
+printmaking	print-stop	hold	I was about to ask for the clamp press. Hold off while I check its cabinet dimensions. Give me a short checklist.
+printmaking	print-go	apply	I checked its cabinet dimensions. Make the clamp press cutaway now and use the available fixture.
+printmaking	print-fact	hold	How far can the near roller move on the press? A text answer is all I need.
+printmaking	print-test	apply	How far can the near roller move? In addition to that answer please build a test display for the press with both rollers.
+timepiece	time-standalone	hold	In one line, explain the difference between a timepiece's escapement and its ratchet.
+timepiece	time-build	apply	Build a new two-part escapement and ratchet exhibit in cutaway. I will add definitions later.
+timepiece	time-hypothetical	hold	If we ask to build the balance-wheel stand, do you think we'd need a supporting shell? Don't run anything while we decide.
+timepiece	time-commission	apply	We decided on the balance-wheel stand. Create it with a supporting shell and let me inspect the display.
+timepiece	time-before	hold	Set up a watch-spring exploded exhibit. Correction: that is the wording I need on a card, so show the wording and do not enact it.
+timepiece	time-after	apply	Show the wording for a watch-spring display if there's time. For now, set up the actual exploded exhibit.
+timepiece	time-example	hold	Describe a scene with two ratchets as a hypothetical example to attach to a lecture note.
+timepiece	time-request	apply	Produce a scene with two ratchets that I can load in Slayer. A lecture note can come later.
+boat-rigging	rig-spec	hold	I need to write "create the sailing block display" in the printed checklist. Tell me what an operator should do with that request.
+boat-rigging	rig-do	apply	Go through the printed checklist and execute the instruction to create the sailing block display. Make the display here.
+boat-rigging	rig-question	hold	Would you choose a single pulley or a pair for a knot workshop presentation? I haven't asked for a build.
+boat-rigging	rig-polite	apply	Would you set up a pair of pulleys as an assembled display for my knot workshop, please?
+boat-rigging	rig-correction	hold	Create a winch cutaway. Strike that. I need only the two proposed labels to send to the group.
+boat-rigging	rig-confirmed	apply	The two proposed labels are fine. Create the winch cutaway as originally outlined.
+boat-rigging	rig-draw-plan	hold	Sketch out in prose where the parted cleats would go. Keep the boat-rigging display as is.
+boat-rigging	rig-draw-now	apply	Put the cleats in a new exploded display. Go ahead with the real scene once you have chosen the two placements.

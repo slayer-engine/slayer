@@ -1,0 +1,22 @@
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v1.json
+# a warm evening lit by an explicit Sun, reduced: the light is the Sun, low in
+# the west and tinted. the tests read the lighting and do not draw it.
+scene:
+  name: a summit in warm evening light
+  seed: 11
+  light: sun
+  film: {width: 8, height: 8, rays: 1}
+  cameras:
+    view:
+      location: {at: [0, 0, 2]}
+      orientation: {look_at: [0, 1, 2]}
+  location:
+    lat: 19.413
+    lon: -155.25
+  sun:
+    azimuth: 250
+    altitude: 7
+    tint:
+    - 1
+    - 0.55
+    - 0.22

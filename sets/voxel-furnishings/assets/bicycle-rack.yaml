@@ -1,0 +1,12 @@
+# Three inverted-U bicycle hoops on a shared floor rail.
+dims: [53,28,37]
+palette:
+  1: [31,107,104] # teal
+  2: [47,58,57] # iron
+ops:
+  - fill: {tube: {points: [[7,6,2],[7,6,26],[7,9,33],[7,14,35],[7,19,33],[7,22,26],[7,22,2]], radius: 1.8}, paint: 1}
+  - fill: {tube: {points: [[26,6,2],[26,6,26],[26,9,33],[26,14,35],[26,19,33],[26,22,26],[26,22,2]], radius: 1.8}, paint: 1}
+  - fill: {tube: {points: [[45,6,2],[45,6,26],[45,9,33],[45,14,35],[45,19,33],[45,22,26],[45,22,2]], radius: 1.8}, paint: 1}
+  - fill: {box: {min: [2,5,0], max: [51,8,3]}, paint: 2}
+  - fill: {box: {min: [2,21,0], max: [51,24,3]}, paint: 2}
+keep: grounded

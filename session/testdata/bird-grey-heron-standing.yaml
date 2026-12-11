@@ -1,0 +1,36 @@
+# A grey heron from the bird maker standing, its wings folded, seen
+# from the side. Lit by the worked sun and sky; the sun's place is
+# picked.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: grey heron standing, side
+  seed: 7
+  light: sun
+  air: earth
+  groundless-air:
+    coordinate-origin: earth-mean-radius
+    reference-altitude: {value: 0, unit: m}
+    boundary: earth-standard-land
+  sun: {azimuth: 200, altitude: 35}
+  recipes:
+    profile-grey-heron-standing: {animal: {family: bird,species: grey-heron, pose: standing}}
+  set:
+    things:
+      bird:
+        recipe: profile-grey-heron-standing
+        seed: 7
+        heading: {value: 0, unit: deg}
+        position:
+          east: {value: 0, unit: m}
+          north: {value: 0, unit: m}
+          up: {value: 0, unit: m}
+  film:
+    width: 480
+    height: 300
+    rays: 4
+    wide: 39
+  cameras:
+    side:
+      title: "from the south, level with the chest"
+      location: {at: [0.12, -2.0, 0.55]}
+      orientation: {look_at: [0.12, 0, 0.52]}

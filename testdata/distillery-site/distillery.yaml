@@ -1,0 +1,489 @@
+# Copied whole from the distillery set at its a1b03e8, its assets and
+# studies with it and its built bundle left out, to draw the site's
+# plants; two cameras added, the-jacaranda-whole and the-willow-whole.
+#
+# Mighty Fine Spirits: a bourbon house on Vágar by Gásadalur, on the
+# ground of the place. Laid out from the 2 December layout sketch, read
+# flipped left to right: the sea to the west, the buildings east.
+#
+# the ground and the sea are the ground study's (ground-study.yaml says
+# why each number). the contour study shows the place on the east side of
+# a hanging valley, 100 to 150 m up, the valley floor falling south-west
+# to cliffs about 600 m off, and the sea below them. the arbor stands at
+# the place and forms the distillery's entrance. Its open end frames
+# the view west down the valley to the sea.
+#
+# places are metres in the terrain window: east from its west edge, north
+# from its south edge; a camera's north is that less the window's 2400 m.
+# the place is at east 1500, north 1200; the arbor stands 200 m up the
+# slope from it, where the sea shows (see the arbor below).
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: mighty fine spirits
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1919
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    # the hills of the Faroes are flood basalt, flow on flow, so every
+    # face steeper than 1 in 2 is stepped in ledges a few metres apart
+    # (beds) and cut by gullies (flutes): picked by eye, to read as the
+    # stepped green hillsides of Vágar under the 30 m posts.
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  recipes:
+    arbor: {gadget-assembly: {file: arbor.yaml, component: assembled}}
+    # the wisteria over the arbor: the arbor's own span, 30 m along its
+    # x from its north end, 3.2 m between its post rows, its top the
+    # purlins' top at 2.94 m (purlins at 2.92, 0.04 deep). a trunk at each
+    # of its 13 posts a side, 2.5 m apart, twining up it; hung from the
+    # arbor, so it brings no posts of its own.
+    arbor wisteria:
+      kind: japanese-wisteria
+      canopy:
+        length: {value: 30, unit: m}
+        width: {value: 3.2, unit: m}
+        height: {value: 2.94, unit: m}
+        trunks: 13
+        hung: true
+    # the weeping willow of the seasonal book, Salix x sepulcralis (white
+    # willow is upright; the weeping one is this hybrid). in full leaf on
+    # 23 September; it yellows in October.
+    willow:
+      plant: {family: seasonal,species: salix-sepulcralis}
+      season: summer
+    stillhouse terrace: {gadget-assembly: {file: stillhouse-terrace.yaml, component: assembled}}
+    warehouse terrace: {gadget-assembly: {file: warehouse-terrace.yaml, component: assembled}}
+    # the copper pot stills, two of each kind, about 5,000 litres a pot,
+    # in measured copper (wash-still.yaml and spirit-still.yaml say every
+    # size and where it came from)
+    wash still: {gadget-assembly: {file: wash-still.yaml, component: assembled}}
+    spirit still: {gadget-assembly: {file: spirit-still.yaml, component: assembled}}
+    # the oak inside the stillhouse: floor, cladding, beams, catwalk and
+    # stair (stillhouse-hall.yaml); and the panes of its windows
+    stillhouse hall: {gadget-assembly: {file: stillhouse-hall.yaml, component: assembled}}
+    stillhouse glass: {gadget-assembly: {file: stillhouse-glass.yaml, component: assembled}}
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+      basalt:
+        colour: {srgb_linear: [0.07, 0.07, 0.065]}
+        source: eye
+      # what the two houses are made of; each cube wears its paint, from
+      # the house's own .yaml, as its colour
+      building:
+        colour: {srgb_linear: [0.2, 0.2, 0.2]}
+        source: "a stand-in: every cube's colour is its paint"
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+    voxels:
+      # both rocks stand on the line from the arbor through the valley
+      # mouth, the one notch in the coastal rim, so the arbor sees them
+      the arched stack:
+        file: assets/sea-stack-west.vox
+        at: [661, 655, 26]
+        size: {value: 0.4, unit: m}
+        turn: {value: 70, unit: deg}
+        material: basalt
+        source: "carved from assets/sea-stack-west.yaml; placed by eye in the sea off the cliffs, its foot about 12 m under the water"
+      the spire:
+        file: assets/sea-spire-west.vox
+        at: [751, 615, 19.2]
+        size: {value: 0.4, unit: m}
+        turn: {value: 0, unit: deg}
+        material: basalt
+        source: "carved from assets/sea-spire-west.yaml; placed by eye beside the stack, its foot about 12 m under the water"
+      # the two houses, inland east of the arbor and 65 m above it: within
+      # 150 m of the arbor's north end the gentlest ground is east of 1760,
+      # above the scarp the arbor's slope climbs (1 in 1.3 from east 1700 to
+      # 1750), falling about 1 in 2.5 toward 283 degrees. buildings-study.yaml
+      # measured it every 10 m, then over each footprint. each house turns
+      # 13 degrees so its long walls lie along the contour, and its floor
+      # stands 0.5 m over the highest ground under its walls, on its terrace
+      # (below). a grid's at is the middle of its box, the floor 1.5 m up it.
+      the stillhouse:
+        file: assets/stillhouse.vox
+        at: [1775, 1340, 225.0]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        smooth: [2]
+        source: "carved from assets/stillhouse.yaml; ground under its walls 213.5 to 218.0 m (measured), floor at 218.5 m, box 16 m tall"
+      the warehouse:
+        file: assets/warehouse.vox
+        at: [1778, 1385, 221.2]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        smooth: [2]
+        source: "carved from assets/warehouse.yaml; ground under its walls 210.3 to 216.2 m (measured), floor at 216.7 m, box 12 m tall"
+  set:
+    things:
+      the arbor:
+        recipe: arbor
+        seed: 1
+        complexity: quick
+        # from the place the valley floor hides the sea; sightline-study.yaml
+        # drew eye-height views up the slope, and 200 m up, toward the valley
+        # mouth (237 degrees), the rocks stand on open sea in a v of hills.
+        # the ground there falls about 1 in 2.3 toward 285 degrees (measured
+        # every 5 m along the line and 20 m either side of it), so the arbor
+        # runs along the slope, toward 195 degrees, on its terrace (see
+        # arbor.yaml), centred on that spot and raised 0.8 m so the terrace
+        # clears the grass on its uphill side; it looks out over the valley
+        # to the sea, the rocks off its right hand.
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # a mark for cameras to stand off: a person 1.5 m behind the
+      # arbor's north end, on the ground, who also gives the picture scale
+      the arbor's foot: {kind: human-scale-2m, seed: 1, east: 1672.3, north: 1325.0}
+      # a second person, on the slope at the middle of the walk
+      the arbor's middle: {kind: human-scale-2m, seed: 2, east: 1668.0, north: 1309.0}
+      # the wisteria stands where the arbor stands, turned as it is, so
+      # the canopy's span is the arbor's walk
+      the wisteria:
+        recipe: arbor wisteria
+        seed: 11
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # the corridor of jacaranda and willow from the sketch: alternating
+      # every 7.5 m along the uphill side, 7 m off the walk's middle line;
+      # on the downhill side only a willow at each end, 8 m off, so the
+      # walk keeps its view over the valley to the sea. (fiction for the
+      # latitude, as the plan says: jacaranda would not survive a frost.)
+      # a step along the walk is
+      # (-0.2588, -0.9659) a metre, toward 195 degrees; uphill is
+      # (0.9659, -0.2588), toward 105.
+      # the first row: uphill at 0, 15 and 30 m along the walk, 7 m off.
+      jacaranda 1: {kind: jacaranda, seed: 21, east: 1678.66, north: 1321.69}
+      jacaranda 2: {kind: jacaranda, seed: 23, east: 1674.78, north: 1307.20}
+      jacaranda 3: {kind: jacaranda, seed: 25, east: 1670.90, north: 1292.72}
+      # a second row behind it, 14 m off, at 7.5 and 22.5 m, so from the
+      # walk the crowns stand two deep between the willows.
+      jacaranda 4: {kind: jacaranda, seed: 27, east: 1683.48, north: 1312.64}
+      jacaranda 5: {kind: jacaranda, seed: 29, east: 1679.60, north: 1298.15}
+      # a pair at the entrance, 6 m before the arbor's north end, 7 m
+      # either side of its line: the gate to the distillery.
+      jacaranda 6: {kind: jacaranda, seed: 31, east: 1680.21, north: 1327.49}
+      jacaranda 7: {kind: jacaranda, seed: 33, east: 1666.69, north: 1331.11}
+      # the willows: uphill between the jacarandas at 7.5 and 22.5 m, 7 m
+      # off; downhill only at the two ends, 8 m off, so the walk keeps its
+      # view to the sea.
+      willow 1: {recipe: willow, seed: 41, complexity: quick, east: 1676.72, north: 1314.44}
+      willow 2: {recipe: willow, seed: 43, complexity: quick, east: 1672.84, north: 1299.96}
+      willow 3: {recipe: willow, seed: 45, complexity: quick, east: 1664.17, north: 1325.57}
+      willow 4: {recipe: willow, seed: 47, complexity: quick, east: 1656.41, north: 1296.59}
+      # a mark for cameras to point at, founded on the bed under the
+      # arched stack and hidden inside its rock
+      the stack's heart: {kind: human-scale-2m, seed: 1, east: 661, north: 655}
+      # the houses' terraces, each under its house and turned with it (its
+      # length toward 193 degrees), placed at the same absolute height as
+      # the house's grid, not stood on the drawn ground, so the two meet
+      # whatever ground a camera lays: each top 0.2 m under its floor
+      # the oak inside the stillhouse, stood at the middle of its floor
+      # (218.5 m) and turned with it: in the house's own frame (x across
+      # it from the grid's west edge toward 103 degrees, y along it from
+      # the grid's south edge toward 13 degrees, its middle at x 4.8, y 9.3
+      # on east 1775, north 1340)
+      the stillhouse's oak:
+        recipe: stillhouse hall
+        seed: 1
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.5, unit: m}
+      # the stillhouse's windows glazed: panes of float glass in the
+      # openings of its west wall and south gable (stillhouse-glass.yaml),
+      # stood at its grid's middle and turned with it
+      the stillhouse's glass:
+        recipe: stillhouse glass
+        seed: 1
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 225.0, unit: m}
+      # the four stills stand on the oak floor (its top 218.523 m) in one
+      # row along the glazed west wall, at the hall's mounts: in the
+      # house's frame each pot's axis at x 2.1, the pairs at y 3.0 and 7.2,
+      # and 11.4 and 15.6, the wash still of each to the south, their lyne
+      # arms running east to condensers 2.7 and 3.04 m further in, clear
+      # of the catwalk. turned to the world: east 1775 + (x - 4.8) cos 13 +
+      # (y - 9.3) sin 13, north 1340 - (x - 4.8) sin 13 + (y - 9.3) cos 13.
+      # heading 13 turns each still's x, its lyne arm's way, toward 103
+      # degrees.
+      wash still 1:
+        recipe: wash still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1770.952, unit: m}
+          north: {value: 1334.469, unit: m}
+          up: {value: 218.523, unit: m}
+      spirit still 1:
+        recipe: spirit still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1771.897, unit: m}
+          north: {value: 1338.561, unit: m}
+          up: {value: 218.523, unit: m}
+      wash still 2:
+        recipe: wash still
+        seed: 2
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1772.842, unit: m}
+          north: {value: 1342.654, unit: m}
+          up: {value: 218.523, unit: m}
+      spirit still 2:
+        recipe: spirit still
+        seed: 2
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1773.786, unit: m}
+          north: {value: 1346.746, unit: m}
+          up: {value: 218.523, unit: m}
+      the stillhouse's terrace:
+        recipe: stillhouse terrace
+        seed: 1
+        heading: {value: 103, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.3, unit: m}
+      the warehouse's terrace:
+        recipe: warehouse terrace
+        seed: 1
+        heading: {value: 103, unit: deg}
+        position:
+          east: {value: 1778, unit: m}
+          north: {value: 1385, unit: m}
+          up: {value: 216.5, unit: m}
+      # a person in the yard between the houses, on the ground: a mark for
+      # the camera from the arbor, and their scale
+      between the houses: {kind: human-scale-2m, seed: 3, east: 1776.4, north: 1361.5}
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 55
+  cameras:
+    plan:
+      title: "straight down from 1400 m over the valley, north up: where everything stands"
+      wide: 50
+      location: {at: [1100, -1250, 1400]}
+      orientation: {look_at: [1100, -1249, 0]}
+    on-the-water:
+      title: "from the sea south-west of the rocks, low, looking north-east at the stack and the spire with the cliffs behind"
+      location: {at: [384, -1925, 40]}
+      orientation: {look_at: [706, -1765, 40]}
+    the-arbor:
+      title: "on the terrace near the arbor's north end, at eye height, the posts on the downhill side framing the valley mouth and the arched stack in the sea"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: -1.16
+          standoff_y: -4.35
+          standoff_z: 2.45
+      orientation: {point_to: the stack's heart, alpha: -3}
+    the-arbor-from-outside:
+      title: "from the slope behind the arbor's north end and above it, along the walk and its terrace, the valley and the sea beyond"
+      wide: 55
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 10.5
+          standoff_y: 15.8
+          standoff_z: 9
+      orientation: {point_to: the arbor's middle, alpha: -14}
+    the-arbor-from-the-side:
+      title: "a working view: 25 m below the middle of the walk, eye height on the slope, up at the terrace's wall and the arbor on it"
+      wide: 70
+      location:
+        loc_relative:
+          object: the arbor's middle
+          standoff_x: -24.15
+          standoff_y: 6.47
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the arbor's middle, alpha: 3}
+    the-wisteria:
+      title: "on the terrace under the wisteria, looking down the walk and up at the racemes hanging from the arbor"
+      wide: 50
+      location:
+        loc_relative:
+          object: the wisteria
+          standoff_x: -2.13
+          standoff_y: -7.97
+          standoff_z: 1.65
+      orientation: {point_to: the arbor's middle, alpha: 25}
+    the-jacaranda:
+      # under the closed canopy the walk sees only the canopy, so this
+      # stands 3 m beyond the arbor's north end and looks along its uphill
+      # side at the middle jacaranda
+      title: "from beyond the arbor's north end, at eye height, along its uphill side to the middle jacaranda, its crown against the sky"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 1.0
+          standoff_y: 1.5
+          standoff_z: 1.65
+      orientation: {point_to: jacaranda 2, alpha: 20}
+    # a jacaranda whole: the entrance's downhill one, jacaranda 7, from
+    # 20 m down the slope to its north-west (14.14 m west and 14.14 m
+    # north), at eye height over the ground there, about 7.5 m under its
+    # foot, so its crown stands up into the sky; up the hill behind it, the
+    # arbor's north end and the crowns of jacarandas 1 and 6
+    the-jacaranda-whole:
+      title: "from 20 m down the slope north-west of the entrance's downhill jacaranda, at eye height, up at the whole tree against the sky"
+      wide: 60
+      location:
+        loc_relative:
+          object: jacaranda 7
+          standoff_x: -14.14
+          standoff_y: 14.14
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: jacaranda 7, alpha: 10}
+    # a willow whole: the south end's downhill one, willow 4, from 15 m
+    # along the slope to its south, back along the walk's line (3.88 m
+    # west, 14.49 m south), at eye height over the ground there: the hill
+    # rises to the right of its curtain and falls to the left
+    the-willow-whole:
+      title: "from 15 m along the slope south of the downhill willow at the arbor's south end, at eye height, at the whole tree, the hill rising on the right"
+      wide: 75
+      location:
+        loc_relative:
+          object: willow 4
+          standoff_x: -3.88
+          standoff_y: -14.49
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: willow 4, alpha: 16}
+    # close under the same willow's crown: 2 m down the slope from its
+    # trunk (1.93 m west, 0.52 m north), at eye height, looking out down
+    # the valley toward the sea stack and up into its limbs and clumps
+    the-willow-under:
+      title: "under the downhill willow at the arbor's south end, at eye height, out through its clumps of shoots toward the sea, up into its arching limbs"
+      wide: 75
+      location:
+        loc_relative:
+          object: willow 4
+          standoff_x: -1.93
+          standoff_y: 0.52
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the stack's heart, alpha: 25}
+    the-valley:
+      title: "from the north slope above the place, 60 m up the hill, looking south-west down the valley over the arbor to the sea and the rocks"
+      location: {at: [1560, -1050, 220]}
+      orientation: {look_at: [900, -1300, 40]}
+    the-buildings:
+      title: "from the arbor's north end, at eye height, east up the scarp at the stillhouse (right) and the warehouse (left) on their terraces"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 1
+          standoff_y: 0
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: between the houses, alpha: 30}
+    plan-of-the-houses:
+      title: "straight down from about 300 m over the arbor and the two houses, north up: where they stand (the plan's own frame stops west of them)"
+      wide: 50
+      location: {at: [1725, -1060, 520]}
+      orientation: {look_at: [1725, -1059, 0]}
+    # the three in the stillhouse are drawn on 23 September at 15:30
+    # (yaz.yaml's views, and stillhouse-hall-study.yaml); each is given in
+    # the house's frame (see the stills), turned to the world as they are,
+    # a camera's north 2400 m less
+    the-hall:
+      title: "from the catwalk at the stillhouse's north end, eye height, down the length of the hall across the four stills toward the glazed south gable"
+      wide: 80
+      # the eye at x 8.5, y 17.8, 5.173 m up (the deck's top 3.523 and
+      # 1.65 m); looking at x 1.5, y 8.0, 1.2 m up
+      location: {at: [1780.517, -1052.550, 223.673]}
+      orientation: {look_at: [1771.492, -1060.524, 219.7]}
+    the-stills-close:
+      title: "at eye height between the middle two stills, the south pair's spirit still large in frame, a west window behind it"
+      wide: 60
+      # the eye at x 3.7, y 9.3, 1.673 m up; looking at the spirit still's
+      # pot, x 2.1, y 7.2, 1.9 m up
+      location: {at: [1773.928, -1059.753, 220.173]}
+      orientation: {look_at: [1771.897, -1061.439, 220.4]}
+    the-hall-from-the-door:
+      title: "inside the north door, eye height, the whole room: the stills along the west windows, the catwalk on the east wall, the south gable at the end"
+      wide: 80
+      # the eye at x 6.2, y 17.5, 1.673 m up, inside the door's east jamb
+      # and east of the north spirit still's condenser, which stands in
+      # the middle of the view from the door's middle; looking at x 4.5,
+      # y 1.0, 2.5 m up
+      location: {at: [1778.209, -1052.325, 220.173]}
+      orientation: {look_at: [1772.841, -1068.020, 221.0]}
+    in-the-stillhouse:
+      title: "inside the stillhouse, eye height, 2.7 m east of its middle, looking west at the windows of its west wall"
+      wide: 75
+      # the house's middle turned 13 degrees: the eye 2.7 m toward 103
+      # degrees from it and 1.65 m over the floor (218.5 m), looking at the
+      # wall's inside face 4.2 m toward 283 degrees, 4.5 m over the floor
+      location: {at: [1777.63, -1060.61, 220.15]}
+      orientation: {look_at: [1770.91, -1059.06, 223.0]}

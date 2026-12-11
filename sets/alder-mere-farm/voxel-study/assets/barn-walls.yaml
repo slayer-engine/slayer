@@ -1,0 +1,99 @@
+# Red timber barn walls, openings, trim and footing. The roof and gables are a separate field assembly.
+dims: [116, 76, 65]
+palette:
+  1: [129, 51, 37] # red siding
+  2: [157, 70, 47] # sun-faded board
+  3: [234, 209, 166] # door and fascia trim
+  5: [101, 102, 87] # footing
+  6: [101, 72, 46] # barn timber
+ops:
+  - fill: {box: {min: [4,4,0], max: [112,73,4]}, paint: 5}
+  - fill: {box: {min: [5,5,4], max: [111,72,39]}, paint: 1}
+  - carve: {box: {min: [8,8,4], max: [108,69,65]}}
+  - fill: {box: {min: [6,4,4], max: [7,6,39]}, paint: 2}
+  - fill: {box: {min: [6,71,4], max: [7,73,39]}, paint: 2}
+  - fill: {box: {min: [10,71,4], max: [11,73,39]}, paint: 2}
+  - fill: {box: {min: [14,71,4], max: [15,73,39]}, paint: 2}
+  - fill: {box: {min: [18,4,4], max: [19,6,39]}, paint: 2}
+  - fill: {box: {min: [18,71,4], max: [19,73,39]}, paint: 2}
+  - fill: {box: {min: [22,71,4], max: [23,73,39]}, paint: 2}
+  - fill: {box: {min: [26,71,4], max: [27,73,39]}, paint: 2}
+  - fill: {box: {min: [30,4,4], max: [31,6,39]}, paint: 2}
+  - fill: {box: {min: [30,71,4], max: [31,73,39]}, paint: 2}
+  - fill: {box: {min: [34,71,4], max: [35,73,39]}, paint: 2}
+  - fill: {box: {min: [38,71,4], max: [39,73,39]}, paint: 2}
+  - fill: {box: {min: [42,4,4], max: [43,6,39]}, paint: 2}
+  - fill: {box: {min: [42,71,4], max: [43,73,39]}, paint: 2}
+  - fill: {box: {min: [46,71,4], max: [47,73,39]}, paint: 2}
+  - fill: {box: {min: [50,71,4], max: [51,73,39]}, paint: 2}
+  - fill: {box: {min: [54,4,4], max: [55,6,39]}, paint: 2}
+  - fill: {box: {min: [54,71,4], max: [55,73,39]}, paint: 2}
+  - fill: {box: {min: [58,71,4], max: [59,73,39]}, paint: 2}
+  - fill: {box: {min: [62,71,4], max: [63,73,39]}, paint: 2}
+  - fill: {box: {min: [66,4,4], max: [67,6,39]}, paint: 2}
+  - fill: {box: {min: [66,71,4], max: [67,73,39]}, paint: 2}
+  - fill: {box: {min: [70,71,4], max: [71,73,39]}, paint: 2}
+  - fill: {box: {min: [74,71,4], max: [75,73,39]}, paint: 2}
+  - fill: {box: {min: [78,4,4], max: [79,6,39]}, paint: 2}
+  - fill: {box: {min: [78,71,4], max: [79,73,39]}, paint: 2}
+  - fill: {box: {min: [82,71,4], max: [83,73,39]}, paint: 2}
+  - fill: {box: {min: [86,71,4], max: [87,73,39]}, paint: 2}
+  - fill: {box: {min: [90,4,4], max: [91,6,39]}, paint: 2}
+  - fill: {box: {min: [90,71,4], max: [91,73,39]}, paint: 2}
+  - fill: {box: {min: [94,71,4], max: [95,73,39]}, paint: 2}
+  - fill: {box: {min: [98,71,4], max: [99,73,39]}, paint: 2}
+  - fill: {box: {min: [102,4,4], max: [103,6,39]}, paint: 2}
+  - fill: {box: {min: [102,71,4], max: [103,73,39]}, paint: 2}
+  - fill: {box: {min: [106,71,4], max: [107,73,39]}, paint: 2}
+  - fill: {box: {min: [110,71,4], max: [111,73,39]}, paint: 2}
+  - fill: {box: {min: [4,7,4], max: [6,8,39]}, paint: 2}
+  - fill: {box: {min: [110,7,4], max: [112,8,39]}, paint: 2}
+  - fill: {box: {min: [4,11,4], max: [6,12,39]}, paint: 2}
+  - fill: {box: {min: [110,11,4], max: [112,12,39]}, paint: 2}
+  - fill: {box: {min: [4,15,4], max: [6,16,39]}, paint: 2}
+  - fill: {box: {min: [110,15,4], max: [112,16,39]}, paint: 2}
+  - fill: {box: {min: [4,19,4], max: [6,20,39]}, paint: 2}
+  - fill: {box: {min: [110,19,4], max: [112,20,39]}, paint: 2}
+  - fill: {box: {min: [4,23,4], max: [6,24,39]}, paint: 2}
+  - fill: {box: {min: [110,23,4], max: [112,24,39]}, paint: 2}
+  - fill: {box: {min: [4,27,4], max: [6,28,39]}, paint: 2}
+  - fill: {box: {min: [110,27,4], max: [112,28,39]}, paint: 2}
+  - fill: {box: {min: [4,31,4], max: [6,32,39]}, paint: 2}
+  - fill: {box: {min: [110,31,4], max: [112,32,39]}, paint: 2}
+  - fill: {box: {min: [4,35,4], max: [6,36,39]}, paint: 2}
+  - fill: {box: {min: [110,35,4], max: [112,36,39]}, paint: 2}
+  - fill: {box: {min: [4,39,4], max: [6,40,39]}, paint: 2}
+  - fill: {box: {min: [110,39,4], max: [112,40,39]}, paint: 2}
+  - fill: {box: {min: [4,43,4], max: [6,44,39]}, paint: 2}
+  - fill: {box: {min: [110,43,4], max: [112,44,39]}, paint: 2}
+  - fill: {box: {min: [4,47,4], max: [6,48,39]}, paint: 2}
+  - fill: {box: {min: [110,47,4], max: [112,48,39]}, paint: 2}
+  - fill: {box: {min: [4,51,4], max: [6,52,39]}, paint: 2}
+  - fill: {box: {min: [110,51,4], max: [112,52,39]}, paint: 2}
+  - fill: {box: {min: [4,55,4], max: [6,56,39]}, paint: 2}
+  - fill: {box: {min: [110,55,4], max: [112,56,39]}, paint: 2}
+  - fill: {box: {min: [4,59,4], max: [6,60,39]}, paint: 2}
+  - fill: {box: {min: [110,59,4], max: [112,60,39]}, paint: 2}
+  - fill: {box: {min: [4,63,4], max: [6,64,39]}, paint: 2}
+  - fill: {box: {min: [110,63,4], max: [112,64,39]}, paint: 2}
+  - fill: {box: {min: [4,67,4], max: [6,68,39]}, paint: 2}
+  - fill: {box: {min: [110,67,4], max: [112,68,39]}, paint: 2}
+  - fill: {box: {min: [4,71,4], max: [6,72,39]}, paint: 2}
+  - fill: {box: {min: [110,71,4], max: [112,72,39]}, paint: 2}
+  - carve: {box: {min: [40,0,4], max: [74,9,34]}}
+  - fill: {box: {min: [36,3,4], max: [40,7,36]}, paint: 3}
+  - fill: {box: {min: [74,3,4], max: [78,7,36]}, paint: 3}
+  - fill: {box: {min: [40,3,34], max: [74,8,37]}, paint: 3}
+  - fill: {box: {min: [38,6,3], max: [76,13,5]}, paint: 6}
+  - carve: {box: {min: [15,3,16], max: [29,8,28]}}
+  - fill: {box: {min: [15,5,14], max: [29,7,17]}, paint: 3}
+  - fill: {box: {min: [15,4,27], max: [29,7,29]}, paint: 3}
+  - fill: {box: {min: [17,4,16], max: [19,7,27]}, paint: 3}
+  - fill: {box: {min: [25,4,16], max: [27,7,27]}, paint: 3}
+  - carve: {box: {min: [88,3,16], max: [103,8,28]}}
+  - fill: {box: {min: [88,4,14], max: [103,7,17]}, paint: 3}
+  - fill: {box: {min: [88,4,27], max: [103,7,29]}, paint: 3}
+  - fill: {box: {min: [90,4,16], max: [92,7,27]}, paint: 3}
+  - fill: {box: {min: [98,4,16], max: [100,7,27]}, paint: 3}
+  - fill: {box: {min: [8,66,6], max: [108,69,8]}, paint: 6}
+keep: grounded

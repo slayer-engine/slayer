@@ -1,0 +1,5 @@
+# the draw tier: every package that has a test file built with the draw tag,
+# run with the tag, one package at a time. the packages are found when it
+# runs, so a new draw test is in it. it runs each package's plain tests as
+# well; test-all is every package.
+test-draw . :: sh -c 'go test -count=1 -tags draw -p 1 -timeout 60m $(grep -rlE "^//go:build .*draw" --include=*_test.go . | xargs -n1 dirname | sort -u)'

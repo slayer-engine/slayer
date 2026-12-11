@@ -1,0 +1,433 @@
+# where the stillhouse and the warehouse can stand. the ground east of
+# the arbor falls about 1 in 2.3, so before placing anything the ground
+# is measured: a person stood every 10 m over the 160 m by 150 m east of
+# the arbor's north end (east 1672.3, north 1325.0), and `slayer assess
+# buildings-study.yaml --places FILE` writes the height each was stood
+# at. the ground is distillery.yaml's, copied; nothing else is.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: buildings study
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1919
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "as distillery.yaml"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "as distillery.yaml"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "as distillery.yaml"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  set:
+    things:
+      # the grid: "g EAST NORTH", each a person on the ground
+      g 1670 1250: {kind: human-scale-2m, seed: 1, east: 1670, north: 1250}
+      g 1680 1250: {kind: human-scale-2m, seed: 1, east: 1680, north: 1250}
+      g 1690 1250: {kind: human-scale-2m, seed: 1, east: 1690, north: 1250}
+      g 1700 1250: {kind: human-scale-2m, seed: 1, east: 1700, north: 1250}
+      g 1710 1250: {kind: human-scale-2m, seed: 1, east: 1710, north: 1250}
+      g 1720 1250: {kind: human-scale-2m, seed: 1, east: 1720, north: 1250}
+      g 1730 1250: {kind: human-scale-2m, seed: 1, east: 1730, north: 1250}
+      g 1740 1250: {kind: human-scale-2m, seed: 1, east: 1740, north: 1250}
+      g 1750 1250: {kind: human-scale-2m, seed: 1, east: 1750, north: 1250}
+      g 1760 1250: {kind: human-scale-2m, seed: 1, east: 1760, north: 1250}
+      g 1770 1250: {kind: human-scale-2m, seed: 1, east: 1770, north: 1250}
+      g 1780 1250: {kind: human-scale-2m, seed: 1, east: 1780, north: 1250}
+      g 1790 1250: {kind: human-scale-2m, seed: 1, east: 1790, north: 1250}
+      g 1800 1250: {kind: human-scale-2m, seed: 1, east: 1800, north: 1250}
+      g 1810 1250: {kind: human-scale-2m, seed: 1, east: 1810, north: 1250}
+      g 1820 1250: {kind: human-scale-2m, seed: 1, east: 1820, north: 1250}
+      g 1830 1250: {kind: human-scale-2m, seed: 1, east: 1830, north: 1250}
+      g 1670 1260: {kind: human-scale-2m, seed: 1, east: 1670, north: 1260}
+      g 1680 1260: {kind: human-scale-2m, seed: 1, east: 1680, north: 1260}
+      g 1690 1260: {kind: human-scale-2m, seed: 1, east: 1690, north: 1260}
+      g 1700 1260: {kind: human-scale-2m, seed: 1, east: 1700, north: 1260}
+      g 1710 1260: {kind: human-scale-2m, seed: 1, east: 1710, north: 1260}
+      g 1720 1260: {kind: human-scale-2m, seed: 1, east: 1720, north: 1260}
+      g 1730 1260: {kind: human-scale-2m, seed: 1, east: 1730, north: 1260}
+      g 1740 1260: {kind: human-scale-2m, seed: 1, east: 1740, north: 1260}
+      g 1750 1260: {kind: human-scale-2m, seed: 1, east: 1750, north: 1260}
+      g 1760 1260: {kind: human-scale-2m, seed: 1, east: 1760, north: 1260}
+      g 1770 1260: {kind: human-scale-2m, seed: 1, east: 1770, north: 1260}
+      g 1780 1260: {kind: human-scale-2m, seed: 1, east: 1780, north: 1260}
+      g 1790 1260: {kind: human-scale-2m, seed: 1, east: 1790, north: 1260}
+      g 1800 1260: {kind: human-scale-2m, seed: 1, east: 1800, north: 1260}
+      g 1810 1260: {kind: human-scale-2m, seed: 1, east: 1810, north: 1260}
+      g 1820 1260: {kind: human-scale-2m, seed: 1, east: 1820, north: 1260}
+      g 1830 1260: {kind: human-scale-2m, seed: 1, east: 1830, north: 1260}
+      g 1670 1270: {kind: human-scale-2m, seed: 1, east: 1670, north: 1270}
+      g 1680 1270: {kind: human-scale-2m, seed: 1, east: 1680, north: 1270}
+      g 1690 1270: {kind: human-scale-2m, seed: 1, east: 1690, north: 1270}
+      g 1700 1270: {kind: human-scale-2m, seed: 1, east: 1700, north: 1270}
+      g 1710 1270: {kind: human-scale-2m, seed: 1, east: 1710, north: 1270}
+      g 1720 1270: {kind: human-scale-2m, seed: 1, east: 1720, north: 1270}
+      g 1730 1270: {kind: human-scale-2m, seed: 1, east: 1730, north: 1270}
+      g 1740 1270: {kind: human-scale-2m, seed: 1, east: 1740, north: 1270}
+      g 1750 1270: {kind: human-scale-2m, seed: 1, east: 1750, north: 1270}
+      g 1760 1270: {kind: human-scale-2m, seed: 1, east: 1760, north: 1270}
+      g 1770 1270: {kind: human-scale-2m, seed: 1, east: 1770, north: 1270}
+      g 1780 1270: {kind: human-scale-2m, seed: 1, east: 1780, north: 1270}
+      g 1790 1270: {kind: human-scale-2m, seed: 1, east: 1790, north: 1270}
+      g 1800 1270: {kind: human-scale-2m, seed: 1, east: 1800, north: 1270}
+      g 1810 1270: {kind: human-scale-2m, seed: 1, east: 1810, north: 1270}
+      g 1820 1270: {kind: human-scale-2m, seed: 1, east: 1820, north: 1270}
+      g 1830 1270: {kind: human-scale-2m, seed: 1, east: 1830, north: 1270}
+      g 1670 1280: {kind: human-scale-2m, seed: 1, east: 1670, north: 1280}
+      g 1680 1280: {kind: human-scale-2m, seed: 1, east: 1680, north: 1280}
+      g 1690 1280: {kind: human-scale-2m, seed: 1, east: 1690, north: 1280}
+      g 1700 1280: {kind: human-scale-2m, seed: 1, east: 1700, north: 1280}
+      g 1710 1280: {kind: human-scale-2m, seed: 1, east: 1710, north: 1280}
+      g 1720 1280: {kind: human-scale-2m, seed: 1, east: 1720, north: 1280}
+      g 1730 1280: {kind: human-scale-2m, seed: 1, east: 1730, north: 1280}
+      g 1740 1280: {kind: human-scale-2m, seed: 1, east: 1740, north: 1280}
+      g 1750 1280: {kind: human-scale-2m, seed: 1, east: 1750, north: 1280}
+      g 1760 1280: {kind: human-scale-2m, seed: 1, east: 1760, north: 1280}
+      g 1770 1280: {kind: human-scale-2m, seed: 1, east: 1770, north: 1280}
+      g 1780 1280: {kind: human-scale-2m, seed: 1, east: 1780, north: 1280}
+      g 1790 1280: {kind: human-scale-2m, seed: 1, east: 1790, north: 1280}
+      g 1800 1280: {kind: human-scale-2m, seed: 1, east: 1800, north: 1280}
+      g 1810 1280: {kind: human-scale-2m, seed: 1, east: 1810, north: 1280}
+      g 1820 1280: {kind: human-scale-2m, seed: 1, east: 1820, north: 1280}
+      g 1830 1280: {kind: human-scale-2m, seed: 1, east: 1830, north: 1280}
+      g 1670 1290: {kind: human-scale-2m, seed: 1, east: 1670, north: 1290}
+      g 1680 1290: {kind: human-scale-2m, seed: 1, east: 1680, north: 1290}
+      g 1690 1290: {kind: human-scale-2m, seed: 1, east: 1690, north: 1290}
+      g 1700 1290: {kind: human-scale-2m, seed: 1, east: 1700, north: 1290}
+      g 1710 1290: {kind: human-scale-2m, seed: 1, east: 1710, north: 1290}
+      g 1720 1290: {kind: human-scale-2m, seed: 1, east: 1720, north: 1290}
+      g 1730 1290: {kind: human-scale-2m, seed: 1, east: 1730, north: 1290}
+      g 1740 1290: {kind: human-scale-2m, seed: 1, east: 1740, north: 1290}
+      g 1750 1290: {kind: human-scale-2m, seed: 1, east: 1750, north: 1290}
+      g 1760 1290: {kind: human-scale-2m, seed: 1, east: 1760, north: 1290}
+      g 1770 1290: {kind: human-scale-2m, seed: 1, east: 1770, north: 1290}
+      g 1780 1290: {kind: human-scale-2m, seed: 1, east: 1780, north: 1290}
+      g 1790 1290: {kind: human-scale-2m, seed: 1, east: 1790, north: 1290}
+      g 1800 1290: {kind: human-scale-2m, seed: 1, east: 1800, north: 1290}
+      g 1810 1290: {kind: human-scale-2m, seed: 1, east: 1810, north: 1290}
+      g 1820 1290: {kind: human-scale-2m, seed: 1, east: 1820, north: 1290}
+      g 1830 1290: {kind: human-scale-2m, seed: 1, east: 1830, north: 1290}
+      g 1670 1300: {kind: human-scale-2m, seed: 1, east: 1670, north: 1300}
+      g 1680 1300: {kind: human-scale-2m, seed: 1, east: 1680, north: 1300}
+      g 1690 1300: {kind: human-scale-2m, seed: 1, east: 1690, north: 1300}
+      g 1700 1300: {kind: human-scale-2m, seed: 1, east: 1700, north: 1300}
+      g 1710 1300: {kind: human-scale-2m, seed: 1, east: 1710, north: 1300}
+      g 1720 1300: {kind: human-scale-2m, seed: 1, east: 1720, north: 1300}
+      g 1730 1300: {kind: human-scale-2m, seed: 1, east: 1730, north: 1300}
+      g 1740 1300: {kind: human-scale-2m, seed: 1, east: 1740, north: 1300}
+      g 1750 1300: {kind: human-scale-2m, seed: 1, east: 1750, north: 1300}
+      g 1760 1300: {kind: human-scale-2m, seed: 1, east: 1760, north: 1300}
+      g 1770 1300: {kind: human-scale-2m, seed: 1, east: 1770, north: 1300}
+      g 1780 1300: {kind: human-scale-2m, seed: 1, east: 1780, north: 1300}
+      g 1790 1300: {kind: human-scale-2m, seed: 1, east: 1790, north: 1300}
+      g 1800 1300: {kind: human-scale-2m, seed: 1, east: 1800, north: 1300}
+      g 1810 1300: {kind: human-scale-2m, seed: 1, east: 1810, north: 1300}
+      g 1820 1300: {kind: human-scale-2m, seed: 1, east: 1820, north: 1300}
+      g 1830 1300: {kind: human-scale-2m, seed: 1, east: 1830, north: 1300}
+      g 1670 1310: {kind: human-scale-2m, seed: 1, east: 1670, north: 1310}
+      g 1680 1310: {kind: human-scale-2m, seed: 1, east: 1680, north: 1310}
+      g 1690 1310: {kind: human-scale-2m, seed: 1, east: 1690, north: 1310}
+      g 1700 1310: {kind: human-scale-2m, seed: 1, east: 1700, north: 1310}
+      g 1710 1310: {kind: human-scale-2m, seed: 1, east: 1710, north: 1310}
+      g 1720 1310: {kind: human-scale-2m, seed: 1, east: 1720, north: 1310}
+      g 1730 1310: {kind: human-scale-2m, seed: 1, east: 1730, north: 1310}
+      g 1740 1310: {kind: human-scale-2m, seed: 1, east: 1740, north: 1310}
+      g 1750 1310: {kind: human-scale-2m, seed: 1, east: 1750, north: 1310}
+      g 1760 1310: {kind: human-scale-2m, seed: 1, east: 1760, north: 1310}
+      g 1770 1310: {kind: human-scale-2m, seed: 1, east: 1770, north: 1310}
+      g 1780 1310: {kind: human-scale-2m, seed: 1, east: 1780, north: 1310}
+      g 1790 1310: {kind: human-scale-2m, seed: 1, east: 1790, north: 1310}
+      g 1800 1310: {kind: human-scale-2m, seed: 1, east: 1800, north: 1310}
+      g 1810 1310: {kind: human-scale-2m, seed: 1, east: 1810, north: 1310}
+      g 1820 1310: {kind: human-scale-2m, seed: 1, east: 1820, north: 1310}
+      g 1830 1310: {kind: human-scale-2m, seed: 1, east: 1830, north: 1310}
+      g 1670 1320: {kind: human-scale-2m, seed: 1, east: 1670, north: 1320}
+      g 1680 1320: {kind: human-scale-2m, seed: 1, east: 1680, north: 1320}
+      g 1690 1320: {kind: human-scale-2m, seed: 1, east: 1690, north: 1320}
+      g 1700 1320: {kind: human-scale-2m, seed: 1, east: 1700, north: 1320}
+      g 1710 1320: {kind: human-scale-2m, seed: 1, east: 1710, north: 1320}
+      g 1720 1320: {kind: human-scale-2m, seed: 1, east: 1720, north: 1320}
+      g 1730 1320: {kind: human-scale-2m, seed: 1, east: 1730, north: 1320}
+      g 1740 1320: {kind: human-scale-2m, seed: 1, east: 1740, north: 1320}
+      g 1750 1320: {kind: human-scale-2m, seed: 1, east: 1750, north: 1320}
+      g 1760 1320: {kind: human-scale-2m, seed: 1, east: 1760, north: 1320}
+      g 1770 1320: {kind: human-scale-2m, seed: 1, east: 1770, north: 1320}
+      g 1780 1320: {kind: human-scale-2m, seed: 1, east: 1780, north: 1320}
+      g 1790 1320: {kind: human-scale-2m, seed: 1, east: 1790, north: 1320}
+      g 1800 1320: {kind: human-scale-2m, seed: 1, east: 1800, north: 1320}
+      g 1810 1320: {kind: human-scale-2m, seed: 1, east: 1810, north: 1320}
+      g 1820 1320: {kind: human-scale-2m, seed: 1, east: 1820, north: 1320}
+      g 1830 1320: {kind: human-scale-2m, seed: 1, east: 1830, north: 1320}
+      g 1670 1330: {kind: human-scale-2m, seed: 1, east: 1670, north: 1330}
+      g 1680 1330: {kind: human-scale-2m, seed: 1, east: 1680, north: 1330}
+      g 1690 1330: {kind: human-scale-2m, seed: 1, east: 1690, north: 1330}
+      g 1700 1330: {kind: human-scale-2m, seed: 1, east: 1700, north: 1330}
+      g 1710 1330: {kind: human-scale-2m, seed: 1, east: 1710, north: 1330}
+      g 1720 1330: {kind: human-scale-2m, seed: 1, east: 1720, north: 1330}
+      g 1730 1330: {kind: human-scale-2m, seed: 1, east: 1730, north: 1330}
+      g 1740 1330: {kind: human-scale-2m, seed: 1, east: 1740, north: 1330}
+      g 1750 1330: {kind: human-scale-2m, seed: 1, east: 1750, north: 1330}
+      g 1760 1330: {kind: human-scale-2m, seed: 1, east: 1760, north: 1330}
+      g 1770 1330: {kind: human-scale-2m, seed: 1, east: 1770, north: 1330}
+      g 1780 1330: {kind: human-scale-2m, seed: 1, east: 1780, north: 1330}
+      g 1790 1330: {kind: human-scale-2m, seed: 1, east: 1790, north: 1330}
+      g 1800 1330: {kind: human-scale-2m, seed: 1, east: 1800, north: 1330}
+      g 1810 1330: {kind: human-scale-2m, seed: 1, east: 1810, north: 1330}
+      g 1820 1330: {kind: human-scale-2m, seed: 1, east: 1820, north: 1330}
+      g 1830 1330: {kind: human-scale-2m, seed: 1, east: 1830, north: 1330}
+      g 1670 1340: {kind: human-scale-2m, seed: 1, east: 1670, north: 1340}
+      g 1680 1340: {kind: human-scale-2m, seed: 1, east: 1680, north: 1340}
+      g 1690 1340: {kind: human-scale-2m, seed: 1, east: 1690, north: 1340}
+      g 1700 1340: {kind: human-scale-2m, seed: 1, east: 1700, north: 1340}
+      g 1710 1340: {kind: human-scale-2m, seed: 1, east: 1710, north: 1340}
+      g 1720 1340: {kind: human-scale-2m, seed: 1, east: 1720, north: 1340}
+      g 1730 1340: {kind: human-scale-2m, seed: 1, east: 1730, north: 1340}
+      g 1740 1340: {kind: human-scale-2m, seed: 1, east: 1740, north: 1340}
+      g 1750 1340: {kind: human-scale-2m, seed: 1, east: 1750, north: 1340}
+      g 1760 1340: {kind: human-scale-2m, seed: 1, east: 1760, north: 1340}
+      g 1770 1340: {kind: human-scale-2m, seed: 1, east: 1770, north: 1340}
+      g 1780 1340: {kind: human-scale-2m, seed: 1, east: 1780, north: 1340}
+      g 1790 1340: {kind: human-scale-2m, seed: 1, east: 1790, north: 1340}
+      g 1800 1340: {kind: human-scale-2m, seed: 1, east: 1800, north: 1340}
+      g 1810 1340: {kind: human-scale-2m, seed: 1, east: 1810, north: 1340}
+      g 1820 1340: {kind: human-scale-2m, seed: 1, east: 1820, north: 1340}
+      g 1830 1340: {kind: human-scale-2m, seed: 1, east: 1830, north: 1340}
+      g 1670 1350: {kind: human-scale-2m, seed: 1, east: 1670, north: 1350}
+      g 1680 1350: {kind: human-scale-2m, seed: 1, east: 1680, north: 1350}
+      g 1690 1350: {kind: human-scale-2m, seed: 1, east: 1690, north: 1350}
+      g 1700 1350: {kind: human-scale-2m, seed: 1, east: 1700, north: 1350}
+      g 1710 1350: {kind: human-scale-2m, seed: 1, east: 1710, north: 1350}
+      g 1720 1350: {kind: human-scale-2m, seed: 1, east: 1720, north: 1350}
+      g 1730 1350: {kind: human-scale-2m, seed: 1, east: 1730, north: 1350}
+      g 1740 1350: {kind: human-scale-2m, seed: 1, east: 1740, north: 1350}
+      g 1750 1350: {kind: human-scale-2m, seed: 1, east: 1750, north: 1350}
+      g 1760 1350: {kind: human-scale-2m, seed: 1, east: 1760, north: 1350}
+      g 1770 1350: {kind: human-scale-2m, seed: 1, east: 1770, north: 1350}
+      g 1780 1350: {kind: human-scale-2m, seed: 1, east: 1780, north: 1350}
+      g 1790 1350: {kind: human-scale-2m, seed: 1, east: 1790, north: 1350}
+      g 1800 1350: {kind: human-scale-2m, seed: 1, east: 1800, north: 1350}
+      g 1810 1350: {kind: human-scale-2m, seed: 1, east: 1810, north: 1350}
+      g 1820 1350: {kind: human-scale-2m, seed: 1, east: 1820, north: 1350}
+      g 1830 1350: {kind: human-scale-2m, seed: 1, east: 1830, north: 1350}
+      g 1670 1360: {kind: human-scale-2m, seed: 1, east: 1670, north: 1360}
+      g 1680 1360: {kind: human-scale-2m, seed: 1, east: 1680, north: 1360}
+      g 1690 1360: {kind: human-scale-2m, seed: 1, east: 1690, north: 1360}
+      g 1700 1360: {kind: human-scale-2m, seed: 1, east: 1700, north: 1360}
+      g 1710 1360: {kind: human-scale-2m, seed: 1, east: 1710, north: 1360}
+      g 1720 1360: {kind: human-scale-2m, seed: 1, east: 1720, north: 1360}
+      g 1730 1360: {kind: human-scale-2m, seed: 1, east: 1730, north: 1360}
+      g 1740 1360: {kind: human-scale-2m, seed: 1, east: 1740, north: 1360}
+      g 1750 1360: {kind: human-scale-2m, seed: 1, east: 1750, north: 1360}
+      g 1760 1360: {kind: human-scale-2m, seed: 1, east: 1760, north: 1360}
+      g 1770 1360: {kind: human-scale-2m, seed: 1, east: 1770, north: 1360}
+      g 1780 1360: {kind: human-scale-2m, seed: 1, east: 1780, north: 1360}
+      g 1790 1360: {kind: human-scale-2m, seed: 1, east: 1790, north: 1360}
+      g 1800 1360: {kind: human-scale-2m, seed: 1, east: 1800, north: 1360}
+      g 1810 1360: {kind: human-scale-2m, seed: 1, east: 1810, north: 1360}
+      g 1820 1360: {kind: human-scale-2m, seed: 1, east: 1820, north: 1360}
+      g 1830 1360: {kind: human-scale-2m, seed: 1, east: 1830, north: 1360}
+      g 1670 1370: {kind: human-scale-2m, seed: 1, east: 1670, north: 1370}
+      g 1680 1370: {kind: human-scale-2m, seed: 1, east: 1680, north: 1370}
+      g 1690 1370: {kind: human-scale-2m, seed: 1, east: 1690, north: 1370}
+      g 1700 1370: {kind: human-scale-2m, seed: 1, east: 1700, north: 1370}
+      g 1710 1370: {kind: human-scale-2m, seed: 1, east: 1710, north: 1370}
+      g 1720 1370: {kind: human-scale-2m, seed: 1, east: 1720, north: 1370}
+      g 1730 1370: {kind: human-scale-2m, seed: 1, east: 1730, north: 1370}
+      g 1740 1370: {kind: human-scale-2m, seed: 1, east: 1740, north: 1370}
+      g 1750 1370: {kind: human-scale-2m, seed: 1, east: 1750, north: 1370}
+      g 1760 1370: {kind: human-scale-2m, seed: 1, east: 1760, north: 1370}
+      g 1770 1370: {kind: human-scale-2m, seed: 1, east: 1770, north: 1370}
+      g 1780 1370: {kind: human-scale-2m, seed: 1, east: 1780, north: 1370}
+      g 1790 1370: {kind: human-scale-2m, seed: 1, east: 1790, north: 1370}
+      g 1800 1370: {kind: human-scale-2m, seed: 1, east: 1800, north: 1370}
+      g 1810 1370: {kind: human-scale-2m, seed: 1, east: 1810, north: 1370}
+      g 1820 1370: {kind: human-scale-2m, seed: 1, east: 1820, north: 1370}
+      g 1830 1370: {kind: human-scale-2m, seed: 1, east: 1830, north: 1370}
+      g 1670 1380: {kind: human-scale-2m, seed: 1, east: 1670, north: 1380}
+      g 1680 1380: {kind: human-scale-2m, seed: 1, east: 1680, north: 1380}
+      g 1690 1380: {kind: human-scale-2m, seed: 1, east: 1690, north: 1380}
+      g 1700 1380: {kind: human-scale-2m, seed: 1, east: 1700, north: 1380}
+      g 1710 1380: {kind: human-scale-2m, seed: 1, east: 1710, north: 1380}
+      g 1720 1380: {kind: human-scale-2m, seed: 1, east: 1720, north: 1380}
+      g 1730 1380: {kind: human-scale-2m, seed: 1, east: 1730, north: 1380}
+      g 1740 1380: {kind: human-scale-2m, seed: 1, east: 1740, north: 1380}
+      g 1750 1380: {kind: human-scale-2m, seed: 1, east: 1750, north: 1380}
+      g 1760 1380: {kind: human-scale-2m, seed: 1, east: 1760, north: 1380}
+      g 1770 1380: {kind: human-scale-2m, seed: 1, east: 1770, north: 1380}
+      g 1780 1380: {kind: human-scale-2m, seed: 1, east: 1780, north: 1380}
+      g 1790 1380: {kind: human-scale-2m, seed: 1, east: 1790, north: 1380}
+      g 1800 1380: {kind: human-scale-2m, seed: 1, east: 1800, north: 1380}
+      g 1810 1380: {kind: human-scale-2m, seed: 1, east: 1810, north: 1380}
+      g 1820 1380: {kind: human-scale-2m, seed: 1, east: 1820, north: 1380}
+      g 1830 1380: {kind: human-scale-2m, seed: 1, east: 1830, north: 1380}
+      g 1670 1390: {kind: human-scale-2m, seed: 1, east: 1670, north: 1390}
+      g 1680 1390: {kind: human-scale-2m, seed: 1, east: 1680, north: 1390}
+      g 1690 1390: {kind: human-scale-2m, seed: 1, east: 1690, north: 1390}
+      g 1700 1390: {kind: human-scale-2m, seed: 1, east: 1700, north: 1390}
+      g 1710 1390: {kind: human-scale-2m, seed: 1, east: 1710, north: 1390}
+      g 1720 1390: {kind: human-scale-2m, seed: 1, east: 1720, north: 1390}
+      g 1730 1390: {kind: human-scale-2m, seed: 1, east: 1730, north: 1390}
+      g 1740 1390: {kind: human-scale-2m, seed: 1, east: 1740, north: 1390}
+      g 1750 1390: {kind: human-scale-2m, seed: 1, east: 1750, north: 1390}
+      g 1760 1390: {kind: human-scale-2m, seed: 1, east: 1760, north: 1390}
+      g 1770 1390: {kind: human-scale-2m, seed: 1, east: 1770, north: 1390}
+      g 1780 1390: {kind: human-scale-2m, seed: 1, east: 1780, north: 1390}
+      g 1790 1390: {kind: human-scale-2m, seed: 1, east: 1790, north: 1390}
+      g 1800 1390: {kind: human-scale-2m, seed: 1, east: 1800, north: 1390}
+      g 1810 1390: {kind: human-scale-2m, seed: 1, east: 1810, north: 1390}
+      g 1820 1390: {kind: human-scale-2m, seed: 1, east: 1820, north: 1390}
+      g 1830 1390: {kind: human-scale-2m, seed: 1, east: 1830, north: 1390}
+      g 1670 1400: {kind: human-scale-2m, seed: 1, east: 1670, north: 1400}
+      g 1680 1400: {kind: human-scale-2m, seed: 1, east: 1680, north: 1400}
+      g 1690 1400: {kind: human-scale-2m, seed: 1, east: 1690, north: 1400}
+      g 1700 1400: {kind: human-scale-2m, seed: 1, east: 1700, north: 1400}
+      g 1710 1400: {kind: human-scale-2m, seed: 1, east: 1710, north: 1400}
+      g 1720 1400: {kind: human-scale-2m, seed: 1, east: 1720, north: 1400}
+      g 1730 1400: {kind: human-scale-2m, seed: 1, east: 1730, north: 1400}
+      g 1740 1400: {kind: human-scale-2m, seed: 1, east: 1740, north: 1400}
+      g 1750 1400: {kind: human-scale-2m, seed: 1, east: 1750, north: 1400}
+      g 1760 1400: {kind: human-scale-2m, seed: 1, east: 1760, north: 1400}
+      g 1770 1400: {kind: human-scale-2m, seed: 1, east: 1770, north: 1400}
+      g 1780 1400: {kind: human-scale-2m, seed: 1, east: 1780, north: 1400}
+      g 1790 1400: {kind: human-scale-2m, seed: 1, east: 1790, north: 1400}
+      g 1800 1400: {kind: human-scale-2m, seed: 1, east: 1800, north: 1400}
+      g 1810 1400: {kind: human-scale-2m, seed: 1, east: 1810, north: 1400}
+      g 1820 1400: {kind: human-scale-2m, seed: 1, east: 1820, north: 1400}
+      g 1830 1400: {kind: human-scale-2m, seed: 1, east: 1830, north: 1400}
+      # the two footprints the grid chose, each measured in its own frame:
+      # "s ACROSS ALONG" for the stillhouse, about east 1775, north 1340,
+      # "w ACROSS ALONG" for the warehouse, about east 1778, north 1385;
+      # along runs toward 13 degrees, the contour, and across toward 103,
+      # uphill. the walls are at across 4.5 and along 9 (the stillhouse)
+      # and 6 and 12 (the warehouse); the rest is the terrace round them.
+      s -7.5 -11: {kind: human-scale-2m, seed: 1, east: 1765.22, north: 1330.97}
+      s -7.5 -9: {kind: human-scale-2m, seed: 1, east: 1765.67, north: 1332.92}
+      s -7.5 -4.5: {kind: human-scale-2m, seed: 1, east: 1766.68, north: 1337.30}
+      s -7.5 0: {kind: human-scale-2m, seed: 1, east: 1767.69, north: 1341.69}
+      s -7.5 4.5: {kind: human-scale-2m, seed: 1, east: 1768.70, north: 1346.07}
+      s -7.5 9: {kind: human-scale-2m, seed: 1, east: 1769.72, north: 1350.46}
+      s -7.5 11: {kind: human-scale-2m, seed: 1, east: 1770.17, north: 1352.41}
+      s -4.5 -11: {kind: human-scale-2m, seed: 1, east: 1768.14, north: 1330.29}
+      s -4.5 -9: {kind: human-scale-2m, seed: 1, east: 1768.59, north: 1332.24}
+      s -4.5 -4.5: {kind: human-scale-2m, seed: 1, east: 1769.60, north: 1336.63}
+      s -4.5 0: {kind: human-scale-2m, seed: 1, east: 1770.62, north: 1341.01}
+      s -4.5 4.5: {kind: human-scale-2m, seed: 1, east: 1771.63, north: 1345.40}
+      s -4.5 9: {kind: human-scale-2m, seed: 1, east: 1772.64, north: 1349.78}
+      s -4.5 11: {kind: human-scale-2m, seed: 1, east: 1773.09, north: 1351.73}
+      s 0 -11: {kind: human-scale-2m, seed: 1, east: 1772.53, north: 1329.28}
+      s 0 -9: {kind: human-scale-2m, seed: 1, east: 1772.98, north: 1331.23}
+      s 0 -4.5: {kind: human-scale-2m, seed: 1, east: 1773.99, north: 1335.62}
+      s 0 0: {kind: human-scale-2m, seed: 1, east: 1775.00, north: 1340.00}
+      s 0 4.5: {kind: human-scale-2m, seed: 1, east: 1776.01, north: 1344.38}
+      s 0 9: {kind: human-scale-2m, seed: 1, east: 1777.02, north: 1348.77}
+      s 0 11: {kind: human-scale-2m, seed: 1, east: 1777.47, north: 1350.72}
+      s 4.5 -11: {kind: human-scale-2m, seed: 1, east: 1776.91, north: 1328.27}
+      s 4.5 -9: {kind: human-scale-2m, seed: 1, east: 1777.36, north: 1330.22}
+      s 4.5 -4.5: {kind: human-scale-2m, seed: 1, east: 1778.37, north: 1334.60}
+      s 4.5 0: {kind: human-scale-2m, seed: 1, east: 1779.38, north: 1338.99}
+      s 4.5 4.5: {kind: human-scale-2m, seed: 1, east: 1780.40, north: 1343.37}
+      s 4.5 9: {kind: human-scale-2m, seed: 1, east: 1781.41, north: 1347.76}
+      s 4.5 11: {kind: human-scale-2m, seed: 1, east: 1781.86, north: 1349.71}
+      s 7.5 -11: {kind: human-scale-2m, seed: 1, east: 1779.83, north: 1327.59}
+      s 7.5 -9: {kind: human-scale-2m, seed: 1, east: 1780.28, north: 1329.54}
+      s 7.5 -4.5: {kind: human-scale-2m, seed: 1, east: 1781.30, north: 1333.93}
+      s 7.5 0: {kind: human-scale-2m, seed: 1, east: 1782.31, north: 1338.31}
+      s 7.5 4.5: {kind: human-scale-2m, seed: 1, east: 1783.32, north: 1342.70}
+      s 7.5 9: {kind: human-scale-2m, seed: 1, east: 1784.33, north: 1347.08}
+      s 7.5 11: {kind: human-scale-2m, seed: 1, east: 1784.78, north: 1349.03}
+      w -9 -14: {kind: human-scale-2m, seed: 1, east: 1766.08, north: 1373.38}
+      w -9 -12: {kind: human-scale-2m, seed: 1, east: 1766.53, north: 1375.33}
+      w -9 -8: {kind: human-scale-2m, seed: 1, east: 1767.43, north: 1379.23}
+      w -9 -4: {kind: human-scale-2m, seed: 1, east: 1768.33, north: 1383.13}
+      w -9 0: {kind: human-scale-2m, seed: 1, east: 1769.23, north: 1387.02}
+      w -9 4: {kind: human-scale-2m, seed: 1, east: 1770.13, north: 1390.92}
+      w -9 8: {kind: human-scale-2m, seed: 1, east: 1771.03, north: 1394.82}
+      w -9 12: {kind: human-scale-2m, seed: 1, east: 1771.93, north: 1398.72}
+      w -9 14: {kind: human-scale-2m, seed: 1, east: 1772.38, north: 1400.67}
+      w -6 -14: {kind: human-scale-2m, seed: 1, east: 1769.00, north: 1372.71}
+      w -6 -12: {kind: human-scale-2m, seed: 1, east: 1769.45, north: 1374.66}
+      w -6 -8: {kind: human-scale-2m, seed: 1, east: 1770.35, north: 1378.55}
+      w -6 -4: {kind: human-scale-2m, seed: 1, east: 1771.25, north: 1382.45}
+      w -6 0: {kind: human-scale-2m, seed: 1, east: 1772.15, north: 1386.35}
+      w -6 4: {kind: human-scale-2m, seed: 1, east: 1773.05, north: 1390.25}
+      w -6 8: {kind: human-scale-2m, seed: 1, east: 1773.95, north: 1394.14}
+      w -6 12: {kind: human-scale-2m, seed: 1, east: 1774.85, north: 1398.04}
+      w -6 14: {kind: human-scale-2m, seed: 1, east: 1775.30, north: 1399.99}
+      w -3 -14: {kind: human-scale-2m, seed: 1, east: 1771.93, north: 1372.03}
+      w -3 -12: {kind: human-scale-2m, seed: 1, east: 1772.38, north: 1373.98}
+      w -3 -8: {kind: human-scale-2m, seed: 1, east: 1773.28, north: 1377.88}
+      w -3 -4: {kind: human-scale-2m, seed: 1, east: 1774.18, north: 1381.78}
+      w -3 0: {kind: human-scale-2m, seed: 1, east: 1775.08, north: 1385.67}
+      w -3 4: {kind: human-scale-2m, seed: 1, east: 1775.98, north: 1389.57}
+      w -3 8: {kind: human-scale-2m, seed: 1, east: 1776.88, north: 1393.47}
+      w -3 12: {kind: human-scale-2m, seed: 1, east: 1777.78, north: 1397.37}
+      w -3 14: {kind: human-scale-2m, seed: 1, east: 1778.23, north: 1399.32}
+      w 0 -14: {kind: human-scale-2m, seed: 1, east: 1774.85, north: 1371.36}
+      w 0 -12: {kind: human-scale-2m, seed: 1, east: 1775.30, north: 1373.31}
+      w 0 -8: {kind: human-scale-2m, seed: 1, east: 1776.20, north: 1377.21}
+      w 0 -4: {kind: human-scale-2m, seed: 1, east: 1777.10, north: 1381.10}
+      w 0 0: {kind: human-scale-2m, seed: 1, east: 1778.00, north: 1385.00}
+      w 0 4: {kind: human-scale-2m, seed: 1, east: 1778.90, north: 1388.90}
+      w 0 8: {kind: human-scale-2m, seed: 1, east: 1779.80, north: 1392.79}
+      w 0 12: {kind: human-scale-2m, seed: 1, east: 1780.70, north: 1396.69}
+      w 0 14: {kind: human-scale-2m, seed: 1, east: 1781.15, north: 1398.64}
+      w 3 -14: {kind: human-scale-2m, seed: 1, east: 1777.77, north: 1370.68}
+      w 3 -12: {kind: human-scale-2m, seed: 1, east: 1778.22, north: 1372.63}
+      w 3 -8: {kind: human-scale-2m, seed: 1, east: 1779.12, north: 1376.53}
+      w 3 -4: {kind: human-scale-2m, seed: 1, east: 1780.02, north: 1380.43}
+      w 3 0: {kind: human-scale-2m, seed: 1, east: 1780.92, north: 1384.33}
+      w 3 4: {kind: human-scale-2m, seed: 1, east: 1781.82, north: 1388.22}
+      w 3 8: {kind: human-scale-2m, seed: 1, east: 1782.72, north: 1392.12}
+      w 3 12: {kind: human-scale-2m, seed: 1, east: 1783.62, north: 1396.02}
+      w 3 14: {kind: human-scale-2m, seed: 1, east: 1784.07, north: 1397.97}
+      w 6 -14: {kind: human-scale-2m, seed: 1, east: 1780.70, north: 1370.01}
+      w 6 -12: {kind: human-scale-2m, seed: 1, east: 1781.15, north: 1371.96}
+      w 6 -8: {kind: human-scale-2m, seed: 1, east: 1782.05, north: 1375.86}
+      w 6 -4: {kind: human-scale-2m, seed: 1, east: 1782.95, north: 1379.75}
+      w 6 0: {kind: human-scale-2m, seed: 1, east: 1783.85, north: 1383.65}
+      w 6 4: {kind: human-scale-2m, seed: 1, east: 1784.75, north: 1387.55}
+      w 6 8: {kind: human-scale-2m, seed: 1, east: 1785.65, north: 1391.45}
+      w 6 12: {kind: human-scale-2m, seed: 1, east: 1786.55, north: 1395.34}
+      w 6 14: {kind: human-scale-2m, seed: 1, east: 1787.00, north: 1397.29}
+      w 9 -14: {kind: human-scale-2m, seed: 1, east: 1783.62, north: 1369.33}
+      w 9 -12: {kind: human-scale-2m, seed: 1, east: 1784.07, north: 1371.28}
+      w 9 -8: {kind: human-scale-2m, seed: 1, east: 1784.97, north: 1375.18}
+      w 9 -4: {kind: human-scale-2m, seed: 1, east: 1785.87, north: 1379.08}
+      w 9 0: {kind: human-scale-2m, seed: 1, east: 1786.77, north: 1382.98}
+      w 9 4: {kind: human-scale-2m, seed: 1, east: 1787.67, north: 1386.87}
+      w 9 8: {kind: human-scale-2m, seed: 1, east: 1788.57, north: 1390.77}
+      w 9 12: {kind: human-scale-2m, seed: 1, east: 1789.47, north: 1394.67}
+      w 9 14: {kind: human-scale-2m, seed: 1, east: 1789.92, north: 1396.62}
+  film:
+    width: 270
+    height: 240
+    rays: 1
+    wide: 50
+  cameras:
+    plan:
+      title: "straight down from 400 m over the grid, north up"
+      location: {at: [1750, -1075, 400]}
+      orientation: {look_at: [1750, -1074, 0]}

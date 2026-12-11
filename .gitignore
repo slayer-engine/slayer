@@ -1,0 +1,32 @@
+out/
+/bin/
+/ring
+/orbital
+/show
+/quorum
+.DS_Store
+smokes/pictures/
+smokes/results.jsonl
+smokes/index.html
+bin/
+# a module's own command built in its folder by a bare `go build`
+/cmd/grissom/grissom
+/ferruccio/native/ferruccio
+
+# Local verification logs and coverage profiles.
+/checks/
+
+# slayer watch keeps its latest frame and status beside a job
+.*.watch/
+
+# Rendered proof frames are retained in the shared gallery, not this source tree.
+/renders/
+
+# a slayer-sets checkout here is untracked, and the build stamp counts that as a modified build
+/slayer-sets/
+
+# an editor's project folder is not part of the source
+.idea/
+
+# if rapid breaks it leaves this behind
+**/testdata/rapid/*

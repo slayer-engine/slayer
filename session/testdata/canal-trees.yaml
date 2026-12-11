@@ -1,0 +1,109 @@
+# a canal and the four lines of trees along it, reduced from a harbour quarter
+# in groningen: one channel of three straight reaches, and the plant stands
+# of the habit frontage that follow its line, alders on the quay and white
+# willows behind. the tests stage the stands' frontage and do not draw them.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: a canal and its trees
+  seed: 1
+  light: sun
+  air: earth
+  groundless-air:
+    coordinate-origin: earth-mean-radius
+    reference-altitude: {value: 0, unit: m}
+    boundary: earth-standard-land
+  location:
+    lat: 53.22
+    lon: 6.57
+  date: "2026-09-21"
+  timeofday: 1730
+  utc-offset: {value: 2, unit: h}
+  film:
+    width: 640
+    height: 360
+    rays: 1
+    wide: 60
+  cameras:
+    quay:
+      title: "at eye height on the west quay street, looking north along the canal"
+      location: {at: [-80, -200, 1.7]}
+      orientation: {look_at: [-80, 30, 5]}
+  world:
+    unit: 1
+    materials:
+      quay brick:
+        colour: {srgb_linear: [0.12, 0.05, 0.035]}
+        source: eye
+      coping stone:
+        colour: {srgb_linear: [0.28, 0.27, 0.25]}
+        source: eye
+      paving:
+        colour: {srgb_linear: [0.11, 0.095, 0.085]}
+        source: eye
+      silt:
+        colour: {srgb_linear: [0.02, 0.017, 0.012]}
+        source: eye
+    channels:
+      canal:
+        line: [[-100, -210], [-100, 30], [110, 30], [110, 240]]
+        width: {value: 20, unit: m}
+        depth: {value: 4, unit: m}
+        top: {value: 0, unit: m}
+        reach: {value: 60, unit: m}
+        ground: paving
+        bed: silt
+        wall: {material: quay brick, thickness: {value: 0.5, unit: m}}
+        coping:
+          material: coping stone
+          height: {value: 0.15, unit: m}
+          overhang: {value: 0.1, unit: m}
+        source: "chosen: a quay at the zero, no survey"
+  recipes:
+    plant-alder: {plant: {family: seasonal,species: alder}}
+    plant-salix-alba: {plant: {family: seasonal,species: salix-alba}}
+  set:
+    stands:
+      left quay trees:
+        recipe: plant-alder
+        habit: frontage
+        count: 80
+        seed: 31
+        complexity: clumps
+        frontage:
+          of: canal
+          side: left
+          setback: {value: 2, unit: m}
+          gap: {value: 8, unit: m}
+      right quay trees:
+        recipe: plant-alder
+        habit: frontage
+        count: 80
+        seed: 32
+        complexity: clumps
+        frontage:
+          of: canal
+          side: right
+          setback: {value: 2, unit: m}
+          gap: {value: 8, unit: m}
+      left back willows:
+        recipe: plant-salix-alba
+        habit: frontage
+        count: 40
+        seed: 33
+        complexity: clumps
+        frontage:
+          of: canal
+          side: left
+          setback: {value: 22, unit: m}
+          gap: {value: 6, unit: m}
+      right back willows:
+        recipe: plant-salix-alba
+        habit: frontage
+        count: 40
+        seed: 34
+        complexity: clumps
+        frontage:
+          of: canal
+          side: right
+          setback: {value: 22, unit: m}
+          gap: {value: 6, unit: m}

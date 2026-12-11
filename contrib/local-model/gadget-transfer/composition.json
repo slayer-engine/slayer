@@ -1,0 +1,28 @@
+[
+  {
+    "id":"gear-and-filter",
+    "request":"Make a cutaway display called bench-pair. Use planetary-stage as drive at [0,0,0] and sealed-filter as cartridge at [0.25,0,0].",
+    "target":{"name":"bench-pair","view":"cutaway","parts":[{"id":"drive","template":"planetary-stage","at":[0,0,0]},{"id":"cartridge","template":"sealed-filter","at":[0.25,0,0]}]}
+  },
+  {
+    "id":"paired-gears",
+    "request":"Create an assembled display called twin-stage. Put a planetary-stage called left-stage at [-0.18,0,0] and another called right-stage at [0.18,0,0].",
+    "target":{"name":"twin-stage","view":"assembled","parts":[{"id":"left-stage","template":"planetary-stage","at":[-0.18,0,0]},{"id":"right-stage","template":"planetary-stage","at":[0.18,0,0]}]}
+  },
+  {
+    "id":"static-pair",
+    "request":"Build the exploded display cooling-samples, with surface-condenser named shell at [0,-0.35,0] and sealed-filter named canister at [0,0.42,0.1].",
+    "target":{"name":"cooling-samples","view":"exploded","parts":[{"id":"shell","template":"surface-condenser","at":[0,-0.35,0]},{"id":"canister","template":"sealed-filter","at":[0,0.42,0.1]}]}
+  },
+  {
+    "id":"filter-pair",
+    "request":"Create a cutaway display called paired-cartridges. Use sealed-filter for upper at x 0, y 0.16, z 0.08 and for lower at x 0, y minus 0.16, z minus 0.08.",
+    "target":{"name":"paired-cartridges","view":"cutaway","parts":[{"id":"upper","template":"sealed-filter","at":[0,0.16,0.08]},{"id":"lower","template":"sealed-filter","at":[0,-0.16,-0.08]}]}
+  },
+  {
+    "id":"mixed-offset",
+    "request":"Set up an assembled display named study-offset. Use sealed-filter for left-sample at [-0.22,0,0.04] and planetary-stage for right-sample at [0.24,0.0625,-0.025].",
+    "target":{"name":"study-offset","view":"assembled","parts":[{"id":"left-sample","template":"sealed-filter","at":[-0.22,0,0.04]},{"id":"right-sample","template":"planetary-stage","at":[0.24,0.0625,-0.025]}]}
+  },
+  {"id":"nonedit-illustration","request":"Why do illustrations sometimes show assembled and exploded views together?","target":{}}
+]

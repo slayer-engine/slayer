@@ -1,0 +1,4 @@
+# the sets folder of an assets checkout, where the draw fixtures'
+# goldens are (.goldens/session-draw). given in your game config with
+# set. unset, the draw fixtures skip.
+SLAYER_SETS where the sets folder of an assets checkout is, for the draw goldens

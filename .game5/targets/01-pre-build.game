@@ -1,0 +1,17 @@
+# SLAYER_SHELF names the citation shelf, the papers numbers are verified
+# against. it defaults to shelf/ in the tree, so it is not declared with
+# needs; a builder who keeps a shelf elsewhere sets it in their game
+# config with set, and it then wins.
+
+# before slayer builds or is checked, every measured number in its
+# research data is held to its source: pinned, on the citation shelf
+# (shelf/ in the tree unless SLAYER_SHELF names another), on its page.
+# slayer is not built yet, so it is run from source: slayer sources
+# verify, the verify word of slayer's sources verb.
+pre-build . :: go -C door build -o ../bin/slayer ./cmd/slayer
+pre-build . :: bin/slayer sources verify
+
+# Game runs pre-build for check and release. Keep the render gate limited
+# to the small companion fixtures and their separate CPU and GPU lanes.
+pre-build . :: game run test-draw-quick
+pre-build . :: game run test-draw-quick-metal

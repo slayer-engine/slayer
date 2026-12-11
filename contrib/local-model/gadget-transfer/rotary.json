@@ -1,0 +1,62 @@
+[
+  {
+    "id": "13b-exploded",
+    "family": "rotary",
+    "source": "sets/gadgets/propulsion/mazda-13b-power-unit.yaml",
+    "turns": [
+      {"request":"Show the exploded view on the exhibit named assembled.", "target":{"thing":"assembled","field":"recipe","op":"set","value":"parts-layout"}},
+      {"request":"Slide the assembled exhibit west by 0.175 world units from where it is now.", "target":{"thing":"assembled","field":"east","op":"add","value":-0.175}},
+      {"request":"What does a museum caption mean by mechanical clearance?", "target":{}}
+    ]
+  },
+  {
+    "id": "13b-literal",
+    "family": "rotary",
+    "source": "sets/gadgets/propulsion/mazda-13b-power-unit.yaml",
+    "turns": [
+      {"request":"Translate the cutaway exhibit 0.24 units east in world coordinates.", "target":{"thing":"cutaway","field":"east","op":"add","value":0.24}},
+      {"request":"Set exhibit cutaway to the exact recipe ID closed-housing.", "target":{"thing":"cutaway","field":"recipe","op":"set","value":"closed-housing"}},
+      {"request":"In a drawing, what distinguishes a shaft from its housing?", "target":{}}
+    ]
+  },
+  {
+    "id": "13b-section",
+    "family": "rotary",
+    "source": "sets/gadgets/propulsion/mazda-13b-power-unit.yaml",
+    "turns": [
+      {"request":"Why do exhibit labels sometimes name the material of parts?", "target":{}},
+      {"request":"Give the exhibit named exploded the cutaway view.", "target":{"thing":"exploded","field":"recipe","op":"set","value":"open-section"}},
+      {"request":"Set the east coordinate of exploded to exactly 20.8 world units.", "target":{"thing":"exploded","field":"east","op":"set","value":20.8}}
+    ]
+  },
+  {
+    "id": "20b-assembled",
+    "family": "rotary",
+    "source": "sets/gadgets/propulsion/mazda-20b-power-unit.yaml",
+    "turns": [
+      {"request":"On the exhibit named cutaway, use the assembled view.", "target":{"thing":"cutaway","field":"recipe","op":"set","value":"casework"}},
+      {"request":"Move cutaway north 0.12 world units relative to its present position.", "target":{"thing":"cutaway","field":"north","op":"add","value":0.12}},
+      {"request":"Why is a neutral background common in museum photographs?", "target":{}}
+    ]
+  },
+  {
+    "id": "20b-literal",
+    "family": "rotary",
+    "source": "sets/gadgets/propulsion/mazda-20b-power-unit.yaml",
+    "turns": [
+      {"request":"Move the exhibit exploded 0.18 units west along the world east axis.", "target":{"thing":"exploded","field":"east","op":"add","value":-0.18}},
+      {"request":"Bind cut-section by its literal recipe ID to the exhibit exploded.", "target":{"thing":"exploded","field":"recipe","op":"set","value":"cut-section"}},
+      {"request":"What does a dashed line ordinarily represent in an engineering drawing?", "target":{}}
+    ]
+  },
+  {
+    "id": "20b-exploded",
+    "family": "rotary",
+    "source": "sets/gadgets/propulsion/mazda-20b-power-unit.yaml",
+    "turns": [
+      {"request":"What is the purpose of a scale bar in a photograph of a display?", "target":{}},
+      {"request":"Use the exploded view for the assembled exhibit. Keep the exhibits in place.", "target":{"thing":"assembled","field":"recipe","op":"set","value":"separated-parts"}},
+      {"request":"For the assembled exhibit set the absolute north coordinate to minus 0.14.", "target":{"thing":"assembled","field":"north","op":"set","value":-0.14}}
+    ]
+  }
+]

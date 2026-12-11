@@ -1,0 +1,92 @@
+# a black widow inside a nebula, the door tests' set of a world and no
+# ground: it stages with no shelf. a pulsar and its companion on a
+# two-hour orbit inside the glow of the gas round them. one unit is
+# 10,000 km. places are a map's: x east, y north, z up.
+scene:
+  name: widow
+  film:
+    wide: 40
+    print: {knee: 0.7, top: 8, source: eye}
+  cameras:
+    eye:
+      location:
+        at: [0, -230, 45]
+      orientation:
+        look_at: [0, 0, 0]
+  world:
+    unit: 10000000
+    sky:
+      stars: {seed: 29, share: 0.08, size: 0.5, bright: 0.6}
+      source: eye
+    materials:
+      cool-star:
+        glow: {swatch: tungsten}
+        source: eye
+    bodies:
+      pulsar:
+        template: pulsar
+        middle: [0, 0, 0]
+        radius: 0.001
+        detail: 4
+    spheres:
+      companion:
+        material: cool-star
+        middle: [0, 0, 0]
+        radius: 10.5
+        motion: orbit
+        source: eye
+    motions:
+      orbit:
+        seconds: 7200
+        ease: linear
+        hold: true
+        frames:
+          - {percent: 0, at: [64.00, 0, 0]}
+          - {percent: 4.1667, at: [61.82, -16.56, 0]}
+          - {percent: 8.3333, at: [55.43, -32.00, 0]}
+          - {percent: 12.5, at: [45.25, -45.25, 0]}
+          - {percent: 16.6667, at: [32.00, -55.43, 0]}
+          - {percent: 20.8333, at: [16.56, -61.82, 0]}
+          - {percent: 25, at: [0.00, -64.00, 0]}
+          - {percent: 29.1667, at: [-16.56, -61.82, 0]}
+          - {percent: 33.3333, at: [-32.00, -55.43, 0]}
+          - {percent: 37.5, at: [-45.25, -45.25, 0]}
+          - {percent: 41.6667, at: [-55.43, -32.00, 0]}
+          - {percent: 45.8333, at: [-61.82, -16.56, 0]}
+          - {percent: 50, at: [-64.00, 0, 0]}
+          - {percent: 54.1667, at: [-61.82, 16.56, 0]}
+          - {percent: 58.3333, at: [-55.43, 32.00, 0]}
+          - {percent: 62.5, at: [-45.25, 45.25, 0]}
+          - {percent: 66.6667, at: [-32.00, 55.43, 0]}
+          - {percent: 70.8333, at: [-16.56, 61.82, 0]}
+          - {percent: 75, at: [0.00, 64.00, 0]}
+          - {percent: 79.1667, at: [16.56, 61.82, 0]}
+          - {percent: 83.3333, at: [32.00, 55.43, 0]}
+          - {percent: 87.5, at: [45.25, 45.25, 0]}
+          - {percent: 91.6667, at: [55.43, 32.00, 0]}
+          - {percent: 95.8333, at: [61.82, 16.56, 0]}
+          - {percent: 100, at: [64.00, 0, 0]}
+    wisps:
+      nebula:
+        colour: {swatch: red}
+        middle: [0, 0, 0]
+        radius: 600
+        thick: 0.002
+        seed: 7
+        scale: 200
+        amount: 0.6
+        source: eye
+    spots:
+      wind:
+        at: [0, 0, 0]
+        aim: [1, 0, 0]
+        cone: 12
+        soft: 3
+        temperature: 9000
+        strength: 9000
+        source: eye
+    floods:
+      nebula-light:
+        colour: {swatch: rust}
+        strength: 0.25
+        source: eye

@@ -1,0 +1,115 @@
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Mission streets and parks
+  setting: space
+  light: none
+  world:
+    materials:
+      paint: {colour: {srgb_linear: [0.5, 0.5, 0.5]}, source: eye}
+      ground: {colour: {srgb_linear: [0.36, 0.31, 0.25]}, source: eye}
+    boxes:
+      ground: {material: ground, middle: [0, 0, -0.5], size: [240, 240, 1], source: eye}
+    voxels:
+      litter-bin:
+        file: assets/litter-bin.vox
+        at: [-7.2, 0, 0.5]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 0.7
+        source: eye
+      fire-hydrant:
+        spec: assets/fire-hydrant.yaml
+        at: [-2.4, 0, 0.4125]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 1
+        detail:
+          - {pixels: 0, size: {value: 0.05, unit: m}}
+          - {pixels: 65, size: {value: 0.025, unit: m}}
+          - {pixels: 190, size: {value: 0.01, unit: m}}
+          - {pixels: 420, size: {value: 0.005, unit: m}}
+        source: eye
+      slat-bench:
+        file: assets/slat-bench.vox
+        at: [2.4, 0, 0.425]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      bicycle-rack:
+        file: assets/bicycle-rack.vox
+        at: [7.2, 0, 0.4625]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      picnic-table:
+        file: assets/picnic-table.vox
+        at: [-4.8, 5.7, 0.405]
+        size: {value: 0.03, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      utility-cabinet:
+        file: assets/utility-cabinet.vox
+        at: [0, 5.7, 0.525]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      newsstand:
+        file: assets/newsstand.vox
+        at: [4.8, 5.7, 1.4]
+        size: {value: 0.05, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      bus-shelter:
+        file: assets/bus-shelter.vox
+        at: [-4.8, 11.4, 1.35]
+        size: {value: 0.05, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      park-pergola:
+        file: assets/park-pergola.vox
+        at: [0, 11.4, 1.74]
+        size: {value: 0.06, unit: m}
+        material: paint
+        mesh: true
+        source: eye
+      streetlight:
+        spec: assets/streetlight.yaml
+        at: [4.8, 11.4, 2.525]
+        size: {value: 0.05, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 0.95
+        detail:
+          - {pixels: 0, size: {value: 0.1, unit: m}}
+          - {pixels: 150, size: {value: 0.05, unit: m}}
+          - {pixels: 400, size: {value: 0.01, unit: m}}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.51, 0.61, 0.70]}
+      zenith: {srgb_linear: [0.28, 0.42, 0.57]}
+      ground: {srgb_linear: [0.23, 0.2, 0.17]}
+      source: eye
+    suns:
+      afternoon: {toward: [-4, -7, 10], colour: {srgb_linear: [2.6, 2.43, 2.20]}, source: eye}
+  film: {width: 1080, height: 960, rays: 2, wide: 53}
+  cameras:
+    collection:
+      location: {at: [7, -16, 15]}
+      orientation: {look_at: [0, 5, 0.8]}
+    close:
+      location: {at: [8.8, 0.3, 2.15]}
+      orientation: {look_at: [4.8, 5.7, 1.2]}
+    hydrant-close:
+      location: {at: [-1.6, -1.55, 0.95]}
+      orientation: {look_at: [-2.4, 0, 0.41]}
+    streetlight-close:
+      location: {at: [5.7, 9.0, 5.6]}
+      orientation: {look_at: [4.8, 11.4, 4.55]}

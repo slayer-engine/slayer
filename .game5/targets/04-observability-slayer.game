@@ -1,0 +1,1 @@
+observability-slayer . :: go -C door build -p=1 -o ../bin/slayer-observability ./cmd/slayer

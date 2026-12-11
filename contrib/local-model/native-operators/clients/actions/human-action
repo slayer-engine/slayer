@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -eu
+operator_dir=${0:A:h}
+ruby "$operator_dir/client/ready.rb"
+export GOMAXPROCS=2 VECLIB_MAXIMUM_THREADS=2
+exec game lane gpu -- ruby "$operator_dir/client/run.rb"

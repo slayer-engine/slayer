@@ -1,0 +1,1 @@
+{"evaluation":"runs/qwen35-definition-noop-eval.20261130-122857-7b04f5","stream_reference":"runs/qwen35-bounded-stream.20261130-123840-048fc2","model":"Qwen3.5-4B","head_sha256":"7ff88786a1d31f1a287206277b7320914cc855b00a5bd26f9f2943d7e78f1aa0","adapter_sha256":"dd57b004e67b3efcdfb1bf5a879d46607d9e607b3c4d9032413802a03e1cf7c9"}

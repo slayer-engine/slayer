@@ -1,0 +1,46 @@
+# Both the system and local cameras refer to this existing populated set.
+version: 1
+world: caprica
+scene: working-system-populated-epoch.yaml
+cameras:
+  transfer: {name: transfer}
+  underwater: {name: caprica-underwater-epoch, anchor: [caprica, ocean]}
+  local-city: {name: caprica-city-epoch, anchor: [caprica, caprica-city-01], dependencies: [caprica-city-pad]}
+  azure-flock: {name: azure-flock-art-directed, anchor: [azure, flock]}
+  jovian-crown: {name: jovian-crown, anchor: [amber]}
+entities:
+  pair: {kind: binary, scale: locally-bound-system, selector: pair}
+  caprica: {kind: planet, scale: planetary-body, selector: caprica}
+  amber: {kind: planet, scale: planetary-body, selector: amber}
+  azure: {kind: planet, scale: planetary-body, selector: azure}
+  pilgrim: {kind: comet, selector: pilgrim}
+  pilgrim-north: {kind: comet-fragment, parent: pilgrim, selector: pilgrim-north}
+  pilgrim-ember: {kind: comet-fragment, parent: pilgrim, selector: pilgrim-ember}
+  pilgrim-shard: {kind: comet-fragment, parent: pilgrim, selector: pilgrim-shard}
+  # The populated set uses the first placement from this six-city basin trial.
+  caprica-city-01: {kind: city, scale: terrestrial, parent: caprica, selector: caprica-city-01, asset: population/basin.yaml}
+  caprica-city-pad: {kind: footing, parent: caprica, selector: caprica-city-pad}
+  # The existing set's stand-in for the ocean is a bounded viewing tank.
+  ocean: {kind: ocean, scale: locale, parent: caprica, selector: caprica-viewing-tank}
+  caprica-tank-floor: {kind: floor, parent: ocean, selector: caprica-tank-floor}
+  caprica-tank-art-key: {kind: light, parent: ocean, selector: caprica-tank-art-key}
+  caprica-tank-art-rim: {kind: light, parent: ocean, selector: caprica-tank-art-rim}
+  school: {kind: school, parent: ocean, selector: caprica-shoal-01}
+  school-two: {kind: school, parent: ocean, selector: caprica-shoal-02}
+  school-three: {kind: school, parent: ocean, selector: caprica-shoal-03}
+  flock: {kind: flock, parent: azure}
+  flyer-01: {kind: flyer, parent: flock, selector: flyer-01}
+  azure-flock-art-key: {kind: light, parent: flock, selector: azure-flock-art-key}
+  azure-flock-art-fill: {kind: light, parent: flock, selector: azure-flock-art-fill}
+  azure-flock-art-rim: {kind: light, parent: flock, selector: azure-flock-art-rim}
+  crown-cyan-01: {kind: aurora-wisp, parent: amber, selector: crown-cyan-01}
+  crown-violet-01: {kind: aurora-wisp, parent: amber, selector: crown-violet-01}
+  polar-light: {kind: light, parent: amber, selector: polar-light}
+pins:
+  authored-city: {entity: caprica-city-01}
+  authored-footing: {entity: caprica-city-pad}
+  first-school: {entity: school}
+generators:
+  school-fish: {kind: fish, version: trial-v1, parent: school, seed: 733224118, count: 200}
+  school-two-fish: {kind: fish, version: trial-v1, parent: school-two, seed: 1767534986, count: 200}
+  school-three-fish: {kind: fish, version: trial-v1, parent: school-three, seed: 961211968, count: 200}

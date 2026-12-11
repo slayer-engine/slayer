@@ -1,0 +1,22 @@
+# Galvanized tank with ribs, a capped lid and a low outlet.
+dims: [48,48,48]
+palette:
+  1: [55,65,69] # dark
+  2: [142,157,154] # zinc
+  3: [227,225,201] # white
+  4: [47,58,57] # iron
+  5: [176,58,42] # red
+ops:
+  - fill: {capsule: {from: [24,24,2], to: [24,24,2], radius: 17}, paint: 1}
+  - fill: {capsule: {from: [24,24,4], to: [24,24,38], radius: 18}, paint: 2}
+  - fill: {capsule: {from: [24,24,8], to: [24,24,9], radius: 19.1}, paint: 3}
+  - fill: {capsule: {from: [24,24,13], to: [24,24,14], radius: 19.1}, paint: 3}
+  - fill: {capsule: {from: [24,24,18], to: [24,24,19], radius: 19.1}, paint: 3}
+  - fill: {capsule: {from: [24,24,23], to: [24,24,24], radius: 19.1}, paint: 3}
+  - fill: {capsule: {from: [24,24,28], to: [24,24,29], radius: 19.1}, paint: 3}
+  - fill: {capsule: {from: [24,24,33], to: [24,24,34], radius: 19.1}, paint: 3}
+  - fill: {ellipsoid: {centre: [24,24,38], radii: [19,19,5]}, paint: 2}
+  - fill: {capsule: {from: [24,24,41], to: [24,24,46], radius: 4}, paint: 1}
+  - fill: {tube: {points: [[24,8,9],[24,3,9],[24,3,5]], radius: 1.5}, paint: 4}
+  - fill: {box: {min: [22,1,9], max: [26,6,11]}, paint: 5}
+keep: grounded

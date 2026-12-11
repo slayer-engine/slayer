@@ -1,0 +1,77 @@
+# The two copper pot stills of the stillhouse on a plain concrete floor,
+# at the distillery's place on the autumn equinox in the afternoon. A
+# study; the stills are ../wash-still.yaml and ../spirit-still.yaml.
+#
+# Under open sky, not in a room: in slayer a shadow ray stops at any
+# thing not marked clear, whatever its material lets through (trace's
+# crowd.casts), so a pane of glass shadows the sun as a wall does, and a
+# room's west window would light nothing inside.
+#
+# The stills stand side by side, east to west, 7 m apart, their lyne arms
+# and condensers to the east; the wash still at the middle, the spirit
+# still west of it. At 15:00 the sun is in the south-west, about 23
+# degrees up, as slayer works it from the place, day and time.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: the distillery's pot stills
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1500
+  utc-offset: {value: 1, unit: h}
+  groundless-air:
+    coordinate-origin: earth-mean-radius
+    reference-altitude: {value: 0, unit: m}
+    boundary: earth-standard-land
+  recipes:
+    wash still: {gadget-assembly: {file: ../wash-still.yaml, component: assembled}}
+    spirit still: {gadget-assembly: {file: ../spirit-still.yaml, component: assembled}}
+  world:
+    materials:
+      concrete:
+        colour: {srgb_linear: [0.3, 0.29, 0.27]}
+        source: "picked: a plain grey floor reflecting about three tenths, a little warm, by eye; not measured"
+    boxes:
+      floor:
+        material: concrete
+        middle: [0, 0, -0.5]
+        size: [200, 200, 1]
+        source: eye
+  set:
+    things:
+      wash still:
+        recipe: wash still
+        seed: 1
+        complexity: quick
+        position: {east: {value: 0, unit: m}, north: {value: 0, unit: m}, up: {value: 0, unit: m}}
+      spirit still:
+        recipe: spirit still
+        seed: 1
+        complexity: quick
+        position: {east: {value: -7, unit: m}, north: {value: 0, unit: m}, up: {value: 0, unit: m}}
+      # a person between the stills and in front of them, for scale
+      a stillman:
+        kind: human-scale-2m
+        seed: 1
+        position: {east: {value: -3.5, unit: m}, north: {value: -2.5, unit: m}, up: {value: 0, unit: m}}
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 45
+  cameras:
+    both:
+      title: "from the south, 20 m off at eye height and a little over: both stills whole, the spirit still on the left"
+      location: {at: [-2, -20, 4]}
+      orientation: {look_at: [-2.5, 0, 3.2]}
+    belly:
+      title: "close on the wash still's pot from the south, its belly, rivet seam and manway door"
+      wide: 50
+      location: {at: [1.2, -3.6, 1.8]}
+      orientation: {look_at: [0, 0, 2.0]}
+    lyne-arm:
+      title: "from the south-east and above, the wash still's swan neck, its lyne arm and its condenser whole"
+      location: {at: [8, -8, 5.5]}
+      orientation: {look_at: [2.0, 0, 4.0]}

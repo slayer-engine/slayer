@@ -1,0 +1,28 @@
+allow README.md words paragraph rows
+
+# "concrete" there is the material a home is built of, not the buzzword
+allow manufactory/manufacture/home.go words
+
+# and there, an assembly's concrete finish
+allow manufactory/manufacture/gadget_mechanism.go words
+allow manufactory/manufacture/gadget_mechanism_geometry.go words
+
+# The authored material, its catalogue keys, and its measured appearance.
+allow improv/searching/stage_rubin.go words
+allow manufactory/manufacture/cities/facadesystem.go words
+allow manufactory/manufacture/cities/slope.go words
+allow manufactory/manufacture/cities/superblock_slab.go words
+allow manufactory/manufacture/cities/towerconcrete.go words
+allow manufactory/manufacture/cities/towerfasten.go words
+allow manufactory/manufacture/cities/towerfine.go words
+allow manufactory/manufacture/cities/towerskin.go words
+allow manufactory/manufacture/cities/towerskins.go words
+allow manufactory/manufacture/cities/towersurface.go words
+allow manufactory/manufacture/cities/villagehouse.go words
+allow manufactory/manufacture/gargoyle.go words
+allow manufactory/manufacture/towergargoyle.go words
+allow scene/bay/facades.go words
+allow scene/bay/golden_gate.go words
+allow scene/bay/landmarks.go words
+allow scene/bay/piers.go words
+allow scrith/scene/texture/boards.go words

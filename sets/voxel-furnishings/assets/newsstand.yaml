@@ -1,0 +1,124 @@
+# Corner newsstand with a striped awning and two racks of publications.
+dims: [60,42,56]
+palette:
+  1: [47,58,57] # iron
+  2: [31,107,104] # teal
+  3: [94,119,99] # sage
+  4: [192,132,77] # lightwood
+  5: [151,91,52] # cedar
+  6: [227,225,201] # white
+  7: [229,166,50] # yellow
+  8: [176,58,42] # red
+  9: [49,108,148] # blue
+  10: [243,218,162] # cream
+ops:
+  - fill: {box: {min: [3,3,0], max: [57,41,2]}, paint: 1}
+  - fill: {box: {min: [5,5,2], max: [55,39,21]}, paint: 2}
+  - fill: {box: {min: [5,6,21], max: [9,39,48]}, paint: 2}
+  - fill: {box: {min: [51,6,21], max: [55,39,48]}, paint: 2}
+  - fill: {box: {min: [9,34,21], max: [51,39,48]}, paint: 3}
+  - fill: {box: {min: [4,2,20], max: [56,17,23]}, paint: 4}
+  - fill: {box: {min: [8,8,41], max: [52,38,44]}, paint: 5}
+  - fill: {box: {min: [11,8,23], max: [15,11,29]}, paint: 6}
+  - fill: {box: {min: [11,33,44], max: [15,34,49]}, paint: 6}
+  - fill: {box: {min: [16,8,23], max: [20,11,29]}, paint: 7}
+  - fill: {box: {min: [16,33,44], max: [20,34,49]}, paint: 6}
+  - fill: {box: {min: [21,8,23], max: [25,11,29]}, paint: 8}
+  - fill: {box: {min: [21,33,44], max: [25,34,49]}, paint: 6}
+  - fill: {box: {min: [26,8,23], max: [30,11,29]}, paint: 9}
+  - fill: {box: {min: [26,33,44], max: [30,34,49]}, paint: 6}
+  - fill: {box: {min: [31,8,23], max: [35,11,29]}, paint: 6}
+  - fill: {box: {min: [31,33,44], max: [35,34,49]}, paint: 6}
+  - fill: {box: {min: [36,8,23], max: [40,11,29]}, paint: 7}
+  - fill: {box: {min: [36,33,44], max: [40,34,49]}, paint: 6}
+  - fill: {box: {min: [41,8,23], max: [45,11,29]}, paint: 8}
+  - fill: {box: {min: [41,33,44], max: [45,34,49]}, paint: 6}
+  - fill: {box: {min: [46,8,23], max: [50,11,29]}, paint: 9}
+  - fill: {box: {min: [46,33,44], max: [50,34,49]}, paint: 6}
+  - fill: {box: {min: [0,0,45], max: [5,4,47]}, paint: 8}
+  - fill: {box: {min: [0,4,46], max: [5,8,48]}, paint: 8}
+  - fill: {box: {min: [0,8,47], max: [5,12,49]}, paint: 8}
+  - fill: {box: {min: [0,12,48], max: [5,16,50]}, paint: 8}
+  - fill: {box: {min: [0,16,49], max: [5,20,51]}, paint: 8}
+  - fill: {box: {min: [0,20,50], max: [5,24,52]}, paint: 8}
+  - fill: {box: {min: [0,0,43], max: [5,2,47]}, paint: 8}
+  - fill: {box: {min: [5,0,45], max: [10,4,47]}, paint: 10}
+  - fill: {box: {min: [5,4,46], max: [10,8,48]}, paint: 10}
+  - fill: {box: {min: [5,8,47], max: [10,12,49]}, paint: 10}
+  - fill: {box: {min: [5,12,48], max: [10,16,50]}, paint: 10}
+  - fill: {box: {min: [5,16,49], max: [10,20,51]}, paint: 10}
+  - fill: {box: {min: [5,20,50], max: [10,24,52]}, paint: 10}
+  - fill: {box: {min: [5,0,43], max: [10,2,47]}, paint: 10}
+  - fill: {box: {min: [10,0,45], max: [15,4,47]}, paint: 8}
+  - fill: {box: {min: [10,4,46], max: [15,8,48]}, paint: 8}
+  - fill: {box: {min: [10,8,47], max: [15,12,49]}, paint: 8}
+  - fill: {box: {min: [10,12,48], max: [15,16,50]}, paint: 8}
+  - fill: {box: {min: [10,16,49], max: [15,20,51]}, paint: 8}
+  - fill: {box: {min: [10,20,50], max: [15,24,52]}, paint: 8}
+  - fill: {box: {min: [10,0,43], max: [15,2,47]}, paint: 8}
+  - fill: {box: {min: [15,0,45], max: [20,4,47]}, paint: 10}
+  - fill: {box: {min: [15,4,46], max: [20,8,48]}, paint: 10}
+  - fill: {box: {min: [15,8,47], max: [20,12,49]}, paint: 10}
+  - fill: {box: {min: [15,12,48], max: [20,16,50]}, paint: 10}
+  - fill: {box: {min: [15,16,49], max: [20,20,51]}, paint: 10}
+  - fill: {box: {min: [15,20,50], max: [20,24,52]}, paint: 10}
+  - fill: {box: {min: [15,0,43], max: [20,2,47]}, paint: 10}
+  - fill: {box: {min: [20,0,45], max: [25,4,47]}, paint: 8}
+  - fill: {box: {min: [20,4,46], max: [25,8,48]}, paint: 8}
+  - fill: {box: {min: [20,8,47], max: [25,12,49]}, paint: 8}
+  - fill: {box: {min: [20,12,48], max: [25,16,50]}, paint: 8}
+  - fill: {box: {min: [20,16,49], max: [25,20,51]}, paint: 8}
+  - fill: {box: {min: [20,20,50], max: [25,24,52]}, paint: 8}
+  - fill: {box: {min: [20,0,43], max: [25,2,47]}, paint: 8}
+  - fill: {box: {min: [25,0,45], max: [30,4,47]}, paint: 10}
+  - fill: {box: {min: [25,4,46], max: [30,8,48]}, paint: 10}
+  - fill: {box: {min: [25,8,47], max: [30,12,49]}, paint: 10}
+  - fill: {box: {min: [25,12,48], max: [30,16,50]}, paint: 10}
+  - fill: {box: {min: [25,16,49], max: [30,20,51]}, paint: 10}
+  - fill: {box: {min: [25,20,50], max: [30,24,52]}, paint: 10}
+  - fill: {box: {min: [25,0,43], max: [30,2,47]}, paint: 10}
+  - fill: {box: {min: [30,0,45], max: [35,4,47]}, paint: 8}
+  - fill: {box: {min: [30,4,46], max: [35,8,48]}, paint: 8}
+  - fill: {box: {min: [30,8,47], max: [35,12,49]}, paint: 8}
+  - fill: {box: {min: [30,12,48], max: [35,16,50]}, paint: 8}
+  - fill: {box: {min: [30,16,49], max: [35,20,51]}, paint: 8}
+  - fill: {box: {min: [30,20,50], max: [35,24,52]}, paint: 8}
+  - fill: {box: {min: [30,0,43], max: [35,2,47]}, paint: 8}
+  - fill: {box: {min: [35,0,45], max: [40,4,47]}, paint: 10}
+  - fill: {box: {min: [35,4,46], max: [40,8,48]}, paint: 10}
+  - fill: {box: {min: [35,8,47], max: [40,12,49]}, paint: 10}
+  - fill: {box: {min: [35,12,48], max: [40,16,50]}, paint: 10}
+  - fill: {box: {min: [35,16,49], max: [40,20,51]}, paint: 10}
+  - fill: {box: {min: [35,20,50], max: [40,24,52]}, paint: 10}
+  - fill: {box: {min: [35,0,43], max: [40,2,47]}, paint: 10}
+  - fill: {box: {min: [40,0,45], max: [45,4,47]}, paint: 8}
+  - fill: {box: {min: [40,4,46], max: [45,8,48]}, paint: 8}
+  - fill: {box: {min: [40,8,47], max: [45,12,49]}, paint: 8}
+  - fill: {box: {min: [40,12,48], max: [45,16,50]}, paint: 8}
+  - fill: {box: {min: [40,16,49], max: [45,20,51]}, paint: 8}
+  - fill: {box: {min: [40,20,50], max: [45,24,52]}, paint: 8}
+  - fill: {box: {min: [40,0,43], max: [45,2,47]}, paint: 8}
+  - fill: {box: {min: [45,0,45], max: [50,4,47]}, paint: 10}
+  - fill: {box: {min: [45,4,46], max: [50,8,48]}, paint: 10}
+  - fill: {box: {min: [45,8,47], max: [50,12,49]}, paint: 10}
+  - fill: {box: {min: [45,12,48], max: [50,16,50]}, paint: 10}
+  - fill: {box: {min: [45,16,49], max: [50,20,51]}, paint: 10}
+  - fill: {box: {min: [45,20,50], max: [50,24,52]}, paint: 10}
+  - fill: {box: {min: [45,0,43], max: [50,2,47]}, paint: 10}
+  - fill: {box: {min: [50,0,45], max: [55,4,47]}, paint: 8}
+  - fill: {box: {min: [50,4,46], max: [55,8,48]}, paint: 8}
+  - fill: {box: {min: [50,8,47], max: [55,12,49]}, paint: 8}
+  - fill: {box: {min: [50,12,48], max: [55,16,50]}, paint: 8}
+  - fill: {box: {min: [50,16,49], max: [55,20,51]}, paint: 8}
+  - fill: {box: {min: [50,20,50], max: [55,24,52]}, paint: 8}
+  - fill: {box: {min: [50,0,43], max: [55,2,47]}, paint: 8}
+  - fill: {box: {min: [55,0,45], max: [60,4,47]}, paint: 10}
+  - fill: {box: {min: [55,4,46], max: [60,8,48]}, paint: 10}
+  - fill: {box: {min: [55,8,47], max: [60,12,49]}, paint: 10}
+  - fill: {box: {min: [55,12,48], max: [60,16,50]}, paint: 10}
+  - fill: {box: {min: [55,16,49], max: [60,20,51]}, paint: 10}
+  - fill: {box: {min: [55,20,50], max: [60,24,52]}, paint: 10}
+  - fill: {box: {min: [55,0,43], max: [60,2,47]}, paint: 10}
+  - fill: {box: {min: [5,23,50], max: [55,39,53]}, paint: 2}
+  - fill: {box: {min: [5,27,53], max: [55,39,54]}, paint: 1}
+keep: grounded

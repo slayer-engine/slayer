@@ -1,0 +1,89 @@
+# The ground of Vágar round the distillery's place, and the sea: a first
+# look, before anything is put on it, to find where the arbor, the fields
+# and the buildings can go.
+#
+# the ground. copernicus glo-30, tile n62 w008, a surface model at 1
+# arc-second north to south (about 31 m) and, this far north, 2 arc-seconds
+# east to west (about 29 m). the window is 3000 m across and 2400 m down at
+# a 5 m step, its middle the place, 62.1110 north, 7.4271 west. `made` lays
+# ground finer than the posts where the camera resolves it, as portofino's
+# does; the seed is picked. the sea is the model's nought.
+#
+# places are metres in the window: east from its west edge, north from its
+# south edge; a camera's north is that less the window's 2400 m.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: distillery ground study
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1630
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    made: {seed: 62}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in: the model holds the sea at nought with no bed under it, so the drowned ground is painted near black, as deep water's floor is never seen"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.8, blend: 0.4}
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+  film:
+    width: 270
+    height: 240
+    rays: 1
+    wide: 50
+  cameras:
+    plan-site:
+      title: "straight down from 1200 m over the place, north up, about 1100 m across: where the arbor, fields and buildings go"
+      wide: 50
+      location: {at: [1500, -1200, 1200]}
+      orientation: {look_at: [1500, -1199, 0]}
+    plan:
+      title: "straight down from 3000 m over the place, north up: the shore, the valley, the cliffs"
+      location: {at: [1500, -1200, 3000]}
+      orientation: {look_at: [1500, -1199, 0]}
+    from-the-sea:
+      title: "from the sea south-west of the place, 300 m up, looking north-east at the cliffs and the valley behind them"
+      location: {at: [200, -2300, 300]}
+      orientation: {look_at: [1500, -1200, 60]}

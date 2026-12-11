@@ -1,0 +1,83 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Alfa at the waterline
+  setting: space
+  renderer: cpu
+  light: none
+  film: {width: 480, height: 270, rays: 3, exposure: 1, wide: 48}
+  set:
+    things:
+      alfa:
+        kind: alfa
+        complexity: demo
+        seed: 1
+        position:
+          east: {value: 0, unit: m}
+          north: {value: 0, unit: m}
+          # Keel below mean sea by the model's cited surfaced draught.
+          up: {value: -6.24, unit: m}
+  cameras:
+    surface:
+      title: Starboard bow above the waterline
+      location: {at: [103, 49, 22]}
+      orientation: {look_at: [0, 0, 1]}
+    underwater:
+      title: Starboard stern below the waterline
+      location: {at: [99, -54, -8]}
+      orientation: {look_at: [0, -1, -3.5]}
+      initial-media: [seawater]
+  world:
+    unit: 1
+    sky:
+      horizon: {srgb_linear: [0.44, 0.58, 0.68]}
+      zenith: {srgb_linear: [0.12, 0.29, 0.52]}
+      ground: {srgb_linear: [0.022, 0.071, 0.099]}
+      source: eye
+    suns:
+      key:
+        toward: [0.55, 0.52, 0.65]
+        colour: {srgb_linear: [3.2, 2.95, 2.6]}
+        source: eye
+    lamps:
+      underwater-fill:
+        at: [56, -19, -4]
+        temperature: 6500
+        strength: 5300
+        radius: 3
+        source: eye
+    materials:
+      seabed:
+        colour: {srgb_linear: [0.10, 0.17, 0.19]}
+        source: eye
+      seawater:
+        colour: {srgb_linear: [0.01, 0.04, 0.06]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.029, 0.009, 0.006]
+        source: "Authored clear-water coefficients for the golden."
+    boxes:
+      seabed:
+        material: seabed
+        middle: [0, 0, -24]
+        size: [490, 490, 0.2]
+        source: eye
+    ocean:
+      material: seawater
+      middle: [0, 0, 0]
+      extent: {value: 384, unit: m}
+      samples: 9
+      sea:
+        wind: {value: 0, unit: m/s}
+        fetch: {value: 0, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0, unit: rad}
+      seed: 7
+      time: {value: 0, unit: s}
+      flat-mean:
+        mean-level: {value: 0, unit: m}
+        collar-width: {value: 48, unit: m}
+        extends-to-infinity: true
+      source: "Authored calm sea continuing as an exact plane."

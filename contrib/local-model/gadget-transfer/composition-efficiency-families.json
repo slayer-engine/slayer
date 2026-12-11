@@ -1,0 +1,52 @@
+[
+  {
+    "id":"air-relief",
+    "family":"airflow-throttle",
+    "request":"Fit the hinge part intake-throttle at [-0.163,0.075,0.03] and the seam part intake-throttle at [0.18,0.02,-0.08]. The assembled display is named copper-relief.",
+    "target":{"name":"copper-relief","view":"assembled","parts":[{"id":"hinge","template":"intake-throttle","at":[-0.163,0.075,0.03]},{"id":"seam","template":"intake-throttle","at":[0.18,0.02,-0.08]}]}
+  },
+  {
+    "id":"air-index",
+    "family":"airflow-throttle",
+    "request":"The cutaway calico-index needs an intake-throttle specimen tag lid at [0.105,0,-0.072] and an intake-throttle specimen tag nib at [-0.118,0,0.072].",
+    "target":{"name":"calico-index","view":"cutaway","parts":[{"id":"lid","template":"intake-throttle","at":[0.105,0,-0.072]},{"id":"nib","template":"intake-throttle","at":[-0.118,0,0.072]}]}
+  },
+  {
+    "id":"air-literal",
+    "family":"airflow-throttle",
+    "request":"Build the exploded display soot-cards. The exact IDs of the two intake-throttle parts are tag-veil at [0,0.145,0.016] and rim-part at [0,-0.155,-0.026].",
+    "target":{"name":"soot-cards","view":"exploded","parts":[{"id":"tag-veil","template":"intake-throttle","at":[0,0.145,0.016]},{"id":"rim-part","template":"intake-throttle","at":[0,-0.155,-0.026]}]}
+  },
+  {
+    "id":"air-alias",
+    "family":"airflow-throttle",
+    "request":"Make an assembled display called pattern-sheet. At x minus 0.15, y zero, z 0.071 put an intake-throttle named u7. At x 0.125, y 0.02, z minus 0.063 put an intake-throttle named u9.",
+    "target":{"name":"pattern-sheet","view":"assembled","parts":[{"id":"u7","template":"intake-throttle","at":[-0.15,0,0.071]},{"id":"u9","template":"intake-throttle","at":[0.125,0.02,-0.063]}]}
+  },
+  {"id":"air-question","family":"airflow-throttle","request":"What does intake-throttle mean in the template catalogue?","target":{}},
+  {
+    "id":"injection-orders",
+    "family":"injection-nozzle",
+    "request":"For a cutaway named willow-labels, fit the spool part mechanical-unit-injector at [0.15,-0.025,0.014] and the spout part mechanical-spray-nozzle at [-0.16,0.038,0.09].",
+    "target":{"name":"willow-labels","view":"cutaway","parts":[{"id":"spool","template":"mechanical-unit-injector","at":[0.15,-0.025,0.014]},{"id":"spout","template":"mechanical-spray-nozzle","at":[-0.16,0.038,0.09]}]}
+  },
+  {
+    "id":"injection-short",
+    "family":"injection-nozzle",
+    "request":"Use exploded view for stone-margin. The mechanical-spray-nozzle specimen tag k goes at [0.195,0,0.052]. The mechanical-unit-injector specimen tag f goes at [-0.177,0.032,-0.064].",
+    "target":{"name":"stone-margin","view":"exploded","parts":[{"id":"k","template":"mechanical-spray-nozzle","at":[0.195,0,0.052]},{"id":"f","template":"mechanical-unit-injector","at":[-0.177,0.032,-0.064]}]}
+  },
+  {
+    "id":"injection-repeat",
+    "family":"injection-nozzle",
+    "request":"In the assembled display cedar-folio put a mechanical-spray-nozzle at [0,-0.145,0.03] as item tag-root, and a mechanical-spray-nozzle at [0,0.13,-0.038] as item tag-leaf. Keep both IDs exactly as written.",
+    "target":{"name":"cedar-folio","view":"assembled","parts":[{"id":"tag-root","template":"mechanical-spray-nozzle","at":[0,-0.145,0.03]},{"id":"tag-leaf","template":"mechanical-spray-nozzle","at":[0,0.13,-0.038]}]}
+  },
+  {
+    "id":"injection-xyz",
+    "family":"injection-nozzle",
+    "request":"Create sable-column as a cutaway. Use mechanical-unit-injector for ID g-04 at x 0.2, y minus 0.033, z 0.019. Give the mechanical-spray-nozzle ID g-08 at x minus 0.215, y 0.024, z zero.",
+    "target":{"name":"sable-column","view":"cutaway","parts":[{"id":"g-04","template":"mechanical-unit-injector","at":[0.2,-0.033,0.019]},{"id":"g-08","template":"mechanical-spray-nozzle","at":[-0.215,0.024,0]}]}
+  },
+  {"id":"injection-question","family":"injection-nozzle","request":"Is a mechanical-spray-nozzle a template name or an exhibit title? Just explain the label.","target":{}}
+]

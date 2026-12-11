@@ -1,0 +1,103 @@
+# a reduced shoebox under saturn, for the session tests: a house at
+# night on a slope, lit from inside, with saturn rising behind it. a world,
+# a film and a camera, standing on no ground, which the gpu draws whole.
+# places are metres: x east, y north, z up.
+scene:
+  name: shoebox
+  light: ambient
+  location:
+    lat: 37.78507614135742
+    lon: -122.40721893310547
+  timeofday: 1548
+  film:
+    width: 1280
+    height: 720
+    rays: 1
+    wide: 90
+    exposure: 1
+    print:
+      knee: 0.7
+      top: 8
+      source: eye
+  cameras:
+    front:
+      title: "the front"
+      location:
+        at: [11, -17, 6.4]
+      orientation:
+        look_at: [-1, 0, 8]
+  world:
+    materials:
+      night-grass:
+        colour: {srgb_linear: [0.05, 0.06, 0.04]}
+        source: eye
+      concrete:
+        colour: {srgb_linear: [0.33, 0.33, 0.32]}
+        source: eye
+      corten:
+        colour: {srgb_linear: [0.34, 0.11, 0.05]}
+        source: eye
+      lit-window:
+        glow: {temperature: 2700, luminance: 0.45}
+        source: eye
+    boxes:
+      ground:
+        material: night-grass
+        middle: [0, 0, -1]
+        size: [400000, 400000, 2]
+        source: eye
+      base:
+        material: concrete
+        middle: [-5, 0, 2.5]
+        size: [5, 6, 5]
+        source: eye
+      upper:
+        material: corten
+        middle: [0, 0, 6.6]
+        size: [16, 6, 3.2]
+        source: eye
+      window-1:
+        material: lit-window
+        middle: [2.6, -3.03, 7.1]
+        size: [1.5, 0.06, 0.8]
+        source: eye
+      window-2:
+        material: lit-window
+        middle: [4.4, -3.03, 7.1]
+        size: [1.5, 0.06, 0.8]
+        source: eye
+    lamps:
+      sconce-1:
+        at: [-2.9, -3.25, 7.5]
+        temperature: 2700
+        strength: 0.35
+        radius: 0.05
+        source: eye
+      low:
+        at: [-5, -4, 1.2]
+        temperature: 2700
+        strength: 0.5
+        radius: 0.05
+        source: eye
+    floods:
+      night:
+        colour: {srgb_linear: [0.01, 0.013, 0.025]}
+        strength: 1
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.05, 0.07, 0.12]}
+      zenith: {srgb_linear: [0.006, 0.01, 0.03]}
+      ground: {srgb_linear: [0.01, 0.01, 0.012]}
+      source: eye
+    bodies:
+      saturn:
+        template: saturn
+        middle: [-94576000, 133982700, 6.4]
+        tilt: 50
+        aurora: false
+        detail: 24
+    suns:
+      sun:
+        toward: [0.5762, -0.8163, -0.04]
+        colour: {srgb_linear: [0.35, 0.34, 0.32]}
+        source: eye

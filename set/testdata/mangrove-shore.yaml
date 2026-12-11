@@ -1,0 +1,98 @@
+# mangrove shore: a few hundred mangroves standing in the tidal band of a
+# shore, the low native kinds seaward and the tall planted sonneratia behind
+# them. the ground is noaa's cudem topobathy model of the bay at san
+# francisco, as sf-north-waterfront.yaml (in the slayer-sets repository) has it, with the bay filled to
+# the sea at nought. the shore there is not a mangrove shore: this set tests
+# the standing of mangroves in a height band above the sea, on ground that
+# has one, and nothing more. the light is that set's, as it is.
+#
+# a stand grows only where the ground lies between its above and below, in
+# metres on the model's datum, on which the sea is nought. the native stands
+# lie between a tenth of a metre and a metre over the sea; the sonneratia
+# between a metre and one and eight tenths. both bands are picked, from the
+# study's notion of a shore between mean sea level and high water, and are
+# not the tide's at shenzhen bay or anywhere. a stand's within keeps it to
+# the shore north of the marina marker, out to 600 m, so the few hundred
+# stand close enough to be seen as a strip. a stand makes four distinct
+# trees and repeats them, so each kind has several stands, each of its own
+# seed, and no two stands of a kind make the same trees.
+#
+# places are metres in the window: east runs 0 to 3900 from the west edge
+# and north 0 to 2900 from the south edge.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: mangrove shore
+  light: sun
+  air: earth
+  location:
+    lat: 37.8025
+    lon: -122.4255
+  timeofday: 1650
+  sun:
+    azimuth: 245
+    altitude: 3
+  terrain:
+    from: noaa-cudem-sf-ncei19-n38x00-w122x50-2022
+    lat: 37.8025
+    lon: -122.4255
+    across: 3900
+    down: 2900
+    step: 3
+    sea: {value: 0, unit: m}
+  film:
+    width: 960
+    height: 540
+    rays: 2
+  cameras:
+    # the shore from the south and high above, looking at the marker
+    plan:
+      title: "the shore from three hundred metres up, looking north"
+      orientation:
+        point_to: the marina
+        alpha: -40
+      location:
+        loc_relative:
+          object: the marina
+          standoff_x: 0
+          standoff_y: -330
+          standoff_z: 300
+    # along the strip from a person's height, a hundred metres off it
+    along:
+      title: "along the strip from a person's height"
+      orientation:
+        point_to: the marina
+        alpha: 0
+      location:
+        loc_relative:
+          object: the marina
+          standoff_x: -150
+          standoff_y: -60
+          standoff_z: 1.7
+  recipes:
+    plant-aegiceras-corniculatum: {plant: {family: seasonal,species: aegiceras-corniculatum}}
+    plant-avicennia-marina: {plant: {family: seasonal,species: avicennia-marina}}
+    plant-bruguiera-gymnorhiza: {plant: {family: seasonal,species: bruguiera-gymnorhiza}}
+    plant-kandelia-obovata: {plant: {family: seasonal,species: kandelia-obovata}}
+    plant-sonneratia-apetala: {plant: {family: seasonal,species: sonneratia-apetala}}
+  set:
+    things:
+      # a marker, a person's height, to look at and to grow the strip about
+      the marina:
+        kind: human-scale-2m
+        seed: 1
+        east: 1000
+        north: 1900
+    stands:
+      kandelia a: {recipe: plant-kandelia-obovata, count: 40, seed: 101, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      kandelia b: {recipe: plant-kandelia-obovata, count: 40, seed: 102, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      kandelia c: {recipe: plant-kandelia-obovata, count: 40, seed: 103, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      avicennia a: {recipe: plant-avicennia-marina, count: 40, seed: 111, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      avicennia b: {recipe: plant-avicennia-marina, count: 40, seed: 112, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      avicennia c: {recipe: plant-avicennia-marina, count: 40, seed: 113, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      aegiceras a: {recipe: plant-aegiceras-corniculatum, count: 20, seed: 121, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      aegiceras b: {recipe: plant-aegiceras-corniculatum, count: 20, seed: 122, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      bruguiera a: {recipe: plant-bruguiera-gymnorhiza, count: 20, seed: 131, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      bruguiera b: {recipe: plant-bruguiera-gymnorhiza, count: 20, seed: 132, complexity: clumps, above: 0.1, below: 1, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      sonneratia a: {recipe: plant-sonneratia-apetala, count: 20, seed: 141, complexity: clumps, above: 1, below: 1.8, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      sonneratia b: {recipe: plant-sonneratia-apetala, count: 20, seed: 142, complexity: clumps, above: 1, below: 1.8, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}
+      sonneratia c: {recipe: plant-sonneratia-apetala, count: 20, seed: 143, complexity: clumps, above: 1, below: 1.8, within: {of: the marina, from: 270, to: 90, near: 0, far: 600}}

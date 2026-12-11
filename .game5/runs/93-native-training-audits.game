@@ -1,0 +1,1 @@
+native-training-audits . :: zsh contrib/local-model/native-training/check.sh

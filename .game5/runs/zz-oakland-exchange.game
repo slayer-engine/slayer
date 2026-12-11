@@ -1,0 +1,1 @@
+oakland-exchange-door-check door :: go test -count=1 -tags nanovdb . -run Vault

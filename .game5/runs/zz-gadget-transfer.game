@@ -1,0 +1,7 @@
+gadget-transfer . :: ruby contrib/local-model/gadget-transfer/run.rb
+gadget-transfer-audit . :: ruby contrib/local-model/gadget-transfer/audit.rb
+gadget-rotary-transfer . :: ruby contrib/local-model/gadget-transfer/rotary-gate.rb
+gadget-authoring-transfer . :: ruby contrib/local-model/gadget-transfer/authoring-gate.rb
+gadget-compose . :: ruby contrib/local-model/gadget-transfer/compose.rb
+gadget-compose-audit . :: ruby contrib/local-model/gadget-transfer/compose-audit.rb
+gadget-compose-one . :: ruby contrib/local-model/gadget-transfer/compose-one.rb

@@ -1,0 +1,18 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene:
+  named: mosasaur-reef
+  with:
+    camera: wide
+    reef-vent: true
+    light: earth
+    surface: fine-waves
+    caustics: true
+    stroke: pectoral
+    steer: .62
+    paint-seed: 41
+renderer: cpu
+film: {width: 528, height: 320, rays: 2, exposure: 4.7}
+fps: 24
+duration: {value: 3, unit: s}
+outputs:
+  movie: mosasaur-shelf-encounter.mp4

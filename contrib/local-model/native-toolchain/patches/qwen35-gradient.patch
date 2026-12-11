@@ -1,0 +1,38 @@
+diff --git a/Libraries/MLXLLM/Models/GatedDelta.swift b/Libraries/MLXLLM/Models/GatedDelta.swift
+index 7ddf39cb..6fd246b7 100644
+--- a/Libraries/MLXLLM/Models/GatedDelta.swift
++++ b/Libraries/MLXLLM/Models/GatedDelta.swift
+@@ -277,7 +277,8 @@ func gatedDeltaUpdate(
+     aLog: MLXArray,
+     dtBias: MLXArray,
+     state: MLXArray? = nil,
+-    mask: MLXArray? = nil
++    mask: MLXArray? = nil,
++    useKernel: Bool = true
+ ) -> (MLXArray, MLXArray) {
+     let beta = sigmoid(b)
+     let g = computeGatedDeltaG(aLog, a, dtBias)
+@@ -289,7 +290,7 @@ func gatedDeltaUpdate(
+ 
+     let state = state ?? MLXArray.zeros([B, Hv, Dv, Dk], dtype: q.dtype)
+ 
+-    if GatedDeltaKernelManager.shared.kernel != nil {
++    if useKernel && GatedDeltaKernelManager.shared.kernel != nil {
+         return gatedDeltaKernel(q: q, k: k, v: v, g: g, beta: beta, state: state, mask: mask)
+     }
+ 
+diff --git a/Libraries/MLXLLM/Models/Qwen35.swift b/Libraries/MLXLLM/Models/Qwen35.swift
+index 15fcd655..874901eb 100644
+--- a/Libraries/MLXLLM/Models/Qwen35.swift
++++ b/Libraries/MLXLLM/Models/Qwen35.swift
+@@ -282,7 +282,9 @@ final class Qwen35GatedDeltaNet: Module {
+             aLog: aLog,
+             dtBias: dtBias,
+             state: state,
+-            mask: mask
++            mask: mask,
++            // The Metal kernel has no gradient. Training calls without a cache.
++            useKernel: cache != nil
+         )
+ 
+         if let cache {

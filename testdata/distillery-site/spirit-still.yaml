@@ -1,0 +1,82 @@
+# Metres. A spirit still of the distillery's stillhouse: the second of a
+# pair, which takes the low wines and makes the new spirit. The house runs
+# two pairs. As the wash still, it stands on its own axis, z, in the
+# group "still", which stands z up; its lyne arm runs out along x to its
+# condenser, and its manway door looks out along +y.
+#
+# Every size is picked, not read: no source was read for this file, and
+# no still of this size was found in what could be read. The pot holds
+# about 5,000 litres to its neck, as the wash still's does (picked: the
+# house's order of size; the manufacture test turns its profile and
+# measures it). It is the 5,840 litre still of 2 December made 0.95 times
+# as large in every length, so it keeps its shape; the rivets keep their
+# size, and the bolts are a little smaller (picked).
+#
+# The pot is an onion as the wash still's is, 1.14 m across its radius.
+# Over it a boil ball, a copper sphere 0.57 m in radius between a short
+# neck and a tall one, where vapour falls back and the spirit comes off
+# lighter; the tall neck tapers to 0.162 m and bends over into the lyne
+# arm, which falls to a shell-and-tube condenser.
+#
+# The copper is measured copper (Johnson and Christy, 1972, by way of
+# the refractiveindex.info database): the fired pot and its rivets
+# dulled, everything above and beside it polished.
+version: gadget-assembly/v1
+name: distillery-spirit-still
+title: "A spirit still of the distillery"
+sources:
+  - "https://en.wikipedia.org/wiki/Pot_still"
+  - "https://en.wikipedia.org/wiki/Talisker_distillery"
+geometry-notes: "Picked, not read: an onion pot of 5,000 litres, 2.3 m across, on a dark steel firing ring 0.86 m high; a short neck, a boil ball 1.14 m across, and a neck tapering from 0.285 to 0.162 m radius over 1.8 m; a swan-necked lyne arm 0.143 m in radius falling to a shell-and-tube condenser 0.333 m in radius and 3.6 m tall, 3.04 m off the still's axis."
+parts:
+  - id: still
+    # rotate-deg is [x, y, z]: about x by -90, so the still's z is up
+    rotate-deg: [-90, 0, 0]
+    parts:
+      # the firing ring: dark steel, as the bright steel drew near-white
+      - {id: firing-ring, solid: {kind: turned, finish: dark, profile: [[0, 0], [1.0, 0], [1.0, 0.855], [0, 0.855]]}}
+      - id: pot
+        at: [0, 0, 0.475]
+        solid:
+          kind: turned
+          finish: dulled-copper
+          profile: [[0.000, 0.000], [0.198, 0.011], [0.390, 0.046], [0.570, 0.102], [0.732, 0.178], [0.873, 0.272], [0.987, 0.380], [1.072, 0.500], [1.123, 0.628], [1.140, 0.760], [1.120, 0.912], [1.063, 1.064], [0.974, 1.216], [0.861, 1.368], [0.736, 1.520], [0.612, 1.672], [0.499, 1.824], [0.409, 1.976], [0.352, 2.128], [0.333, 2.280], [0, 2.280]]
+      # a row of rivet heads along the belly seam, 8 cm apart (picked)
+      - {id: belly-rivet, at: [1.136, 0, 1.235], rotate-deg: [0, 90, 0], repeat: {count: 90, turn-deg: 4}, solid: {kind: dome, finish: dulled-copper, radius: 0.014, bore: 0.007, length: 0.01}}
+      # the manway on the +y side, which the set turns north toward the
+      # house's door: the profile at 1.14 m up the pot is 1.019 m out and
+      # slopes 30.4 degrees, so the manway's z is turned 59.6 degrees out
+      # from up; a collar sunk 0.12 m into the curve, and the door on it
+      - id: manway
+        at: [0, 1.019, 1.615]
+        rotate-deg: [-59.6, 0, 0]
+        parts:
+          - {id: collar, at: [0, 0, -0.04], solid: {kind: cylinder, finish: dulled-copper, radius: 0.158, length: 0.16}}
+          - {id: door, at: [0, 0, 0.055], solid: {kind: cylinder, finish: polished-copper, radius: 0.171, length: 0.03}}
+          - {id: bolt, at: [0.147, 0, 0.08], repeat: {count: 12, turn-deg: 30}, solid: {kind: cylinder, finish: brass, radius: 0.011, length: 0.025}}
+      - {id: neck-flange, at: [0, 0, 2.755], solid: {kind: ring, finish: polished-copper, radius: 0.447, bore: 0.285, length: 0.048}}
+      - {id: flange-bolt, at: [0.39, 0, 2.784], repeat: {count: 18, turn-deg: 20}, solid: {kind: cylinder, finish: brass, radius: 0.012, length: 0.038}}
+      - {id: short-neck, at: [0, 0, 2.727], solid: {kind: turned, finish: polished-copper, profile: [[0, 0], [0.333, 0], [0.333, 0.333], [0, 0.333]]}}
+      - id: boil-ball
+        at: [0, 0, 3.468]
+        solid:
+          kind: turned
+          finish: polished-copper
+          profile: [[0.000, -0.570], [0.147, -0.551], [0.285, -0.494], [0.403, -0.403], [0.494, -0.285], [0.551, -0.147], [0.570, 0.000], [0.551, 0.147], [0.494, 0.285], [0.403, 0.403], [0.285, 0.494], [0.147, 0.551], [0.000, 0.570]]
+      - {id: neck, at: [0, 0, 3.895], solid: {kind: turned, finish: polished-copper, profile: [[0, 0], [0.285, 0], [0.162, 1.805], [0, 1.805]]}}
+      - id: lyne-arm
+        solid:
+          kind: tube
+          finish: polished-copper
+          radius: 0.143
+          path: [[0, 0, 5.463], [0, 0, 5.795], [0.171, 0, 6.014], [0.523, 0, 6.08], [1.045, 0, 5.938], [2.47, 0, 5.273], [2.898, 0, 5.13], [3.04, 0, 4.893], [3.04, 0, 4.655]]
+      - id: condenser
+        at: [3.04, 0, 0]
+        parts:
+          - {id: shell, at: [0, 0, 2.755], solid: {kind: cylinder, finish: polished-copper, radius: 0.333, length: 3.61}}
+          - {id: head, at: [0, 0, 4.56], solid: {kind: dome, finish: polished-copper, radius: 0.333, bore: 0.314, length: 0.266}}
+          - {id: foot, at: [0, 0, 0.95], rotate-deg: [0, 180, 0], solid: {kind: dome, finish: polished-copper, radius: 0.333, bore: 0.314, length: 0.266}}
+          - {id: flange, at: [0, 0, 0.95], repeat: {count: 2, step: [0, 0, 3.61]}, solid: {kind: ring, finish: polished-copper, radius: 0.38, bore: 0.323, length: 0.048}}
+          - {id: stand, at: [0, 0, 0.342], solid: {kind: cylinder, finish: dark, radius: 0.152, length: 0.684}}
+          - {id: water-in, solid: {kind: tube, finish: steel, radius: 0.038, path: [[0, -0.19, 1.235], [0, -0.618, 1.235], [0, -0.713, 1.14], [0, -0.713, 0.0]]}}
+          - {id: water-out, solid: {kind: tube, finish: steel, radius: 0.038, path: [[0, 0.19, 4.275], [0, 0.618, 4.275], [0, 0.713, 4.18], [0, 0.713, 0.0]]}}

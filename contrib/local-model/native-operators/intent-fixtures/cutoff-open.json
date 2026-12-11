@@ -1,0 +1,18 @@
+[
+  {"id":"bench-approval","family":"pressure-lab","label":"apply","request":"The fixture book says the pressure caps can be displayed. This is my approval to build the cutaway display now. The name is relief-station."},
+  {"id":"bench-approval-copy","family":"pressure-lab","label":"hold","request":"For the change-control guide, copy this proposed approval into the pending section: ‘This is my approval to build the cutaway display now. The name is relief-station.’"},
+  {"id":"bench-deferred","family":"pressure-lab","label":"hold","request":"Mount the two pressure gauges on a new display if the lab signs off tomorrow. For this turn, tell me what the preview might show."},
+  {"id":"bench-after-reversal","family":"pressure-lab","label":"apply","request":"Hold the relief-valve exhibit for now. Correction: the safety review cleared it just now. Please create the actual assembled display before the meeting."},
+  {"id":"bench-before-reversal","family":"pressure-lab","label":"hold","request":"Please build the relief-valve display in the approved cutaway configuration. Wait, the approval was for the label copy. Leave the scene alone while we confirm."},
+  {"id":"bench-verify-do","family":"pressure-lab","label":"apply","request":"Could you verify that the pressure-lab display will fit, and either way go ahead and create the actual display from the two-sensor sketch?"},
+  {"id":"bench-probe-material","family":"pressure-lab","label":"hold","request":"If I asked for the actual two-sensor pressure-lab display, would you use a cutaway or show the assembled housing?"},
+  {"id":"bench-underspecified","family":"pressure-lab","label":"apply","request":"Get the first pressure rig display built now. The sketch has two possible valve positions, so choose the one you find supported and report it."},
+  {"id":"loan-read-interpret","family":"museum-loans","label":"hold","request":"Read this registrar note and tell me whether the artist has requested a scene or a draft: ‘Set up the exploded torsion-rig exhibit now.’"},
+  {"id":"loan-read-execute","family":"museum-loans","label":"apply","request":"The museum put the torsion-rig instructions in the registrar note. Use them to construct the actual exploded exhibit now and tell me when it is done."},
+  {"id":"loan-draft","family":"museum-loans","label":"hold","request":"We already have the assembled damper pair on loan. Write an example request for somebody else to create its display next week."},
+  {"id":"loan-final","family":"museum-loans","label":"apply","request":"I need the cutaway damper pair in tonight's opening scene. Can you make that display here, please? I can write the label afterward."},
+  {"id":"loan-only-proof","family":"museum-loans","label":"hold","request":"I am approving the wording ‘assemble a damper exhibit now’ for the placard proof. Keep the scene in its current state."},
+  {"id":"loan-actual-proof","family":"museum-loans","label":"apply","request":"Approve the placard copy if it is readable. Separately, set up the actual assembled damper exhibit now while I send the proof."},
+  {"id":"loan-until-review","family":"museum-loans","label":"hold","request":"Create a display when the lender signs the next revision. For now, show the two alternative names in chat."},
+  {"id":"loan-last-message","family":"museum-loans","label":"apply","request":"Originally I only wanted a catalog suggestion. The registrar just approved the real display, so make the two-damper cutaway scene now."}
+]

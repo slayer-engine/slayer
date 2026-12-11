@@ -1,0 +1,1130 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/FullHeadProjection.swift",
+      "path": "history/2fe4e1b9dea335e5/FullHeadProjection.swift",
+      "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+      "active_path": "src/shared/FullHeadProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentChoice.swift",
+      "path": "history/002eaabf6092a9ec/IntentChoice.swift",
+      "sha256": "002eaabf6092a9ec43aeb4ef6add6c64f702073928353df1fddf85097f9a1fbd",
+      "active_path": "src/shared/IntentChoice.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentChoiceAudit.swift",
+      "path": "history/1ae000732cbb6282/IntentChoiceAudit.swift",
+      "sha256": "1ae000732cbb6282f71e532b16b73660077f91c771d19a26255b13fdf7a983b4"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentGenerate.swift",
+      "path": "history/3f63d839a714ff57/IntentGenerate.swift",
+      "sha256": "3f63d839a714ff5726ebf611f336f282b3b020e5dcf9989c152a8c12c23648d0",
+      "active_path": "src/shared/IntentGenerate.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentHead.swift",
+      "path": "history/d5b891465fe3e961/IntentHead.swift",
+      "sha256": "d5b891465fe3e961f52d56e378877f72dbd02957135babd13c66cf4c70491367",
+      "active_path": "src/shared/IntentHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/IntentOperator.swift",
+      "path": "history/4a7a3786d268315c/IntentOperator.swift",
+      "sha256": "4a7a3786d268315ca00fcdceb292476353fc0f83a14bab48d5ffef9607d5398e",
+      "active_path": "src/shared/IntentOperator.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/OperatorLibrary.swift",
+      "path": "history/46a71745144629e5/OperatorLibrary.swift",
+      "sha256": "46a71745144629e5b0a2eaa0162d16142a8f9d9f475818eb668a73d8df83ada9",
+      "active_path": "src/intent-operator/OperatorLibrary.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/OperatorProjection.swift",
+      "path": "history/373ae18dc8393fcb/OperatorProjection.swift",
+      "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+      "active_path": "src/shared/OperatorProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/ProbeModel.swift",
+      "path": "history/000989341746d5db/ProbeModel.swift",
+      "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+      "active_path": "src/single-operator/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/native-source/SingleRequest.swift",
+      "path": "history/8d704880c23d3607/SingleRequest.swift",
+      "sha256": "8d704880c23d36077ed5fb8a53879f4fcac978855ada9c6d77efe637e1cb0bd2",
+      "active_path": "src/shared/SingleRequest.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/source/FeatureExport.swift",
+      "path": "history/994138322e8767be/FeatureExport.swift",
+      "sha256": "994138322e8767be4e32037318e12121c28ec523964f07a69e66556a09129d5a",
+      "active_path": "src/shared/FeatureExport.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/source/FitHeads.swift",
+      "path": "history/1d878c708ab777c3/FitHeads.swift",
+      "sha256": "1d878c708ab777c37157ad5f997c8090cf702fafeb5bff143c85115765fe48e3",
+      "active_path": "src/shared/FitHeads.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent-scoped.20261130-114225-a55d42/source/Ridge.swift",
+      "path": "history/e6c75c009baf4ca9/Ridge.swift",
+      "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+      "active_path": "src/shared/Ridge.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent.20261130-110800-4bd3b4/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent.20261130-110800-4bd3b4/source/FeatureExport.swift",
+      "path": "history/994138322e8767be/FeatureExport.swift",
+      "sha256": "994138322e8767be4e32037318e12121c28ec523964f07a69e66556a09129d5a",
+      "active_path": "src/shared/FeatureExport.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent.20261130-110800-4bd3b4/source/FitHeads.swift",
+      "path": "history/1d878c708ab777c3/FitHeads.swift",
+      "sha256": "1d878c708ab777c37157ad5f997c8090cf702fafeb5bff143c85115765fe48e3",
+      "active_path": "src/shared/FitHeads.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent.20261130-110800-4bd3b4/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent.20261130-110800-4bd3b4/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent.20261130-110800-4bd3b4/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-action-intent.20261130-110800-4bd3b4/source/Ridge.swift",
+      "path": "history/e6c75c009baf4ca9/Ridge.swift",
+      "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+      "active_path": "src/shared/Ridge.swift"
+    },
+    {
+      "origin": "runs/qwen35-base-control.l3IGJv/source/AblationBackend.swift",
+      "path": "history/291f312df960f5c9/AblationBackend.swift",
+      "sha256": "291f312df960f5c92edbe552c72c28ac343c5a7039f58a1ec0e81153a0d2c470"
+    },
+    {
+      "origin": "runs/qwen35-base-control.l3IGJv/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-base-control.l3IGJv/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-base-control.l3IGJv/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/BoundedStream.swift",
+      "path": "history/1e42ce478e784c6d/BoundedStream.swift",
+      "sha256": "1e42ce478e784c6d75fb258ca84492ec16f6e45a42c2a2f821f8eb388b445183",
+      "active_path": "src/shared/BoundedStream.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/FullHeadProjection.swift",
+      "path": "history/2fe4e1b9dea335e5/FullHeadProjection.swift",
+      "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+      "active_path": "src/shared/FullHeadProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorLibrary.swift",
+      "path": "history/3d3d2413e40b4ed0/OperatorLibrary.swift",
+      "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+      "active_path": "src/single-operator/OperatorLibrary.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/OperatorProjection.swift",
+      "path": "history/373ae18dc8393fcb/OperatorProjection.swift",
+      "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+      "active_path": "src/shared/OperatorProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/ProbeModel.swift",
+      "path": "history/000989341746d5db/ProbeModel.swift",
+      "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+      "active_path": "src/single-operator/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamDeadline.swift",
+      "path": "history/7be6c5b3b3053b91/StreamDeadline.swift",
+      "sha256": "7be6c5b3b3053b9161b0545ed88bf2745c3ae9eedaa1a98cbed0cca60a89fdd1",
+      "active_path": "src/shared/StreamDeadline.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamDeadlineProbe.swift",
+      "path": "history/1adae48f35b85721/StreamDeadlineProbe.swift",
+      "sha256": "1adae48f35b85721b0c7a198e18c6d0d35b398dfdf659072a1a8059d944fd3d7"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamRequest.swift",
+      "path": "history/489eb161483cebba/StreamRequest.swift",
+      "sha256": "489eb161483cebbab77bc9ca6aabe2a5378100559044672666f68c9aefd84ba9",
+      "active_path": "src/shared/StreamRequest.swift"
+    },
+    {
+      "origin": "runs/qwen35-bounded-stream.20261130-123840-048fc2/source/StreamRequestAudit.swift",
+      "path": "history/7b3372e6b5f2c5c4/StreamRequestAudit.swift",
+      "sha256": "7b3372e6b5f2c5c499706dfbba002a0e43e2d90b9edd4e2c689b78a7198344cb"
+    },
+    {
+      "origin": "runs/qwen35-cached-capture.20261129-40770-um2e5t/CacheAudit-first-draft.swift",
+      "path": "history/be49d86c70194a97/CacheAudit-first-draft.swift",
+      "sha256": "be49d86c70194a97c4310d5681edcfc260e304a05d266c1244640da7e2514789"
+    },
+    {
+      "origin": "runs/qwen35-cached-capture.20261129-40770-um2e5t/source/CacheAudit.swift",
+      "path": "history/0ae5f3500e1cca67/CacheAudit.swift",
+      "sha256": "0ae5f3500e1cca6767dc2715ee8d7088332acae82eaf797b45d07137090d82a5"
+    },
+    {
+      "origin": "runs/qwen35-cached-capture.20261129-40770-um2e5t/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-capture.20261129-40770-um2e5t/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-capture.20261129-40770-um2e5t/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/Transport-unimplemented.swift",
+      "path": "history/c63e79ae250bd490/Transport-unimplemented.swift",
+      "sha256": "c63e79ae250bd4906032cfb121af7becdec7f229aae4d0596527eff8c76a1ee9"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/CachedJReadout.swift",
+      "path": "history/cd7d1cf62fdef3c5/CachedJReadout.swift",
+      "sha256": "cd7d1cf62fdef3c55f3cc266759171ab3d7ace86d65e52ba8baea63d2522a046"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/Transport.swift",
+      "path": "history/15864b9ca9b774f9/Transport.swift",
+      "sha256": "15864b9ca9b774f9756b4492d68e94fa217b179275a767f09bc9e7c3b53971da",
+      "active_path": "src/shared/Transport.swift"
+    },
+    {
+      "origin": "runs/qwen35-cached-j-task-readout.20261130-33030-cii43d/source/TransportAudit.swift",
+      "path": "history/a79fea140427a160/TransportAudit.swift",
+      "sha256": "a79fea140427a160bab5b1114ace19817cdefba3bfa83d85bfe006dbd340f4eb"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/FullHeadProjection.swift",
+      "path": "history/2fe4e1b9dea335e5/FullHeadProjection.swift",
+      "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+      "active_path": "src/shared/FullHeadProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/NoopGenerate.swift",
+      "path": "history/275ff2d5f6ed9c08/NoopGenerate.swift",
+      "sha256": "275ff2d5f6ed9c08043b7a65c748891761d51dc4f41880726ff0ea5abac84b39"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/OperatorProjection.swift",
+      "path": "history/373ae18dc8393fcb/OperatorProjection.swift",
+      "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+      "active_path": "src/shared/OperatorProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/OperatorProjectionAudit.swift",
+      "path": "history/87fa891e0ba50c0f/OperatorProjectionAudit.swift",
+      "sha256": "87fa891e0ba50c0f2c8b4282d1779a2669f75afc2b0766dd928b344f23f4d33d"
+    },
+    {
+      "origin": "runs/qwen35-composed-operator.20261130-075153-4bdbe0/source/ProbeModel.swift",
+      "path": "history/000989341746d5db/ProbeModel.swift",
+      "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+      "active_path": "src/single-operator/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/FeatureExport.swift",
+      "path": "history/994138322e8767be/FeatureExport.swift",
+      "sha256": "994138322e8767be4e32037318e12121c28ec523964f07a69e66556a09129d5a",
+      "active_path": "src/shared/FeatureExport.swift"
+    },
+    {
+      "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/FitHeads.swift",
+      "path": "history/1d878c708ab777c3/FitHeads.swift",
+      "sha256": "1d878c708ab777c37157ad5f997c8090cf702fafeb5bff143c85115765fe48e3",
+      "active_path": "src/shared/FitHeads.swift"
+    },
+    {
+      "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-definition-noop-fit.20261130-122620-365193/source/Ridge.swift",
+      "path": "history/e6c75c009baf4ca9/Ridge.swift",
+      "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+      "active_path": "src/shared/Ridge.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/EarlyFeatureExport.swift",
+      "path": "history/8d95241a5f7002d6/EarlyFeatureExport.swift",
+      "sha256": "8d95241a5f7002d6755e00f1c794af1a47fb69ffa87476f707014e3be5f73610",
+      "active_path": "src/shared/EarlyFeatureExport.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/FitHeads.swift",
+      "path": "history/38dbf43eb29c99df/FitHeads.swift",
+      "sha256": "38dbf43eb29c99dfdcd8407660b97f6f68f5841065a23409c569da0c1cb4b421"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/Ridge.swift",
+      "path": "history/e6c75c009baf4ca9/Ridge.swift",
+      "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+      "active_path": "src/shared/Ridge.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-action-features.20261130-120939-d1b0dc/source/Transport.swift",
+      "path": "history/15864b9ca9b774f9/Transport.swift",
+      "sha256": "15864b9ca9b774f9756b4492d68e94fa217b179275a767f09bc9e7c3b53971da",
+      "active_path": "src/shared/Transport.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/FullHeadProjection.swift",
+      "path": "history/2fe4e1b9dea335e5/FullHeadProjection.swift",
+      "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+      "active_path": "src/shared/FullHeadProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/OperatorLibrary.swift",
+      "path": "history/3d3d2413e40b4ed0/OperatorLibrary.swift",
+      "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+      "active_path": "src/single-operator/OperatorLibrary.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/OperatorProjection.swift",
+      "path": "history/373ae18dc8393fcb/OperatorProjection.swift",
+      "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+      "active_path": "src/shared/OperatorProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/PrefixGenerate.swift",
+      "path": "history/2e6e6ac148e60479/PrefixGenerate.swift",
+      "sha256": "2e6e6ac148e604797d043ce13b6061ec6e449951c4c63e14f8d2ed13da0d1d9c"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/PrefixSchedule.swift",
+      "path": "history/bb1f5dc07fb9b03c/PrefixSchedule.swift",
+      "sha256": "bb1f5dc07fb9b03c3ed45d5a9650f2050782147e3af6e17479a43697ad4b5870",
+      "active_path": "src/shared/PrefixSchedule.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/PrefixScheduleAudit.swift",
+      "path": "history/4f320dad8acc6db5/PrefixScheduleAudit.swift",
+      "sha256": "4f320dad8acc6db5f2caa86f225b4c66496a96628c78932c809350e4c9fb7b23"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/PrefixTypes.swift",
+      "path": "history/ac2694bbfa7f67eb/PrefixTypes.swift",
+      "sha256": "ac2694bbfa7f67eba91cf07cd6cefcd61db16816d5dd2c3da349ab4871bef1a2",
+      "active_path": "src/shared/PrefixTypes.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-prefix.20261130-085928-d152b8/source/ProbeModel.swift",
+      "path": "history/c297541fc6bfdb5e/ProbeModel.swift",
+      "sha256": "c297541fc6bfdb5ef9e9b923c1f8cbff92988f3cc5e7ecf2467c125b58bc0497",
+      "active_path": "src/single-early/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/EarlyFeatureExport.swift",
+      "path": "history/5bc07f5cf7122a15/EarlyFeatureExport.swift",
+      "sha256": "5bc07f5cf7122a1518129ca76051dc8dff99c538fb3cc1896620cb1873aa6488"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/FitHeads.swift",
+      "path": "history/38dbf43eb29c99df/FitHeads.swift",
+      "sha256": "38dbf43eb29c99dfdcd8407660b97f6f68f5841065a23409c569da0c1cb4b421"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/Ridge.swift",
+      "path": "history/e6c75c009baf4ca9/Ridge.swift",
+      "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+      "active_path": "src/shared/Ridge.swift"
+    },
+    {
+      "origin": "runs/qwen35-early-task-features.20261130-075831-2aead5/source/Transport.swift",
+      "path": "history/15864b9ca9b774f9/Transport.swift",
+      "sha256": "15864b9ca9b774f9756b4492d68e94fa217b179275a767f09bc9e7c3b53971da",
+      "active_path": "src/shared/Transport.swift"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/FullHeadProjection-unimplemented.swift",
+      "path": "history/7855c88a5f7d200b/FullHeadProjection-unimplemented.swift",
+      "sha256": "7855c88a5f7d200bc2d8d59adfc2c068bf9ff6af0e1c843daa8f32ce6ec86ffc"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/source/FullHeadAudit.swift",
+      "path": "history/fa98db393c6b33ea/FullHeadAudit.swift",
+      "sha256": "fa98db393c6b33ea087707ae8d9a5ee3ce6a03edc0fda5a67bd3b38275b5cd56"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/source/FullHeadBackend.swift",
+      "path": "history/e1e1205661e51994/FullHeadBackend.swift",
+      "sha256": "e1e1205661e51994986df3e0b615d9a141d881bbacc13e5fc06fcf7e10f12b66"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/source/FullHeadGPUAudit.swift",
+      "path": "history/e49f0ac6fd5ff5b5/FullHeadGPUAudit.swift",
+      "sha256": "e49f0ac6fd5ff5b59287ea621f43c689250f1d8282dadf475820e145b8feb55c"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/source/FullHeadProjection.swift",
+      "path": "history/2fe4e1b9dea335e5/FullHeadProjection.swift",
+      "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+      "active_path": "src/shared/FullHeadProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-full-head-cache.20261130-7677-k5nvpq/source/ProbeModel.swift",
+      "path": "history/000989341746d5db/ProbeModel.swift",
+      "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+      "active_path": "src/single-operator/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/Arguments.swift",
+      "path": "history/e29a207edfe4aef6/Arguments.swift",
+      "sha256": "e29a207edfe4aef67288aa630cd1c7b89f70a0d01c99dd8c8f33c6795c8fc5dd"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/Chat.swift",
+      "path": "history/ce620a448d51a98b/Chat.swift",
+      "sha256": "ce620a448d51a98b33e6d5969858469333e6fbb99cee411ed82a4b703b34ecf5"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/ConstraintAudit.swift",
+      "path": "history/5b3ec3ed4e0e2f03/ConstraintAudit.swift",
+      "sha256": "5b3ec3ed4e0e2f0396bc3b6359706d0e9b09661564618df53ed754177d851606"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/ExperimentTrain.swift",
+      "path": "history/8b13115164c268df/ExperimentTrain.swift",
+      "sha256": "8b13115164c268df497b890d53b9e8fadbf5c3449f31142c18481aecbfba38f4"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/LLMTool.swift",
+      "path": "history/a7946b12449a30dd/LLMTool.swift",
+      "sha256": "a7946b12449a30dda16b9f472af5b109ff2e9372502b9e6d12ca8ac012c712e7"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/ListCommands.swift",
+      "path": "history/84e0ab0abe61587a/ListCommands.swift",
+      "sha256": "84e0ab0abe61587adc984278bf599f1f693e79505f54b5ba7892f7f7775a8ffb"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/LoraCommands.swift",
+      "path": "history/6e849fd3b5ed2442/LoraCommands.swift",
+      "sha256": "6e849fd3b5ed2442a9205f23c7a12e6a2c6d2b2e5a82708e7bd245895fa56ff0"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/LossAudit.swift",
+      "path": "history/b3ee038c8e537d56/LossAudit.swift",
+      "sha256": "b3ee038c8e537d567e3e7bc8a4c0c22e6ccc955315c2b728607e0d2208a0c572"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/LossObjective.swift",
+      "path": "history/e4356c39e0054d72/LossObjective.swift",
+      "sha256": "e4356c39e0054d728ac4184c331b993b4a05ecfe583eb736ce0baadac57e106c"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/Tools.swift",
+      "path": "history/ff3ce58b877bc725/Tools.swift",
+      "sha256": "ff3ce58b877bc725bc694f8618e9a260d3a4daba1c7eb653514977df9bd08373"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/constrained/source/UpdateConstraint.swift",
+      "path": "history/b88b043df46d4c92/UpdateConstraint.swift",
+      "sha256": "b88b043df46d4c9214c49bb3f2b5402cd2a6dbfd0211c41f424f257271bc35fa"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/Arguments.swift",
+      "path": "history/e29a207edfe4aef6/Arguments.swift",
+      "sha256": "e29a207edfe4aef67288aa630cd1c7b89f70a0d01c99dd8c8f33c6795c8fc5dd"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/Chat.swift",
+      "path": "history/ce620a448d51a98b/Chat.swift",
+      "sha256": "ce620a448d51a98b33e6d5969858469333e6fbb99cee411ed82a4b703b34ecf5"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/ExperimentTrain.swift",
+      "path": "history/8d53622f5a08c08d/ExperimentTrain.swift",
+      "sha256": "8d53622f5a08c08d74ee2db2c15080b560c66bec775fa991aa5f075d868e77dd"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/LLMTool.swift",
+      "path": "history/a7946b12449a30dd/LLMTool.swift",
+      "sha256": "a7946b12449a30dda16b9f472af5b109ff2e9372502b9e6d12ca8ac012c712e7"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/ListCommands.swift",
+      "path": "history/84e0ab0abe61587a/ListCommands.swift",
+      "sha256": "84e0ab0abe61587adc984278bf599f1f693e79505f54b5ba7892f7f7775a8ffb"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/LoraCommands.swift",
+      "path": "history/6e849fd3b5ed2442/LoraCommands.swift",
+      "sha256": "6e849fd3b5ed2442a9205f23c7a12e6a2c6d2b2e5a82708e7bd245895fa56ff0"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/LossAudit.swift",
+      "path": "history/b3ee038c8e537d56/LossAudit.swift",
+      "sha256": "b3ee038c8e537d567e3e7bc8a4c0c22e6ccc955315c2b728607e0d2208a0c572"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/LossObjective.swift",
+      "path": "history/e4356c39e0054d72/LossObjective.swift",
+      "sha256": "e4356c39e0054d728ac4184c331b993b4a05ecfe583eb736ce0baadac57e106c"
+    },
+    {
+      "origin": "runs/qwen35-loss-normalization.c0jOmx/source/Tools.swift",
+      "path": "history/ff3ce58b877bc725/Tools.swift",
+      "sha256": "ff3ce58b877bc725bc694f8618e9a260d3a4daba1c7eb653514977df9bd08373"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/FitHeads-first-draft.swift",
+      "path": "history/016578ea38e9f50b/FitHeads-first-draft.swift",
+      "sha256": "016578ea38e9f50bb1ada235a492962f41967aeb4afa90f061bb318c65250a3c"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/Ridge-unimplemented.swift",
+      "path": "history/54e90b9da7645887/Ridge-unimplemented.swift",
+      "sha256": "54e90b9da7645887f226db309e6024461449b92559d454fd7c4ad2e95118045f"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/FeatureExport.swift",
+      "path": "history/994138322e8767be/FeatureExport.swift",
+      "sha256": "994138322e8767be4e32037318e12121c28ec523964f07a69e66556a09129d5a",
+      "active_path": "src/shared/FeatureExport.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/FitHeads.swift",
+      "path": "history/1d878c708ab777c3/FitHeads.swift",
+      "sha256": "1d878c708ab777c37157ad5f997c8090cf702fafeb5bff143c85115765fe48e3",
+      "active_path": "src/shared/FitHeads.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/NoopGenerate.swift",
+      "path": "history/69e443a95b799635/NoopGenerate.swift",
+      "sha256": "69e443a95b7996359467f00d25ef0d1edbffa370fdbfeafaa6114acbb1e8927a"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/NoopHeadAudit.swift",
+      "path": "history/7a680ca135599aa2/NoopHeadAudit.swift",
+      "sha256": "7a680ca135599aa22098afff0896a2816d9a68f395d0698e24665ec2869c52dd"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/Ridge.swift",
+      "path": "history/e6c75c009baf4ca9/Ridge.swift",
+      "sha256": "e6c75c009baf4ca90a7e341958d10baf629a3086b3293191744deefa9365542d",
+      "active_path": "src/shared/Ridge.swift"
+    },
+    {
+      "origin": "runs/qwen35-noop-head.20261129-81821-1simcif/source/RidgeAudit.swift",
+      "path": "history/260f848a0b95220e/RidgeAudit.swift",
+      "sha256": "260f848a0b95220ee3a575521729a3af014702ef3ab9e4689fb0da09faefa6f6"
+    },
+    {
+      "origin": "runs/qwen35-output-head-fixed.20261129-28435-1dttwxq/source/AblationBackend.swift",
+      "path": "history/f22792c25ab317b7/AblationBackend.swift",
+      "sha256": "f22792c25ab317b79bc2c171a77aca21b840241aaead73444600994c77e3e010"
+    },
+    {
+      "origin": "runs/qwen35-output-head-fixed.20261129-28435-1dttwxq/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-output-head-fixed.20261129-28435-1dttwxq/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-output-head-fixed.20261129-28435-1dttwxq/source/OutputProjection.swift",
+      "path": "history/80eb1b5026c83ef4/OutputProjection.swift",
+      "sha256": "80eb1b5026c83ef4f00342ad38b125106ba3dbaa36a5480f2b8ab862b6df0c37"
+    },
+    {
+      "origin": "runs/qwen35-output-head-fixed.20261129-28435-1dttwxq/source/ProbeModel.swift",
+      "path": "history/aeb40bfee1b04c4e/ProbeModel.swift",
+      "sha256": "aeb40bfee1b04c4e8eeb76d4708ee31cb2e7a4ff1e1c4ed8efbb9f654768484f"
+    },
+    {
+      "origin": "runs/qwen35-output-head-fixed.20261129-28435-1dttwxq/source/ProjectionAudit.swift",
+      "path": "history/820d09e447ff7048/ProjectionAudit.swift",
+      "sha256": "820d09e447ff7048d33c973c03e09b7280ad78a9cc7262321efedda23f333e5c"
+    },
+    {
+      "origin": "runs/qwen35-output-head.20261129-98771-hbvg80/source/AblationBackend.swift",
+      "path": "history/f22792c25ab317b7/AblationBackend.swift",
+      "sha256": "f22792c25ab317b79bc2c171a77aca21b840241aaead73444600994c77e3e010"
+    },
+    {
+      "origin": "runs/qwen35-output-head.20261129-98771-hbvg80/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-output-head.20261129-98771-hbvg80/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-output-head.20261129-98771-hbvg80/source/OutputProjection.swift",
+      "path": "history/4f5e37a6aff063da/OutputProjection.swift",
+      "sha256": "4f5e37a6aff063dac01c41c9b622c033c3eb23eeb66dc852a4a1e112e2e2ab59"
+    },
+    {
+      "origin": "runs/qwen35-output-head.20261129-98771-hbvg80/source/ProbeModel.swift",
+      "path": "history/aeb40bfee1b04c4e/ProbeModel.swift",
+      "sha256": "aeb40bfee1b04c4e8eeb76d4708ee31cb2e7a4ff1e1c4ed8efbb9f654768484f"
+    },
+    {
+      "origin": "runs/qwen35-output-head.20261129-98771-hbvg80/source/ProjectionAudit.swift",
+      "path": "history/cdfff14c2dd8f71a/ProjectionAudit.swift",
+      "sha256": "cdfff14c2dd8f71aa4f823e2d8a5a14988e0ec1746e69b59bf973db30d0c97f1"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/RJPPBackend-prefill-first-draft.swift",
+      "path": "history/5885233ca128c24f/RJPPBackend-prefill-first-draft.swift",
+      "sha256": "5885233ca128c24fc50cc4225d0786ce97b43595433778fa37017d7f7f49c99f"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/norm-reference-order/source/NormOrder.swift",
+      "path": "history/853591e75b69d1d7/NormOrder.swift",
+      "sha256": "853591e75b69d1d76e57f99a788fbf71ae6fb0cf9e46e89189c2983610f45527"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/norm-reference-order/source/NormOrderAudit.swift",
+      "path": "history/0b40c588bb11588c/NormOrderAudit.swift",
+      "sha256": "0b40c588bb11588cf89d17ad2d38c172b8f9c1e8fa45d9367530c331c7c4477f"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/norm-reference-order/source/NormOrderCheck.swift",
+      "path": "history/52c03dcd48a286a4/NormOrderCheck.swift",
+      "sha256": "52c03dcd48a286a4b3ed921b683d135552bbb21864df3a8ac6cc7d08de77153f"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/Backend.swift",
+      "path": "history/39d5fecef08315f8/Backend.swift",
+      "sha256": "39d5fecef08315f8a268ea59675b2a4d102fa04abd606c4388f6e8d6349d8b23"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/FP32Readout.swift",
+      "path": "history/792fa0ea3310b5b1/FP32Readout.swift",
+      "sha256": "792fa0ea3310b5b1208ca931dcaec0a54ac45d9c7f6371081fd486a4e2eb05f8"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/MapNormDiagnosis.swift",
+      "path": "history/0e30d3d736bd2c8e/MapNormDiagnosis.swift",
+      "sha256": "0e30d3d736bd2c8ef95194762e517b02e70fe2492f5a71630dfcc9c893f271da"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/MapsAudit.swift",
+      "path": "history/d8db6221c3de1272/MapsAudit.swift",
+      "sha256": "d8db6221c3de1272a7cdb3306382c931d45d2aa59803bdfa40bcaa2cc2418401"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/MapsAuditDetails.swift",
+      "path": "history/8dff09d0c426bda7/MapsAuditDetails.swift",
+      "sha256": "8dff09d0c426bda72dc9bddba0725adc96c55301bcfae8e2ed1bc22f70831b2c"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/ProbeModel.swift",
+      "path": "history/ee74d7d8b4eb0499/ProbeModel.swift",
+      "sha256": "ee74d7d8b4eb0499764eb9def931a42e11de19cfd94db3cb4658a1834de26c38",
+      "active_path": "src/feature-export/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/RJPPBackend.swift",
+      "path": "history/7ba9ab86341e0539/RJPPBackend.swift",
+      "sha256": "7ba9ab86341e0539cb00d14b259d4de207a6e5be34a2fe5b0a42bd411c091d13"
+    },
+    {
+      "origin": "runs/qwen35-rjpp-reader.20261129-9122-60izao/source/ReadoutAudit.swift",
+      "path": "history/f6a5185b9306f0c7/ReadoutAudit.swift",
+      "sha256": "f6a5185b9306f0c7301b93038ccc9820796064af06b5bb5de26984b837e90dce"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyAudit.swift",
+      "path": "history/e8a54f1da8c5c0b0/DirectEarlyAudit.swift",
+      "sha256": "e8a54f1da8c5c0b0528f946aacd6730b703b701b80e10c505b7b4925a1910e6c"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyOperator.swift",
+      "path": "history/4a61c1b4e254c6be/DirectEarlyOperator.swift",
+      "sha256": "4a61c1b4e254c6be4e6bbd577e7a750e3a5d7adc386688e42d727cbc68ba3904",
+      "active_path": "src/shared/DirectEarlyOperator.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/DirectEarlyRequest.swift",
+      "path": "history/cc3fe28b99ecf3c0/DirectEarlyRequest.swift",
+      "sha256": "cc3fe28b99ecf3c0a25a8e4d5edc8e7f8bcc41b25b29b573acdbe9367b013640",
+      "active_path": "src/shared/DirectEarlyRequest.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/FullHeadProjection.swift",
+      "path": "history/2fe4e1b9dea335e5/FullHeadProjection.swift",
+      "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+      "active_path": "src/shared/FullHeadProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorLibrary.swift",
+      "path": "history/3d3d2413e40b4ed0/OperatorLibrary.swift",
+      "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+      "active_path": "src/single-operator/OperatorLibrary.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/OperatorProjection.swift",
+      "path": "history/373ae18dc8393fcb/OperatorProjection.swift",
+      "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+      "active_path": "src/shared/OperatorProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixGenerate.swift",
+      "path": "history/2e6e6ac148e60479/PrefixGenerate.swift",
+      "sha256": "2e6e6ac148e604797d043ce13b6061ec6e449951c4c63e14f8d2ed13da0d1d9c"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixLibrary.swift",
+      "path": "history/08a105797191d010/PrefixLibrary.swift",
+      "sha256": "08a105797191d010380501b9bd8fe0df903e1d1f12c764af968126f96eef8a12",
+      "active_path": "src/shared/PrefixLibrary.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixSchedule.swift",
+      "path": "history/bb1f5dc07fb9b03c/PrefixSchedule.swift",
+      "sha256": "bb1f5dc07fb9b03c3ed45d5a9650f2050782147e3af6e17479a43697ad4b5870",
+      "active_path": "src/shared/PrefixSchedule.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixScheduleAudit.swift",
+      "path": "history/4f320dad8acc6db5/PrefixScheduleAudit.swift",
+      "sha256": "4f320dad8acc6db5f2caa86f225b4c66496a96628c78932c809350e4c9fb7b23"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/PrefixTypes.swift",
+      "path": "history/ac2694bbfa7f67eb/PrefixTypes.swift",
+      "sha256": "ac2694bbfa7f67eba91cf07cd6cefcd61db16816d5dd2c3da349ab4871bef1a2",
+      "active_path": "src/shared/PrefixTypes.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-early.20261130-103557-8b4fb6/source/ProbeModel.swift",
+      "path": "history/c297541fc6bfdb5e/ProbeModel.swift",
+      "sha256": "c297541fc6bfdb5ef9e9b923c1f8cbff92988f3cc5e7ecf2467c125b58bc0497",
+      "active_path": "src/single-early/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/Common.swift",
+      "path": "history/d9c4186554f05591/Common.swift",
+      "sha256": "d9c4186554f05591ed32fe2d62b40036586bffaa7b29d05faa23d2c854716ee4",
+      "active_path": "src/shared/Common.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/FullHeadProjection.swift",
+      "path": "history/2fe4e1b9dea335e5/FullHeadProjection.swift",
+      "sha256": "2fe4e1b9dea335e589cb06edf2fb04f79ae94d464a9af59e8d174a4432c5f25d",
+      "active_path": "src/shared/FullHeadProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/GatedDelta.swift",
+      "path": "history/d768511625785621/GatedDelta.swift",
+      "sha256": "d768511625785621056b51f789c82012403c85c5f064e7ae42d8b7fbcaed745d",
+      "active_path": "src/shared/GatedDelta.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopFeature.swift",
+      "path": "history/3db31667c855681a/NoopFeature.swift",
+      "sha256": "3db31667c855681ad1e5a772f2c99e8826da8130a2c8e4ff43d61ba1858eb45f",
+      "active_path": "src/shared/NoopFeature.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/NoopHead.swift",
+      "path": "history/532423804e30af68/NoopHead.swift",
+      "sha256": "532423804e30af68cb8960be0a0e0b703037131af06ac445308cf598aadcc431",
+      "active_path": "src/shared/NoopHead.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorLibrary.before-optional-cache.swift",
+      "path": "history/20d8acb857105986/OperatorLibrary.before-optional-cache.swift",
+      "sha256": "20d8acb857105986d23b19d4d830abc4aa4f0c631f668df40624d6d96d0030b3"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorLibrary.swift",
+      "path": "history/3d3d2413e40b4ed0/OperatorLibrary.swift",
+      "sha256": "3d3d2413e40b4ed05492f49663fe04696e9d5b0463a0a951fd7345c7c3d3ab30",
+      "active_path": "src/single-operator/OperatorLibrary.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/OperatorProjection.swift",
+      "path": "history/373ae18dc8393fcb/OperatorProjection.swift",
+      "sha256": "373ae18dc8393fcb6bd989c93d45fc0b35fc16d01baf347c0ffe3c259e70845c",
+      "active_path": "src/shared/OperatorProjection.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/ProbeModel.swift",
+      "path": "history/000989341746d5db/ProbeModel.swift",
+      "sha256": "000989341746d5db428803c66b939a1ff73c9bdce2c66028e24eb7f4ec7b03f9",
+      "active_path": "src/single-operator/ProbeModel.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleOperator.swift",
+      "path": "history/ef3f6f5e8f89e09b/SingleOperator.swift",
+      "sha256": "ef3f6f5e8f89e09bfc530db7c65fe2fc44c786cffb86266016bff6728408332b",
+      "active_path": "src/shared/SingleOperator.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleRequest.swift",
+      "path": "history/8d704880c23d3607/SingleRequest.swift",
+      "sha256": "8d704880c23d36077ed5fb8a53879f4fcac978855ada9c6d77efe637e1cb0bd2",
+      "active_path": "src/shared/SingleRequest.swift"
+    },
+    {
+      "origin": "runs/qwen35-single-operator.20261130-081202-f403c4/source/SingleRequestAudit.swift",
+      "path": "history/efdaaf0af9e4c9f7/SingleRequestAudit.swift",
+      "sha256": "efdaaf0af9e4c9f750813b3ec0e125bb0bb73e95d3027f580e26ef000e471bef"
+    }
+  ],
+  "unique_sources": 86,
+  "primary_source_files": 198,
+  "history_is_not_active_build_input": true,
+  "private_path_history": [
+
+  ]
+}

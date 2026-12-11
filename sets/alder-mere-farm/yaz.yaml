@@ -1,0 +1,7 @@
+version: 1
+world: alder-mere-farm
+scene: farm.yaml
+cameras:
+  overview: {name: overview, scene: farm.yaml}
+  yard: {name: yard, scene: farm.yaml}
+  shore: {name: shore, scene: farm.yaml}

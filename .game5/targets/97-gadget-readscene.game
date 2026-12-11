@@ -1,0 +1,1 @@
+gadget-readscene . :: go -C door build -trimpath -o ../bin/gadget-readscene ./contrib/local-model/gadget-transfer/readscene

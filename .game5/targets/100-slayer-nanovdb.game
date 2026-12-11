@@ -1,0 +1,2 @@
+# Build a separate Slayer binary with the optional NanoVDB file backend.
+slayer-nanovdb . :: go -C door build -tags nanovdb -o ../bin/slayer-nanovdb ./cmd/slayer

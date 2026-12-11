@@ -1,0 +1,2 @@
+catalogue-inventory . :: go -C door build -o ../bin/slayer ./cmd/slayer
+catalogue-inventory . :: bin/slayer catalogue inventory

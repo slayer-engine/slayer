@@ -1,0 +1,75 @@
+# skyglow, reduced: the street of skyglow-air.yaml in clear air. there is no
+# air in the set, so nothing scatters the city's light: the sky is black.
+# places are metres: x east, y north, z up.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: skyglow, clear air
+  light: ambient
+  film:
+    rays: 1
+    wide: 60
+    exposure: 0.7
+    print:
+      knee: 0.7
+      top: 8
+      source: eye
+  cameras:
+    street:
+      title: "the street, from the south, looking north"
+      location:
+        at: [0, -200, 30]
+      orientation:
+        look_at: [0, 100, 60]
+  world:
+    materials:
+      concrete:
+        colour: {srgb_linear: [0.06, 0.06, 0.065]}
+        source: eye
+      asphalt:
+        colour: {srgb_linear: [0.03, 0.03, 0.032]}
+        source: eye
+      sign-pink:
+        glow: {srgb_linear: [12, 1, 5]}
+        source: eye
+      windows:
+        glow: {srgb_linear: [6, 3.3, 1.2]}
+        source: eye
+    boxes:
+      ground:
+        material: asphalt
+        middle: [0, 0, -1]
+        size: [4000, 4000, 2]
+        source: eye
+      west-1:
+        material: concrete
+        middle: [-20, -65, 45]
+        size: [30, 30, 90]
+        source: eye
+      east-1:
+        material: concrete
+        middle: [30, -85, 35]
+        size: [30, 30, 70]
+        source: eye
+      w1-sign:
+        material: sign-pink
+        middle: [-20, -80.3, 70]
+        size: [22, 0.6, 30]
+        source: eye
+      w1-windows:
+        material: windows
+        middle: [-20, -80.3, 35]
+        size: [24, 0.6, 30]
+        source: eye
+    lamps:
+      west-lamp-1:
+        at: [-3, -150, 9]
+        temperature: 2200
+        strength: 600
+        radius: 0.3
+        source: eye
+      east-lamp-1:
+        at: [13, -130, 9]
+        temperature: 2200
+        strength: 600
+        radius: 0.3
+        source: eye

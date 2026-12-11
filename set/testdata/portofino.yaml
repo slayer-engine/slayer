@@ -1,0 +1,61 @@
+# the stands of a hillside above a harbour, for the steepest tests: two
+# stands of trees that say how steep a slope they may grow on, and one
+# stand of terraces laid by a habit, which may not say it.
+scene:
+  name: portofino steepest
+  seed: 1
+  light: sun
+  air: earth
+  location:
+    lat: 44.3022
+    lon: 9.2118
+  date: "2026-06-21"
+  timeofday: 730
+  utc-offset: {value: 2, unit: h}
+  terrain:
+    from: copernicus-glo30-n44-e009
+    lat: 44.30445
+    lon: 9.21055
+    across: 2400
+    down: 1700
+    step: 5
+    sea: {value: 0.5, unit: m}
+    made: {seed: 44}
+  film:
+    width: 160
+    height: 90
+    rays: 1
+    wide: 50
+    print:
+      knee: 0.7
+      top: 8
+      source: eye
+  cameras:
+    headland:
+      title: "from the east headland, 15 m over its slope, looking west across the harbour"
+      wide: 55
+      location:
+        at: [1480, -1050, 58.5]
+      orientation:
+        look_at: [1240, -1060, 3]
+  recipes:
+    plant-erica-arborea: {plant: {family: seasonal,species: erica-arborea}}
+    plant-quercus-ilex: {plant: {family: seasonal,species: quercus-ilex}}
+  set:
+    things:
+      the south foot: {kind: human-scale-2m, seed: 1, east: 1345, north: 589}
+    stands:
+      the head:
+        kind: terrace-portofino
+        habit: contour
+        count: 6
+        seed: 11
+        complexity: demo
+        within: {of: the south foot, from: 0, to: 360, near: 0, far: 400}
+        climb:
+          rows: 3
+          runs: 2
+          lane: {value: 3, unit: m}
+          door: downhill
+      holm oaks a: {recipe: plant-quercus-ilex, count: 5000, seed: 501, complexity: clumps, above: 30, below: 700, steepest: 0.8, within: {of: the south foot, from: 0, to: 360, near: 150, far: 1200}}
+      tree heath a: {recipe: plant-erica-arborea, count: 2500, seed: 511, complexity: clumps, above: 40, below: 700, steepest: 1.2, within: {of: the south foot, from: 0, to: 360, near: 150, far: 1200}}

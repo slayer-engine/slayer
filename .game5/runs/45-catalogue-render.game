@@ -1,0 +1,2 @@
+catalogue-render . :: go -C door build -o ../bin/slayer ./cmd/slayer
+catalogue-render . :: bin/slayer catalogue render

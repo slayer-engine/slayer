@@ -1,0 +1,182 @@
+# Inside the stillhouse on the autumn equinox at 15:30, the sun in the
+# south-west: the oak hall, its glass and its four stills. A study: the
+# ground, the sea, the stillhouse and everything in it are
+# distillery.yaml's, cut to what the room needs, and its three cameras are
+# the set's the-hall, the-stills-close and the-hall-from-the-door.
+#
+# The warehouse, the arbor, the plants and the sea stacks are left out:
+# the warehouse stands north of the house and the rest 100 m west and
+# 65 m down, none between the room and a sun in the south-west.
+#
+# A copy of the sets' study with its files, the hall's oak in the woods
+# book's measured finishes (stillhouse-hall.yaml says which).
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: the stillhouse hall, 23 September at 17:30
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  # 17:30, not 15:30: at 15:30 the sun lands on the floor out of the
+  # cameras' view; at 17:30 it lies across the floor in warm stripes
+  # through the west glazing and on the stills (the hall-light study).
+  timeofday: 1730
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  recipes:
+    stillhouse terrace: {gadget-assembly: {file: stillhouse-terrace.yaml, component: assembled}}
+    stillhouse hall: {gadget-assembly: {file: stillhouse-hall.yaml, component: assembled}}
+    stillhouse glass: {gadget-assembly: {file: stillhouse-glass.yaml, component: assembled}}
+    wash still: {gadget-assembly: {file: wash-still.yaml, component: assembled}}
+    spirit still: {gadget-assembly: {file: spirit-still.yaml, component: assembled}}
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+      building:
+        colour: {srgb_linear: [0.2, 0.2, 0.2]}
+        source: "a stand-in: every cube's colour is its paint"
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+    voxels:
+      the stillhouse:
+        file: assets/stillhouse.vox
+        at: [1775, 1340, 225.0]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        smooth: [2]
+        source: "carved from assets/stillhouse.yaml; ground under its walls 213.5 to 218.0 m (measured), floor at 218.5 m, box 16 m tall"
+  set:
+    things:
+      the stillhouse's terrace:
+        recipe: stillhouse terrace
+        seed: 1
+        heading: {value: 103, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.3, unit: m}
+      the stillhouse's oak:
+        recipe: stillhouse hall
+        seed: 1
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.5, unit: m}
+      the stillhouse's glass:
+        recipe: stillhouse glass
+        seed: 1
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 225.0, unit: m}
+      wash still 1:
+        recipe: wash still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1770.952, unit: m}
+          north: {value: 1334.469, unit: m}
+          up: {value: 218.523, unit: m}
+      spirit still 1:
+        recipe: spirit still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1771.897, unit: m}
+          north: {value: 1338.561, unit: m}
+          up: {value: 218.523, unit: m}
+      wash still 2:
+        recipe: wash still
+        seed: 2
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1772.842, unit: m}
+          north: {value: 1342.654, unit: m}
+          up: {value: 218.523, unit: m}
+      spirit still 2:
+        recipe: spirit still
+        seed: 2
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1773.786, unit: m}
+          north: {value: 1346.746, unit: m}
+          up: {value: 218.523, unit: m}
+  film:
+    width: 1080
+    height: 960
+    # four rays, not two, against the grain one bounce leaves indoors
+    rays: 4
+    wide: 70
+    # one diffuse bounce: the sunlit floor and oak light what the sun and
+    # sky do not reach, and the copper mirrors a lit room
+    bounces: 1
+    meter: {most: 4}
+  cameras:
+    the-hall:
+      title: "from the catwalk at the stillhouse's north end, eye height, down the length of the hall across the four stills toward the glazed south gable"
+      wide: 80
+      location: {at: [1780.517, -1052.550, 223.673]}
+      orientation: {look_at: [1771.492, -1060.524, 219.7]}
+    the-stills-close:
+      title: "at eye height between the middle two stills, the south pair's spirit still large in frame, a west window behind it"
+      wide: 60
+      location: {at: [1773.928, -1059.753, 220.173]}
+      orientation: {look_at: [1771.897, -1061.439, 220.4]}
+    the-hall-from-the-door:
+      title: "inside the north door, eye height, the whole room: the stills along the west windows, the catwalk on the east wall, the south gable at the end"
+      wide: 80
+      location: {at: [1778.209, -1052.325, 220.173]}
+      orientation: {look_at: [1772.841, -1068.020, 221.0]}

@@ -1,0 +1,1 @@
+cassini-huygens-build . :: go -C door build -p=1 -o ../bin/cassini-huygens-slayer ./cmd/slayer

@@ -1,0 +1,251 @@
+# a flight of terraces on the distillery's hillside, corn on the treads:
+# the study of terraced ground built as terraces are, a dry-stone wall
+# along each step's downhill edge holding back earth cut from the uphill
+# part and filled behind it until the tread is level, topsoil on the tread.
+#
+# the terrain block is the distillery's, as it stood on 3 December. the
+# flight stands south of the stair from the arbor (east 1671.9, north
+# 1323.5) up to the buildings' yard (about east 1770, north 1345): the
+# stair's way up the slope is u = (0.9768, 0.2141), east and north, and
+# the way along the slope south of it s = (0.2141, -0.9768). the flight is
+# the ground from 5 to 65 m along s and 10 to 70 m up u from the arbor,
+# 60 m wide; each place below is the arbor plus a s and b u, said (a, b).
+#
+# nothing else stands on it but people for scale and for the cameras.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: terraces of corn on the hillside
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  # the maize study's day and hour: the corn tasselled and green, the sun
+  # high enough to light the walls' faces
+  date: "2026-07-30"
+  timeofday: 1400
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    # the hills of the Faroes are flood basalt, flow on flow, so every
+    # face steeper than 1 in 2 is stepped in ledges a few metres apart
+    # (beds) and cut by gullies (flutes): picked by eye, to read as the
+    # stepped green hillsides of Vágar under the 30 m posts.
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          # picked: the Faroes' hillsides carry grass up to about 50
+          # degrees, a slope of 1.2, before the basalt shows (recalled from
+          # photographs of Vágar, not cited), so the flight's graded banks
+          # draw green, not rock-grey
+          slope: {until: 1.2, blend: 0.3}
+    # the stones the walls are stacked of, and a few lying on the slope
+    # about the camera: all picked.
+    strew:
+      density: 0.3
+      sizes:
+        smallest: {value: 0.05, unit: m}
+        largest: {value: 0.5, unit: m}
+        power: 2.5
+      steep: {flat: 0.1, from: 0.5, until: 1.5, uphill: {value: 5, unit: m}}
+      reach: 60
+      sink: {least: 0.2, most: 0.4}
+      colours:
+        - [0.07, 0.07, 0.065]
+        - [0.09, 0.085, 0.08]
+        - [0.055, 0.053, 0.05]
+      source: "picked: the distillery's basalt material (by eye) and its rock layer, and one a little darker, for a wall of field stone"
+      seed: 7
+    terraces:
+      the corn terraces:
+        # (5, 10), (65, 10), (65, 70), (5, 70)
+        outline:
+          - [1682.74, 1320.76]
+          - [1695.58, 1262.14]
+          - [1754.20, 1274.98]
+          - [1741.36, 1333.60]
+        # picked: a tread four metres deep, room for five rows of corn;
+        # the rise is this times the slope's mean over the outline
+        tread: {value: 4, unit: m}
+        # picked: one in five, about what a dry-stone retaining face leans
+        batter: 0.2
+        # picked: field stones a hand's span and more, the cope half again
+        stone: {value: 0.4, unit: m}
+        cope: {value: 0.6, unit: m}
+        # picked: the margin leans off the natural ground at most two in
+        # five, so it is the rise over that, about 7.3 m: wide enough to
+        # take a whole rise, and leaving some 45 m of the 60 for corn
+        grade: 0.4
+        soil:
+          name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "the distillery's grass: scene/swatches Earth.Grass darkened by eye"
+        tilled:
+          name: tilled earth
+          reflectance: [0.07, 0.05, 0.035]
+          source: "picked: a dark moist loam turned for a crop, by eye darker than the basalt rock and browner"
+          mottle: {span: 0.5, alternate: [0.09, 0.065, 0.045]}
+        # water led down the flight as on the Inca andenes of Tipón and
+        # Pisac: a channel along each tread at the foot of the wall over
+        # it, a spout through the wall below at its downstream end, the
+        # ends alternating. the head is a spring above the flight's north
+        # top corner, (10, 75); the outfall below its south foot, (60, 5).
+        water:
+          head: [1747.30, 1329.79]
+          outfall: [1689.63, 1265.96]
+          # picked: a hand-span and more wide, half that deep, the water
+          # a little over half way up; recalled as about the size of the
+          # stone channels on the terraces at Tipón and Moray, not cited
+          width: {value: 0.3, unit: m}
+          depth: {value: 0.15, unit: m}
+          flow: {value: 0.08, unit: m}
+          # picked: one in two hundred; recalled that Inca field channels
+          # ran at about a percent or gentler, not cited
+          fall: 0.005
+          # picked: a spout stone standing a hand's width past the wall,
+          # recalled from Tipón's falls, not cited
+          spout: {value: 0.2, unit: m}
+          lining:
+            name: dressed basalt
+            reflectance: [0.09, 0.085, 0.08]
+            source: "picked: the strew's basalt colour, the walls' stone, dressed for a channel's lining"
+  set:
+    things:
+      # people for scale and for the cameras: beside the flight's north
+      # edge on the slope (0, 40), at its south end (58, 40), below its
+      # foot (35, 4), in its middle (35, 40) and near its top (35, 66)
+      the near mark: {kind: human-scale-2m, seed: 1, east: 1710.97, north: 1332.06}
+      the far mark: {kind: human-scale-2m, seed: 2, east: 1723.39, north: 1275.41}
+      the foot mark: {kind: human-scale-2m, seed: 3, east: 1683.30, north: 1290.17}
+      the heart mark: {kind: human-scale-2m, seed: 4, east: 1718.46, north: 1297.88}
+      # for the water's cameras: three metres on past tread 10's spout
+      # along its channel, and in the south margin under that spout
+      the spout mark: {kind: human-scale-2m, seed: 6, east: 1720.13, north: 1273.61}
+      the drops mark: {kind: human-scale-2m, seed: 7, east: 1720.60, north: 1275.00}
+      the top mark: {kind: human-scale-2m, seed: 5, east: 1743.86, north: 1303.44}
+    fields:
+      the corn:
+        crop: {species: zea-mays}
+        # the flight's own outline: over terraces the rows run along each
+        # tread's contour, and the heading below is not used
+        corners:
+          - [1682.74, 1320.76]
+          - [1695.58, 1262.14]
+          - [1754.20, 1274.98]
+          - [1741.36, 1333.60]
+        rows:
+          heading: {value: 15, unit: deg}
+          spacing: {value: 0.76, unit: m}
+        spacing: {value: 0.17, unit: m}
+        near: {value: 12, unit: m}
+        far: {value: 40, unit: m}
+        seed: 3
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 55
+  cameras:
+    # placed from the draw's notes of 3 December: the channel on tread 10
+    # runs from (1725.66, 1322.52) south to its spout at (1720.47,
+    # 1276.59); the spouts at the flight's south end stand at (1702.98,
+    # 1273.29), (1711.82, 1274.92), (1720.47, 1276.59), (1729.12, 1278.18)
+    # and (1737.76, 1279.69), up the hill
+    along:
+      # the camera over tread 10's channel 3 m from its north end
+      # (1725.32, 1319.54), looking along it to the spout mark three metres
+      # past its spout
+      title: "at eye height over the channel along tread 10, looking south along the water to its spout at the far end"
+      wide: 50
+      location:
+        loc_relative:
+          object: the spout mark
+          standoff_x: 5.19
+          standoff_y: 45.93
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the spout mark, alpha: -2}
+    drops:
+      # the camera over tread 9's channel at (1719.86, 1280.64), four
+      # metres short of where tread 10's spout falls into it, looking at
+      # the spout and tipped up. a first place in the south margin stood
+      # against a tapering wall and saw no spout
+      title: "at eye height over tread 9's channel below the drop from tread 10, looking up at the spout and the water falling from it"
+      wide: 60
+      location:
+        loc_relative:
+          object: the drops mark
+          standoff_x: -0.74
+          standoff_y: 5.64
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the drops mark, alpha: 15}
+    across:
+      # the camera at (-2, 42), so the mark stands off to its right and
+      # out of the view
+      title: "at eye height on the slope beside the flight's north edge (-2, 42), looking south along the contour across the flight, the walls rising on the left and falling away on the right"
+      wide: 60
+      location:
+        loc_relative:
+          object: the near mark
+          standoff_x: 1.53
+          standoff_y: 2.38
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the far mark, alpha: -3}
+    below:
+      # the camera at (38, 1), so the mark stands off to its left and out
+      # of the view
+      title: "at eye height below the flight's foot (38, 1), looking up the flight's middle toward its top"
+      wide: 60
+      location:
+        loc_relative:
+          object: the foot mark
+          standoff_x: -2.29
+          standoff_y: -3.57
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the heart mark, alpha: 20}
+    beside:
+      # the camera at (-1, 14), six metres outside the flight's north side
+      # near its foot, turned toward the near mark (0, 40) up the slope and
+      # tipped up 25 degrees, under the slope's 36, so it looks along the
+      # ground; the side runs up the view from the right edge toward the
+      # middle, the treads and their tapering walls on its right. a camera
+      # standing off a mark points to one; it cannot look at a place
+      title: "at eye height beside the flight's north side near its foot (-1, 14), looking up along the side, the margin and the tapering walls on the right"
+      wide: 60
+      location:
+        loc_relative:
+          object: the near mark
+          standoff_x: -25.61
+          standoff_y: -4.59
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the near mark, alpha: 25}
+    plan:
+      title: "straight down from about 110 m over the flight's middle, north up"
+      wide: 50
+      location: {at: [1718.46, -1102.12, 280]}
+      orientation: {look_at: [1718.46, -1101.12, 0]}

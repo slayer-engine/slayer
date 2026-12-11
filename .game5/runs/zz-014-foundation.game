@@ -1,0 +1,19 @@
+prima-build . :: go -C door build -p=1 -o ../bin/slayer ./cmd/slayer
+soho-proof-build . :: go -C door build -p=1 -o ../bin/soho-slayer ./cmd/slayer
+check-soho-schema . :: go test -p=1 ./set -run ^TestSOHOPassesBothSetSchemasAndResolvesToAMaker -count=1 -timeout=120s
+format-soho-schema . :: gofmt -w set/human_scale_schema_test.go
+build-mariner-proof . :: go -C door build -p=1 -o ../bin/mariner-slayer ./cmd/slayer
+cassini-huygens-build . :: go -C door build -p=1 -o ../bin/cassini-huygens-slayer ./cmd/slayer
+check-cassini-schema . :: go test -p=1 ./set -run ^TestCassiniKindPassesBothSetSchemasAndResolvesToAMaker -count=1 -timeout=120s
+format-cassini-schema . :: gofmt -w set/human_scale_schema_test.go
+check-cassini-all-schemas . :: go test -p=1 ./set -run PassesBothSetSchemasAndResolvesToAMaker -count=1 -timeout=120s
+new-horizons-build . :: go -C door build -p=1 -o ../bin/new-horizons-slayer ./cmd/slayer
+check-new-horizons-schema . :: go test -p=1 ./set -run ^TestNewHorizonsPassesBothSetSchemasAndResolvesToAMaker -count=1 -timeout=120s
+format-new-horizons-schema . :: gofmt -w set/human_scale_schema_test.go
+check-nh-vtad-schema . :: go test -p=1 ./set -run ^TestNewHorizonsVTADPassesBothSetSchemasAndResolvesToAMaker -count=1 -timeout=120s
+format-nh-vtad-schema . :: gofmt -w set/human_scale_schema_test.go
+build-jimo-proof . :: go -C door build -p=1 -o ../bin/jimo-slayer ./cmd/slayer
+check-bronze-metal . :: go test -tags=draw -p=1 -count=1 -v ./gpu -run ^TestMetalNickelAluminiumBronzeEstimateMatchesCPU$ -timeout=180s
+check-propeller-dispersal . :: go test -p=1 -count=1 ./set ./stage ./gpu -run Propeller|Vapor -timeout=180s
+check-propeller-dispersal-metal . :: go test -tags=draw -p=1 -count=1 -v ./gpu -run Propeller -timeout=180s
+check-propeller-source-contract . :: go test -p=1 -count=1 ./gpu -run NoOpticsShaderSource|Propeller -timeout=180s

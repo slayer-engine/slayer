@@ -1,0 +1,14 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene:
+  named: mosasaur-reef
+  with:
+    camera: wide
+    shelf: true
+    light: earth
+    surface: waves
+renderer: cpu
+film: {width: 480, height: 288, rays: 1, exposure: 4.7}
+fps: 6
+duration: {value: 3, unit: s}
+outputs:
+  movie: mosasaur-shelf-motion.mp4

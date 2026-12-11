@@ -1,0 +1,1 @@
+build-mariner-proof . :: go -C door build -p=1 -o ../bin/mariner-slayer ./cmd/slayer

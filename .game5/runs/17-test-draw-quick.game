@@ -1,0 +1,4 @@
+# Small pixel goldens through the normal session draw. The goldens are in
+# an assets checkout, named by SLAYER_SETS (see wants/slayer_sets.game).
+test-draw-quick . :: game lane tests -- go test -count=1 -tags draw ./session -run ^TestDrawFixtures$$ -v
+test-draw-quick-metal . :: game lane gpu -- go test -count=1 -tags draw ./session -run ^TestDrawFixturesMetal$$ -v

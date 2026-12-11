@@ -1,0 +1,44 @@
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: One voxel hydrant with two mesh finishes
+  setting: space
+  light: none
+  world:
+    materials:
+      paint: {colour: {srgb_linear: [0.5, 0.5, 0.5]}, source: eye}
+      ground: {colour: {srgb_linear: [0.36, 0.31, 0.25]}, source: eye}
+    boxes:
+      ground: {material: ground, middle: [0, 0, -0.5], size: [240, 240, 1], source: eye}
+    voxels:
+      voxel-faces:
+        spec: assets/fire-hydrant.yaml
+        at: [-0.54, 0, 0.4125]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 0
+        detail:
+          - {pixels: 0, size: {value: 0.01, unit: m}}
+        source: eye
+      fitted-surface:
+        spec: assets/fire-hydrant.yaml
+        at: [0.54, 0, 0.4125]
+        size: {value: 0.025, unit: m}
+        material: paint
+        mesh: true
+        mesh-smoothing: 1
+        detail:
+          - {pixels: 0, size: {value: 0.01, unit: m}}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.51, 0.61, 0.70]}
+      zenith: {srgb_linear: [0.28, 0.42, 0.57]}
+      ground: {srgb_linear: [0.23, 0.2, 0.17]}
+      source: eye
+    suns:
+      afternoon: {toward: [-4, -7, 10], colour: {srgb_linear: [2.6, 2.43, 2.20]}, source: eye}
+  film: {width: 1200, height: 720, rays: 2, wide: 61}
+  cameras:
+    comparison:
+      location: {at: [0, -2.05, 1.28]}
+      orientation: {look_at: [0, 0, 0.4]}

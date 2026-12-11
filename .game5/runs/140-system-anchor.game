@@ -1,0 +1,2 @@
+system-anchor . :: go -C door build -o ../bin/slayer ./cmd/slayer
+system-anchor . :: bin/slayer system-anchor

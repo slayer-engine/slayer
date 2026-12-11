@@ -1,0 +1,43 @@
+# A studio display of a wide V12: twelve cylinders at a 120 degree bank
+# angle, 125 mm bore, 45 mm stroke. Positions and lights are authored.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Wide V12
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 800, height: 600, rays: 2, wide: 40, exposure: 1}
+  cameras:
+    front:
+      title: Centrifugal supercharger and front drive
+      location: {at: [1.38, 1.86, 1.52]}
+      orientation: {look_at: [0, 0.06, 0.32]}
+    valley:
+      title: Twin turbos and the two cylinder banks
+      location: {at: [0.5192, 0.6136, 3.6848]}
+      orientation: {look_at: [0, 0, 0.31]}
+    rear:
+      title: Dry sump, structural intercoolers and exhaust fittings
+      location: {at: [-1.53, -1.80, 1.31]}
+      orientation: {look_at: [0, 0, 0.33]}
+  recipes:
+    wide: {engine: {name: v12, component: assembled-engine}}
+  set:
+    things:
+      specimen: {recipe: wide, seed: 5, complexity: demo, east: 0, north: 0}
+  world:
+    unit: 1
+    suns:
+      key:
+        toward: [-1.3, 1.4, 2.0]
+        colour: {srgb_linear: [1.5, 1.38, 1.22]}
+        source: eye
+      rim:
+        toward: [1.5, -1.9, 1.4]
+        colour: {srgb_linear: [0.59, 0.72, 0.92]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.120, 0.128, 0.14]}
+      zenith: {srgb_linear: [0.120, 0.128, 0.14]}
+      ground: {srgb_linear: [0.120, 0.128, 0.14]}
+      source: eye

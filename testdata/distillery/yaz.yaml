@@ -1,0 +1,47 @@
+# Mighty Fine Spirits, Vágar by Gásadalur: the distillery as one bundle.
+# slayer vaults pack distillery --out distillery/distillery.yaz makes it;
+# slayer draw distillery.yaz --camera VIEW draws a view.
+#
+# every view is a camera of distillery.yaml at a moment. the arbor's
+# dates are the four that tell its year: late spring, midsummer, the
+# autumn equinox, midwinter. each is drawn about half an hour before
+# sunset, picked from published sunset times for Tórshavn, not computed:
+# the Faroes keep UTC+1 in summer and UTC in winter.
+version: 1
+world: vagar
+scene: distillery.yaml
+cameras:
+  plan:
+    name: plan
+    scene: distillery.yaml
+  the-valley:
+    name: the-valley
+    scene: distillery.yaml
+  on-the-water:
+    name: on-the-water
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1900, utc-offset: {value: 1, unit: h}}
+  on-the-water-at-midwinter:
+    name: on-the-water
+    scene: distillery.yaml
+    when: {date: "2026-12-21", timeofday: 1430, utc-offset: {value: 0, unit: h}}
+  the-arbor-from-outside:
+    name: the-arbor-from-outside
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1900, utc-offset: {value: 1, unit: h}}
+  the-arbor-in-may:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-05-20", timeofday: 2200, utc-offset: {value: 1, unit: h}}
+  the-arbor-at-midsummer:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-06-21", timeofday: 2230, utc-offset: {value: 1, unit: h}}
+  the-arbor-at-the-equinox:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1900, utc-offset: {value: 1, unit: h}}
+  the-arbor-at-midwinter:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-12-21", timeofday: 1430, utc-offset: {value: 0, unit: h}}

@@ -1,0 +1,6 @@
+# plain `game check` and `go test ./...` run the non draw tier. test-hot runs
+# the non draw tests of the packages on slayer's hot paths, on every edit
+# and for every mutant. the list is from the hot path review of 12 November:
+# the highest fan-in, and on the main drawing path. keep it under a minute.
+# scrith holds its own test-hot run for foundation and flame packages.
+test-hot . :: go test -count=1 ./set ./render/colour ./trace ./job

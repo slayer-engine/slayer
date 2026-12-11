@@ -1,0 +1,139 @@
+# The stillhouse of the distillery, carved by `slayer voxels carve` into
+# stillhouse.vox. A tenth of a metre a cube, so every window edge falls on
+# a cube face and stays straight. x runs across the house from its west
+# wall (downhill, toward the sea) to its east, y along it from its south
+# gable to its north, z up; the set turns it 13 degrees so its long walls
+# lie along the contour.
+#
+# Narrow and tall, as the plan asks: walls 9 m by 18 m, 10 m to the eaves
+# over a floor 1.5 m up a basalt plinth, so it has room for two pot stills,
+# a catwalk and a mezzanine. Faroese in its skin: tarred black timber
+# walls and a turf roof over the eaves, white window frames (picked from
+# the old houses of Tórshavn's Tinganes and of Kirkjubøur, which have all
+# three). The pitch, 4 in 5 (39 degrees), is picked, steep enough to shed
+# Faroese rain off turf. Its long west wall and its south gable are glazed
+# full height, so the low suns of every season reach in; the north gable
+# has a closed door for the stills; the east wall is blind.
+#
+# The ceiling is flat at 9.7 m, the roof above it solid: the voxel shapes
+# have no wedge, so each slope is a plane cut by a sphere a million cubes
+# wide, whose curve across the house is under a hundredth of a cube.
+dims: [96, 186, 160]
+keep: grounded
+palette:
+  1: [26, 24, 22]
+  2: [64, 82, 40]
+  3: [214, 212, 204]
+  4: [128, 126, 120]
+  5: [92, 90, 86]
+  6: [96, 72, 50]
+  7: [110, 34, 28]
+ops:
+  # the plinth, rendered basalt, 1.5 m under the floor
+  - fill:
+      box: {min: [3, 3, 0], max: [93, 183, 15]}
+      paint: 4
+  # the walls, tarred timber, to the eaves
+  - fill:
+      box: {min: [3, 3, 15], max: [93, 183, 112]}
+      paint: 1
+  # the floor, flagged
+  - fill:
+      box: {min: [6, 6, 13], max: [90, 180, 15]}
+      paint: 5
+  # the roof's mass, turf, 0.3 m over every wall
+  - fill:
+      box: {min: [0, 0, 112], max: [96, 186, 160]}
+      paint: 2
+  # its underside, boards: the eaves' soffit and the ceiling
+  - fill:
+      box: {min: [0, 0, 112], max: [96, 186, 114]}
+      paint: 6
+  # the gables, tarred timber up into the roof
+  - fill:
+      box: {min: [3, 3, 112], max: [93, 6, 160]}
+      paint: 1
+  - fill:
+      box: {min: [3, 180, 112], max: [93, 183, 160]}
+      paint: 1
+  # the west slope: everything above the plane through the eaves (x 3,
+  # z 115) rising 0.8 a cube east; the turf a little uneven
+  - carve:
+      ellipsoid: {centre: [-624692, 93, 780984], radii: [1000000, 1000000, 1000000]}
+      noise: {seed: 31, scale: 12, amount: 1.2, octaves: 3}
+  # the east slope, its mirror: the ridge meets at x 48, z 151
+  - carve:
+      ellipsoid: {centre: [624788, 93, 780984], radii: [1000000, 1000000, 1000000]}
+      noise: {seed: 32, scale: 12, amount: 1.2, octaves: 3}
+  # the room: walls 0.3 m thick, 9.7 m to the ceiling
+  - carve:
+      box: {min: [6, 6, 15], max: [90, 180, 112]}
+  # the west wall's seven windows, 1.4 m wide and 7 m tall from 1 m over
+  # the floor, 0.8 m between: each a white frame, the opening, and white
+  # glazing bars a tenth of a metre square, three across and one down
+  - fill: {box: {min: [2, 19, 24], max: [7, 35, 96]}, paint: 3}
+  - carve: {box: {min: [2, 20, 25], max: [7, 34, 95]}}
+  - fill: {box: {min: [4, 20, 42], max: [5, 34, 43]}, paint: 3}
+  - fill: {box: {min: [4, 20, 60], max: [5, 34, 61]}, paint: 3}
+  - fill: {box: {min: [4, 20, 78], max: [5, 34, 79]}, paint: 3}
+  - fill: {box: {min: [4, 27, 25], max: [5, 28, 95]}, paint: 3}
+  - fill: {box: {min: [2, 41, 24], max: [7, 57, 96]}, paint: 3}
+  - carve: {box: {min: [2, 42, 25], max: [7, 56, 95]}}
+  - fill: {box: {min: [4, 42, 42], max: [5, 56, 43]}, paint: 3}
+  - fill: {box: {min: [4, 42, 60], max: [5, 56, 61]}, paint: 3}
+  - fill: {box: {min: [4, 42, 78], max: [5, 56, 79]}, paint: 3}
+  - fill: {box: {min: [4, 49, 25], max: [5, 50, 95]}, paint: 3}
+  - fill: {box: {min: [2, 63, 24], max: [7, 79, 96]}, paint: 3}
+  - carve: {box: {min: [2, 64, 25], max: [7, 78, 95]}}
+  - fill: {box: {min: [4, 64, 42], max: [5, 78, 43]}, paint: 3}
+  - fill: {box: {min: [4, 64, 60], max: [5, 78, 61]}, paint: 3}
+  - fill: {box: {min: [4, 64, 78], max: [5, 78, 79]}, paint: 3}
+  - fill: {box: {min: [4, 71, 25], max: [5, 72, 95]}, paint: 3}
+  - fill: {box: {min: [2, 85, 24], max: [7, 101, 96]}, paint: 3}
+  - carve: {box: {min: [2, 86, 25], max: [7, 100, 95]}}
+  - fill: {box: {min: [4, 86, 42], max: [5, 100, 43]}, paint: 3}
+  - fill: {box: {min: [4, 86, 60], max: [5, 100, 61]}, paint: 3}
+  - fill: {box: {min: [4, 86, 78], max: [5, 100, 79]}, paint: 3}
+  - fill: {box: {min: [4, 93, 25], max: [5, 94, 95]}, paint: 3}
+  - fill: {box: {min: [2, 107, 24], max: [7, 123, 96]}, paint: 3}
+  - carve: {box: {min: [2, 108, 25], max: [7, 122, 95]}}
+  - fill: {box: {min: [4, 108, 42], max: [5, 122, 43]}, paint: 3}
+  - fill: {box: {min: [4, 108, 60], max: [5, 122, 61]}, paint: 3}
+  - fill: {box: {min: [4, 108, 78], max: [5, 122, 79]}, paint: 3}
+  - fill: {box: {min: [4, 115, 25], max: [5, 116, 95]}, paint: 3}
+  - fill: {box: {min: [2, 129, 24], max: [7, 145, 96]}, paint: 3}
+  - carve: {box: {min: [2, 130, 25], max: [7, 144, 95]}}
+  - fill: {box: {min: [4, 130, 42], max: [5, 144, 43]}, paint: 3}
+  - fill: {box: {min: [4, 130, 60], max: [5, 144, 61]}, paint: 3}
+  - fill: {box: {min: [4, 130, 78], max: [5, 144, 79]}, paint: 3}
+  - fill: {box: {min: [4, 137, 25], max: [5, 138, 95]}, paint: 3}
+  - fill: {box: {min: [2, 151, 24], max: [7, 167, 96]}, paint: 3}
+  - carve: {box: {min: [2, 152, 25], max: [7, 166, 95]}}
+  - fill: {box: {min: [4, 152, 42], max: [5, 166, 43]}, paint: 3}
+  - fill: {box: {min: [4, 152, 60], max: [5, 166, 61]}, paint: 3}
+  - fill: {box: {min: [4, 152, 78], max: [5, 166, 79]}, paint: 3}
+  - fill: {box: {min: [4, 159, 25], max: [5, 160, 95]}, paint: 3}
+  # the south gable's three windows, the same, 1.2 m between
+  - fill: {box: {min: [14, 2, 24], max: [30, 7, 96]}, paint: 3}
+  - carve: {box: {min: [15, 2, 25], max: [29, 7, 95]}}
+  - fill: {box: {min: [15, 4, 42], max: [29, 5, 43]}, paint: 3}
+  - fill: {box: {min: [15, 4, 60], max: [29, 5, 61]}, paint: 3}
+  - fill: {box: {min: [15, 4, 78], max: [29, 5, 79]}, paint: 3}
+  - fill: {box: {min: [22, 4, 25], max: [23, 5, 95]}, paint: 3}
+  - fill: {box: {min: [40, 2, 24], max: [56, 7, 96]}, paint: 3}
+  - carve: {box: {min: [41, 2, 25], max: [55, 7, 95]}}
+  - fill: {box: {min: [41, 4, 42], max: [55, 5, 43]}, paint: 3}
+  - fill: {box: {min: [41, 4, 60], max: [55, 5, 61]}, paint: 3}
+  - fill: {box: {min: [41, 4, 78], max: [55, 5, 79]}, paint: 3}
+  - fill: {box: {min: [48, 4, 25], max: [49, 5, 95]}, paint: 3}
+  - fill: {box: {min: [66, 2, 24], max: [82, 7, 96]}, paint: 3}
+  - carve: {box: {min: [67, 2, 25], max: [81, 7, 95]}}
+  - fill: {box: {min: [67, 4, 42], max: [81, 5, 43]}, paint: 3}
+  - fill: {box: {min: [67, 4, 60], max: [81, 5, 61]}, paint: 3}
+  - fill: {box: {min: [67, 4, 78], max: [81, 5, 79]}, paint: 3}
+  - fill: {box: {min: [74, 4, 25], max: [75, 5, 95]}, paint: 3}
+  # the north gable's door, 3 m wide and 4 m tall, closed: a white frame,
+  # the opening, and a red leaf set into the middle of the wall
+  - fill: {box: {min: [32, 179, 15], max: [64, 184, 56]}, paint: 3}
+  - carve: {box: {min: [33, 179, 15], max: [63, 184, 55]}}
+  - fill: {box: {min: [33, 181, 15], max: [63, 182, 55]}, paint: 7}

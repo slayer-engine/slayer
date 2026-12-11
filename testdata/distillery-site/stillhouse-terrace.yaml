@@ -1,0 +1,15 @@
+# Metres. The stillhouse's terrace: a level block whose top is the yard
+# round the house, x along the house (along the contour), z across it, y
+# up from the block's top. The ground under the house falls 3.8 m across
+# its 9 m (measured, buildings-study.yaml), so the block is all fill under
+# the house: its top stands 0.3 m over the highest ground under the walls,
+# and on the downhill side a wall of it shows, 6 m at the yard's edge. On
+# the uphill side the hill rises over the yard's edge, as a cut bank.
+version: gadget-assembly/v1
+name: distillery-stillhouse-terrace
+title: "The level terrace the stillhouse stands on"
+sources:
+  - "https://en.wikipedia.org/wiki/Terrace_(earthworks)"
+geometry-notes: "Picked: the house's 9 m by 18 m and 3 m of yard on every side, so 15 m by 22 m; 8 m deep, measured to reach 1.8 m under the lowest ground the yard covers (212.1 m at its downhill corner, the top at 218.3 m)."
+parts:
+  - {id: terrace, at: [0, -4, 0], solid: {kind: box, finish: concrete, size: [22, 8, 15]}}

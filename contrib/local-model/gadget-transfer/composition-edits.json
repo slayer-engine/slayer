@@ -1,0 +1,34 @@
+[
+  {
+    "id": "matched-short",
+    "turns": [
+      {"request":"Move cap up 0.075 m along the z axis. Leave cup where it is.","target":{"op":"translate","part":"cap","delta":[0,0,0.075]}},
+      {"request":"Now show the same assembly exploded.","target":{"op":"view","view":"exploded"}},
+      {"request":"Make sure the assembly is already shown exploded. If it is, leave it alone.","target":{}}
+    ]
+  },
+  {
+    "id": "numeral-labels",
+    "turns": [
+      {"request":"Switch this display to its assembled view.","target":{"op":"view","view":"assembled"}},
+      {"request":"Now shift rack-27 left 0.065 m along x, without moving rack-29.","target":{"op":"translate","part":"rack-27","delta":[-0.065,0,0]}},
+      {"request":"What does a gallery accession number identify?","target":{}}
+    ]
+  },
+  {
+    "id": "strict-map",
+    "turns": [
+      {"request":"Move origin 0.045 m in the positive y direction.","target":{"op":"translate","part":"origin","delta":[0,0.045,0]}},
+      {"request":"Lower only offset by 0.05 m along z. Keep the prior move.","target":{"op":"translate","part":"offset","delta":[0,0,-0.05]}},
+      {"request":"Show the resulting fixture as a cutaway.","target":{"op":"view","view":"cutaway"}}
+    ]
+  },
+  {
+    "id": "crossed-pos",
+    "turns": [
+      {"request":"Shift card-right by minus 0.035 m in x and plus 0.025 m in y, with z the same.","target":{"op":"translate","part":"card-right","delta":[-0.035,0.025,0]}},
+      {"request":"I want it in cutaway view. Keep it if it already is.","target":{}},
+      {"request":"On second thought switch to exploded view, retaining both part positions.","target":{"op":"view","view":"exploded"}}
+    ]
+  }
+]

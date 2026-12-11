@@ -1,0 +1,62 @@
+[
+  {
+    "id":"pump-sill",
+    "family":"service-pumps",
+    "initial":{"name":"service-sill","view":"assembled","parts":[{"id":"pin","template":"external-gear-pump","at":[-0.13,0.08,0.03]},{"id":"peg","template":"centrifugal-service-pump","at":[0.19,0.04,-0.02]}]},
+    "turns":[
+      {"request":"Slide peg by 0.052 m toward negative x and keep pin put.","target":{"op":"translate","part":"peg","delta":[-0.052,0,0]}},
+      {"request":"Keep that shift and switch this exhibit to cutaway.","target":{"op":"view","view":"cutaway"}},
+      {"request":"Can you leave it cutaway if that's already how it is shown?","target":{}}
+    ]
+  },
+  {
+    "id":"pump-pins",
+    "family":"service-pumps",
+    "initial":{"name":"paper-stencil","view":"cutaway","parts":[{"id":"rib-31","template":"external-gear-pump","at":[0,-0.10,0.085]},{"id":"rib-13","template":"external-gear-pump","at":[0,0.13,-0.075]}]},
+    "turns":[
+      {"request":"Move only rib-13 0.06 m upward on z.","target":{"op":"translate","part":"rib-13","delta":[0,0,0.06]}},
+      {"request":"Now nudge rib-31 0.028 m in the positive y direction, without revising that first move.","target":{"op":"translate","part":"rib-31","delta":[0,0.028,0]}},
+      {"request":"Why do exhibit cases have labels along the base?","target":{}}
+    ]
+  },
+  {
+    "id":"pump-cards",
+    "family":"service-pumps",
+    "initial":{"name":"quiet-cards","view":"exploded","parts":[{"id":"east-a","template":"centrifugal-service-pump","at":[-0.192,0,-0.032]},{"id":"west-b","template":"centrifugal-service-pump","at":[0.145,0.07,0.028]}]},
+    "turns":[
+      {"request":"Return the display to assembled view.","target":{"op":"view","view":"assembled"}},
+      {"request":"Give east-a a displacement of +0.042 m on x and -0.018 m on z. Its y and west-b should stay as they are.","target":{"op":"translate","part":"east-a","delta":[0.042,0,-0.018]}},
+      {"request":"Use the exploded view again and retain the new position.","target":{"op":"view","view":"exploded"}}
+    ]
+  },
+  {
+    "id":"electric-swatch",
+    "family":"electrical-cutaways",
+    "initial":{"name":"slate-swatch","view":"assembled","parts":[{"id":"card-4","template":"rotating-electrical-machine","at":[0.136,-0.05,0.04]},{"id":"card-8","template":"distributor-six","at":[-0.157,0.09,-0.025]}]},
+    "turns":[
+      {"request":"Switch this to an exploded display, please.","target":{"op":"view","view":"exploded"}},
+      {"request":"Keep exploded view and translate card-8 by -0.047 m on y only.","target":{"op":"translate","part":"card-8","delta":[0,-0.047,0]}},
+      {"request":"If that is still exploded view, just leave it there.","target":{}}
+    ]
+  },
+  {
+    "id":"electric-slots",
+    "family":"electrical-cutaways",
+    "initial":{"name":"woven-slots","view":"cutaway","parts":[{"id":"in","template":"distributor-six","at":[0.07,0.14,0.075]},{"id":"out","template":"distributor-six","at":[-0.068,-0.125,-0.085]}]},
+    "turns":[
+      {"request":"Raise the part with ID out by 0.025 m along z, and don't touch in.","target":{"op":"translate","part":"out","delta":[0,0,0.025]}},
+      {"request":"Next move the part with ID in 0.033 m along negative x. Leave out at the height we just chose.","target":{"op":"translate","part":"in","delta":[-0.033,0,0]}},
+      {"request":"Switch to assembled view without moving either part again.","target":{"op":"view","view":"assembled"}}
+    ]
+  },
+  {
+    "id":"electric-margins",
+    "family":"electrical-cutaways",
+    "initial":{"name":"empty-margins","view":"exploded","parts":[{"id":"r","template":"rotating-electrical-machine","at":[0.171,0,0.02]},{"id":"s","template":"rotating-electrical-machine","at":[-0.182,0,-0.03]}]},
+    "turns":[
+      {"request":"Does cutaway mean the same thing as a section in exhibition design?","target":{}},
+      {"request":"Now set this exhibit to cutaway view.","target":{"op":"view","view":"cutaway"}},
+      {"request":"Move s 0.014 m down the z axis and 0.069 m in the positive y direction. Keep r unchanged.","target":{"op":"translate","part":"s","delta":[0,0.069,-0.014]}}
+    ]
+  }
+]

@@ -1,0 +1,202 @@
+# Mighty Fine Spirits, flowering: the distillery's set with its wisteria
+# grown as one canopy over the whole arbor, hung from it, in place of the
+# four single bays, and the jacarandas with their crowns. Copied from the
+# distillery's own set of 2 December, with the two carved rocks beside it
+# in assets/.
+#
+# a bourbon house on Vágar by Gásadalur, on the ground of the place. laid
+# out from the 2 December layout sketch, read flipped left to right: the
+# sea to the west, the buildings east.
+#
+# places are metres in the terrain window: east from its west edge, north
+# from its south edge; a camera's north is that less the window's 2400 m.
+# the place is at east 1500, north 1200; the arbor stands 200 m up the
+# slope from it, where the sea shows.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: mighty fine spirits, flowering
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1919
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    # the hills of the Faroes are flood basalt, flow on flow, so every
+    # face steeper than 1 in 2 is stepped in ledges a few metres apart
+    # (beds) and cut by gullies (flutes): picked by eye.
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  recipes:
+    arbor: {gadget-assembly: {file: arbor.yaml, component: assembled}}
+    # the wisteria over the arbor: the arbor's own span, 30 m along its
+    # x from its north end, 3.2 m between its post rows, its top the
+    # purlins' top at 2.94 m (purlins at 2.92, 0.04 deep). a trunk at each
+    # of its 13 posts a side, 2.5 m apart, twining up it; hung from the
+    # arbor, so it brings no posts of its own.
+    arbor wisteria:
+      kind: japanese-wisteria
+      canopy:
+        length: {value: 30, unit: m}
+        width: {value: 3.2, unit: m}
+        height: {value: 2.94, unit: m}
+        trunks: 13
+        hung: true
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+      basalt:
+        colour: {srgb_linear: [0.07, 0.07, 0.065]}
+        source: eye
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+    voxels:
+      # both rocks stand on the line from the arbor through the valley
+      # mouth, the one notch in the coastal rim, so the arbor sees them
+      the arched stack:
+        file: assets/sea-stack-west.vox
+        at: [661, 655, 26]
+        size: {value: 0.4, unit: m}
+        turn: {value: 70, unit: deg}
+        material: basalt
+        source: "carved from the distillery's sea-stack-west.yaml; placed by eye in the sea off the cliffs, its foot about 12 m under the water"
+      the spire:
+        file: assets/sea-spire-west.vox
+        at: [751, 615, 19.2]
+        size: {value: 0.4, unit: m}
+        turn: {value: 0, unit: deg}
+        material: basalt
+        source: "carved from the distillery's sea-spire-west.yaml; placed by eye beside the stack, its foot about 12 m under the water"
+  set:
+    things:
+      the arbor:
+        recipe: arbor
+        seed: 1
+        complexity: quick
+        # along the slope, toward 195 degrees, on its terrace, raised
+        # 0.8 m so the terrace clears the grass on its uphill side.
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # the wisteria stands where the arbor stands, turned as it is, so
+      # the canopy's span is the arbor's walk
+      the wisteria:
+        recipe: arbor wisteria
+        seed: 11
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # a mark for cameras to stand off: a person 1.5 m behind the
+      # arbor's north end, on the ground, who also gives the picture scale
+      the arbor's foot: {kind: human-scale-2m, seed: 1, east: 1672.3, north: 1325.0}
+      # a second person, on the slope at the middle of the walk
+      the arbor's middle: {kind: human-scale-2m, seed: 2, east: 1668.0, north: 1309.0}
+      # the jacarandas, uphill at 0, 15 and 30 m along the walk, 7 m off
+      # its middle line. (fiction for the latitude: jacaranda would not
+      # survive a frost.)
+      jacaranda 1: {kind: jacaranda, seed: 21, east: 1678.66, north: 1321.69}
+      jacaranda 2: {kind: jacaranda, seed: 23, east: 1674.78, north: 1307.20}
+      jacaranda 3: {kind: jacaranda, seed: 25, east: 1670.90, north: 1292.72}
+      # a mark for cameras to point at, founded on the bed under the
+      # arched stack and hidden inside its rock
+      the stack's heart: {kind: human-scale-2m, seed: 1, east: 661, north: 655}
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 55
+  cameras:
+    the-arbor:
+      title: "on the terrace near the arbor's north end, at eye height, the posts on the downhill side framing the valley mouth and the arched stack in the sea"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: -1.16
+          standoff_y: -4.35
+          standoff_z: 2.45
+      orientation: {point_to: the stack's heart, alpha: -3}
+    the-wisteria:
+      # where the distillery's camera stood, 0.78 m east, 2.9 m north and
+      # 1.65 m up from its second wisteria bay (east 1668.99, north
+      # 1312.63), written off the canopy's origin; looking down the walk
+      # toward its middle and up 25 degrees, under the racemes
+      title: "on the terrace under the wisteria, looking down the walk and up at the racemes hanging from the arbor"
+      wide: 50
+      location:
+        loc_relative:
+          object: the wisteria
+          standoff_x: -2.13
+          standoff_y: -7.97
+          standoff_z: 1.65
+      orientation: {point_to: the arbor's middle, alpha: 25}
+    the-jacaranda:
+      # the distillery's camera stood under the arbor at the middle of the
+      # walk; under a closed canopy it sees only the canopy. so it stands
+      # 3 m beyond the arbor's north end, by the person there, and looks
+      # up the uphill side of the walk at the middle jacaranda, 19 m off
+      title: "from beyond the arbor's north end, at eye height, along its uphill side to the middle jacaranda, its crown against the sky"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 1.0
+          standoff_y: 1.5
+          standoff_z: 1.65
+      orientation: {point_to: jacaranda 2, alpha: 20}
+    the-arbor-from-outside:
+      title: "from the slope behind the arbor's north end and above it, along the walk and its canopy, the valley and the sea beyond"
+      wide: 55
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 10.5
+          standoff_y: 15.8
+          standoff_z: 9
+      orientation: {point_to: the arbor's middle, alpha: -14}

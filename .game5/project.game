@@ -1,0 +1,9 @@
+# vim: set filetype=game et ai ts=4 wrap
+
+
+# what does slayer do?
+#
+# slayer frickin slays.
+name slayer
+# The package-wide test binary includes authored geometry and ocean checks.
+timeout 60m

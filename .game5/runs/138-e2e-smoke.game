@@ -1,0 +1,2 @@
+# Tier 2: build real binaries across engine repos and exercise cross-repo seams.
+e2e-smoke . :: sh tools/e2e-smoke.sh

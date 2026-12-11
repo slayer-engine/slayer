@@ -1,0 +1,18 @@
+# Roadside postbox with a barrel roof, a door seam and a red flag.
+dims: [29,38,49]
+palette:
+  1: [151,91,52] # cedar
+  2: [49,108,148] # blue
+  3: [55,65,69] # dark
+  4: [227,225,201] # white
+  5: [176,58,42] # red
+ops:
+  - fill: {box: {min: [12,23,0], max: [17,28,32]}, paint: 1}
+  - fill: {box: {min: [7,7,31], max: [22,34,34]}, paint: 1}
+  - fill: {box: {min: [6,5,34], max: [23,34,40]}, paint: 2}
+  - fill: {capsule: {from: [14.5,8,40], to: [14.5,31,40], radius: 8}, paint: 2}
+  - fill: {box: {min: [9,2,36], max: [20,6,38]}, paint: 3}
+  - fill: {box: {min: [12,1,39], max: [17,5,41]}, paint: 4}
+  - fill: {box: {min: [22,15,38], max: [24,17,48]}, paint: 5}
+  - fill: {box: {min: [22,12,44], max: [24,17,48]}, paint: 5}
+keep: grounded

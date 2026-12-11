@@ -1,0 +1,6 @@
+{
+  "things":{"witness":{"kind":"pebble","seed":4,"position":{"east":{"value":-3,"unit":"m"},"north":{"value":1,"unit":"m"},"up":{"value":0,"unit":"m"}}}},
+  "boxes":{"stand":{"middle":[0,0,0.5],"size":[4,3,1],"material":"blue","source":"eye"}},
+  "spheres":{"bead":{"middle":[0.5,0,1.5],"radius":0.5,"material":"red","source":"eye"}},
+  "cannot_express":[]
+}

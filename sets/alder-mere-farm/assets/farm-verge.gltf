@@ -1,0 +1,252 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Alder Mere farm layout"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3,
+          "material": 1,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 4
+          },
+          "indices": 5,
+          "material": 2,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 6
+          },
+          "indices": 7,
+          "material": 3,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 8
+          },
+          "indices": 9,
+          "material": 4,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Gravel"
+    },
+    {
+      "name": "FineGravel"
+    },
+    {
+      "name": "Verge"
+    },
+    {
+      "name": "Rush"
+    },
+    {
+      "name": "DryGrass"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 324384,
+      "uri": "farm-verge.bin"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 13920
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13920,
+      "byteLength": 6960
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20880,
+      "byteLength": 2016
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22896,
+      "byteLength": 1008
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23904,
+      "byteLength": 86688
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 110592,
+      "byteLength": 37152
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 147744,
+      "byteLength": 116928
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 264672,
+      "byteLength": 50112
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 314784,
+      "byteLength": 6720
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 321504,
+      "byteLength": 2880
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1160,
+      "type": "VEC3",
+      "min": [
+        82.33924865722656,
+        14.461835861206055,
+        -72.5342788696289
+      ],
+      "max": [
+        100.88463592529297,
+        15.69482135772705,
+        -22.76349639892578
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5125,
+      "count": 1740,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 168,
+      "type": "VEC3",
+      "min": [
+        83.07257080078125,
+        14.503499984741211,
+        -71.73131561279297
+      ],
+      "max": [
+        100.70491027832031,
+        15.69482135772705,
+        -23.10491180419922
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 252,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 7224,
+      "type": "VEC3",
+      "min": [
+        80.23347473144531,
+        9.985443115234375,
+        -145.3550567626953
+      ],
+      "max": [
+        183.1309814453125,
+        16.167640686035156,
+        -31.704666137695312
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5125,
+      "count": 9288,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 9744,
+      "type": "VEC3",
+      "min": [
+        90.21388244628906,
+        9.933892250061035,
+        -145.7499542236328
+      ],
+      "max": [
+        183.10647583007812,
+        12.14702320098877,
+        -83.6308364868164
+      ]
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 12528,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 560,
+      "type": "VEC3",
+      "min": [
+        81.43445587158203,
+        14.913293838500977,
+        -53.210201263427734
+      ],
+      "max": [
+        99.45170593261719,
+        16.12481117248535,
+        -32.62390899658203
+      ]
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 720,
+      "type": "SCALAR"
+    }
+  ]
+}
