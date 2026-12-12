@@ -20,7 +20,7 @@ All five selections are static. None animates with scene time.
   grey, for seeing the form.
 - `representation: bones`: the bones alone.
 
-`walrus-outline.yaml` (in the slayer-sets repository) places the first on pale ground under the
+`walrus-outline.yaml` (in [Assets](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/pinnipeds/walrus/walrus-outline.yaml)) places the first on pale ground under the
 air's sky and a typed sun, with cameras `side`, `quarter` and `top`.
 `walrus-outline-raised.yaml` does the same for the hauled-out pose. The
 `walrus-fresh-5*.yaml` sets beside them are studio studies of each selection;
@@ -117,12 +117,11 @@ recipes:
   profile-walrus-lying:
     animal:
       family: pinniped
-      file: ../../manufacture/animals/vertebrates/mammals/pinnipeds/profiles.yaml
       species: walrus
       pose: lying
 ```
 
-The file path is relative to the set. Skin is the default representation;
+Manufactory supplies the profile. Skin is the default representation;
 bones accept no pose, and volumes accept an omitted pose or `lying`. See
 [animal profile recipes](../../../animal-profile-recipes.md) for the shared
 rules. The rest and hauled-out poses lie on land, so a set gives them ground,

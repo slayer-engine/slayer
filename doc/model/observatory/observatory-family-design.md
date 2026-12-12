@@ -4,7 +4,7 @@ The next observatory recipes need different structures. The current dome
 and alt-azimuth assembly is a useful starting point; scaling it cannot
 produce every instrument that was asked for.
 
-The [primary-source shortlist](../../../scrith/research/observatory-family-references.yaml)
+The [primary-source shortlist](https://github.com/slayer-engine/scrith/blob/main/research/observatory-family-references.yaml)
 lists the references. Palomar, Keck, Subaru, Rubin, ELT and Griffith source
 bytes are fetched and pinned, and fourteen measured claims are verified
 against those bytes before a build.

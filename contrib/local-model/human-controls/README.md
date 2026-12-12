@@ -2,8 +2,8 @@
 
 Use a named construction recipe and refer to it from a placed thing. The
 same recipe drives planning, posing, rendering and the working display.
-See the studio set, `bioforms/adult-human-controls.yaml` in the
-slayer-sets repository, for a complete example.
+See the [studio set](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/primates/human/adult-human-controls.yaml)
+for a complete example.
 
 The `human` block edits the selected adult study. It accepts stature
 in metres and a leg length ratio. The `torso` block controls breadth,

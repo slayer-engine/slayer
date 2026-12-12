@@ -1,11 +1,15 @@
-# Quickstart
+# Slayer quickstart
 
-Start with [Getting started](doc/getting-started.md) to build Slayer and
-make a first picture. Once Slayer is built, the scene needs no extra data.
+From the Slayer checkout root, with [the binary built](doc/building.md),
+draw a 160 × 90 picture on the CPU. The example uses a built-in scene.
 
-For the complete source shelf, development tools and checks, see
-[Building Slayer](doc/building.md). For rendering on a shared machine,
-see [Azazel](doc/azazel.md).
+```sh
+export SLAYER_CACHE="$PWD/out/cache"
+mkdir -p "$SLAYER_CACHE"
+./bin/slayer draw doc/examples/jobs/first-picture.yaml
+```
 
-Run `bin/slash rash` in a built checkout to describe a picture, see its preview
-and keep refining it with a local model. [Sketch, refine and draw](doc/slash-render-workflow.md)
+Open `out/first-picture.png`. The second file, `out/first-picture.pfm`,
+holds the light before exposure and colour processing.
+
+[Walk through the job](doc/getting-started.md) · [Try another scene](EXAMPLES.md) · [Agent guide](AGENTS.md)

@@ -11,3 +11,5 @@ mocks door :: go tool mockgen -write_command_comment=false -source=seams.go -des
 mocks . :: go tool mockgen -write_command_comment=false -source=render/live/seams.go -destination=render/live/seams_mock_test.go -package=live
 mocks . :: go tool mockgen -write_command_comment=false -write_package_comment=false -destination=session/context_mock_test.go -package=session context Context
 mocks . :: go tool mockgen -write_command_comment=false -source=trace/kept.go -destination=trace/exact_rows_mock_test.go -package=trace
+mocks . :: go tool mockgen -write_package_comment=false -destination set/mocks/reader.go -package mocks github.com/slayer-engine/slayer/set Reader
+mocks door :: go tool mockgen -write_package_comment=false -destination bench/mocks/bench.go -package mocks github.com/slayer-engine/slayer/door/bench Slayer,Runner

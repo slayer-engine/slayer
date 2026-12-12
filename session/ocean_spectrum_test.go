@@ -196,8 +196,7 @@ func writeSpectrumSet(t *testing.T, text string, terrainBacked bool) string {
 		t.Fatal(err)
 	}
 	if terrainBacked {
-		raw, err := os.ReadFile(
-			"../../scrith/elements/earth/terrain/testdata/fixture-plain.tif")
+		raw, err := os.ReadFile("testdata/fixture-plain.tif")
 		if err != nil {
 			t.Fatal(err)
 		}

@@ -15,8 +15,7 @@ import (
 // fixtureModel is a copy of terrain's placed fixture in a test's folder.
 func fixtureModel(t *testing.T) string {
 	t.Helper()
-	raw, err := os.ReadFile(
-		"../../scrith/elements/earth/terrain/testdata/fixture-plain.tif")
+	raw, err := os.ReadFile("testdata/fixture-plain.tif")
 	if err != nil {
 		t.Fatal(err)
 	}

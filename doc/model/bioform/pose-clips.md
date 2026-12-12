@@ -69,5 +69,5 @@ Sweep clearances, contact, anatomical joint limits, and inverse kinematics
 require separate authoring or solvers. The renderer uses initial bounds
 for arrangement and does not derive a swept-motion envelope.
 
-[human]: adult-human-reach-clip.yaml (in the slayer-sets repository)
-[orca]: orca-authored-pose.yaml (in the slayer-sets repository)
+[human]: https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/primates/human/adult-human-reach-clip.yaml
+[orca]: https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/whales/orca/orca-authored-pose.yaml

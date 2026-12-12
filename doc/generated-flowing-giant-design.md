@@ -79,7 +79,7 @@ existing `giant_look` path and its defaults remain available.
 
 `sets/melancholia.yaml` describes a made-up giant with spectral atmospheric columns,
 latitude zones, haze, and a `weather` block. Its notes explicitly say the weather
-replaces painted vortices. `weather-giant.yaml` (in the slayer-sets repository) is a
+replaces painted vortices. `weather-giant.yaml` (in [Assets](https://github.com/slayer-engine/assets/tree/main/sets)) is a
 standalone view.
 
 The values (including cells 1024, five-hour day, 1e7 s drag, 1e6 s relaxation and 1600

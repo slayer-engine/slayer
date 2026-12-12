@@ -1,17 +1,20 @@
 # set
 
 rg search terms: set file, scene yaml, read a set, schema v1, schema v2,
-ecosystem schema, Read, reader, kind keys, culture-orbital, undrawn,
-terrain from, profile book, delegate to the manufactory, recipe parameter,
-constructor options, what-if set, season by-date, climate-normals,
-gophernology, phenology
+ecosystem schema, Read, Reader, DefaultReader, set/mocks, reader, kind keys,
+culture-orbital, undrawn, terrain from, profile book, delegate to the
+manufactory, recipe parameter, constructor options, what-if set,
+season by-date, climate-normals, gophernology, phenology
 
-**What it is.** The scene language. It reads a set file (YAML) and hands each part to
-the package responsible for building it: kinds to the manufactory, terrain to arid,
-plants to the biome packages, sky and light to their packages. It owns the schemas
-(`ecosystem.schema.json` for v1, `ecosystem-v2.schema.json` for v2) and the rules for
-which keys a kind may say. It builds nothing and draws nothing. `Read(file, source)` is
-the entry; `ReadImported` and `ReadWithProfileAssets` are its variants.
+**What it is.** The scene language. It reads a set file (YAML) and hands each
+part to the package responsible for building it: kinds to the manufactory,
+terrain to arid, plants to the biome packages, sky and light to their packages.
+It owns `ecosystem.schema.json` (v1) and `ecosystem-v2.schema.json` (v2) and
+builds and draws nothing.
+
+`Read(file, source)` is the entry; `ReadImported` and `ReadWithProfileAssets`
+are its variants. `Reader` and `DefaultReader()` provide an injectable
+interface backed by `Read`, with generated `MockReader` in `set/mocks`.
 
 **Where it sits.** Read by `session` and `session/placement`, which stage and
 draw what a set describes; by `stage`, which makes the tracer's world; by
@@ -20,11 +23,10 @@ on 23 slayer packages, including `manufacture`, `arid`, `flame`, `oakland`
 and `scene/*`. Not to be confused with `sets/`, a folder of YAML data (with a
 few Go packages in it), or `session`, which draws.
 
-**Start reading at.** `read.go` for how a set file is read; `keys.go` for which
-keys each part may say; `space_things.go` for the kinds only v2 has and which
-of them are read but not yet drawn; `constructor.go` for the declared options
-of an animal or plant recipe (`Parameter`, `ConstructorOf`), which the reader
-checks by, and `Constructor.Place`, which writes a set that places a kind and
+**Start reading at.** `read.go` for how a set file is read; `reader.go` for
+`Reader` and `DefaultReader()`; `keys.go` for allowed keys; `space_things.go`
+for v2-only kinds; `constructor.go` for declared recipe options (`Parameter`,
+`ConstructorOf`) and `Constructor.Place`, which writes a set placing a kind and
 reads it back.
 
 `by_date.go` is a plant recipe's `season: by-date`, the one place the set

@@ -21,7 +21,7 @@ material colours are authored scenery choices. They are not a survey,
 engineering standard, traffic simulation or claim of habitable interiors.
 Named dimensions, family ranges, massing proportions and preparation
 budgets are recorded with units and provenance in
-[city-choices.yaml](../../../manufactory/manufacture/city-choices.yaml).
+[city-choices.yaml](https://github.com/slayer-engine/manufactory/blob/main/manufacture/city-choices.yaml).
 
 `city-rowhouse`, `city-apartment` and `city-tower` are standalone factory
 kinds. Houses have gabled roofs and two or three storeys; apartments have
@@ -34,7 +34,7 @@ while keeping most interior lots residential.
 These bands suggest facade rhythm at city distance; they do not enumerate
 every floor's windows. `hull` keeps the same envelope and architectural
 massing without glazing. `demo` adds street-level facades and rooftop
-detail with shared modules. see [the street-level model](../../../manufactory/manufacture/city-detail.md).
+detail with shared modules. see [the street-level model](https://github.com/slayer-engine/manufactory/blob/main/manufacture/city-detail.md).
 the example lights the city with one distant sun.
 
 A custom grid uses the same recipe and construction path:

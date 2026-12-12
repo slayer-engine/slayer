@@ -22,7 +22,7 @@ south.
 legacy scenes, v1 scenes and v2 ground scenes keep nonnegative `east` and
 `north` in the older placement form. their `position` coordinates stay
 signed. see [sets](../doc/sets.md#places) for terrain rebasing and
-Webb at L2 (webb-at-l2.yaml, in the slayer-sets repository) for a complete space scene.
+Webb at L2 (webb-at-l2.yaml, in [Assets](https://github.com/slayer-engine/assets/tree/main/sets)) for a complete space scene.
 
 ## Fixed cameras positioned from a body
 

@@ -1,6 +1,6 @@
 # Searching renderer
 
-The `searching/` collection in the `slayer-sets` repository holds the
+The `searching/` collection in [Assets](https://github.com/slayer-engine/assets/tree/main/sets) holds the
 film's screenplay, shot studies, and authored geometry. See that
 collection's README for media, catalogue, and source requirements.
 

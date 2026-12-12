@@ -1,7 +1,7 @@
 # Slayer model training corpus
 
 This first shard pairs 12 visual descriptions with the authored jobs
-in [The Caprica System](../../../doc/examples/system-book/half-portrait).
+from the Caprica series. See [the training records](caprica.jsonl).
 The assistant answer is a structured job spec for a source-controlled
 set and camera. Film, renderer, print and shortcut settings come
 from the original job. The export uses repository-relative paths for

@@ -1,6 +1,7 @@
 # A plant from a profile book
 
-a plant recipe reads a species from a book relative to its set. the
+Choose a species from Manufactory’s built-in books. For a custom book,
+set `file` relative to the set. The
 [observatory set](observatory-ecosystem.yaml) uses one recipe for a stand
 of redwoods. this recipe selects a valley oak in autumn:
 
@@ -10,7 +11,6 @@ scene:
     oak:
       plant:
         family: seasonal
-        file: ../models/plant-profiles.yaml
         species: valley-oak
       season: autumn
 ```
@@ -224,7 +224,7 @@ placement and the stem tessellation remain fixed family construction choices;
 the embedded generic fern is authored scenery, not a measured species.
 
 A checked conifer book can also select a loose shoot, using
-`plant: {family: conifer, file: ../models/conifer-profiles.yaml, species:
+`plant: {family: conifer, species:
 coast-redwood, representation: shoot}`. Coast redwood and giant sequoia
 support this representation; the other current conifers and plant families
 refuse it. Omitting `representation` keeps the whole plant.

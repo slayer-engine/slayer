@@ -40,7 +40,7 @@ any of its forms below, and no version of it has been approved as one.
 
 - `hatz-gargoyle`: a small, static stone ornament made from the final
   motion study's rest shape, at quarter scale, in a neutral stone material.
-  Set: `hatz-gargoyle-study.yaml` (in the slayer-sets repository).
+  Set: `hatz-gargoyle-study.yaml` (in [Assets](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/reptiles/pterosaurs/hatzegopteryx/hatz-gargoyle-study.yaml)).
 - The gargoyle creature `hatzegopteryx` in
   `manufactory/manufacture/cities/gargoyle-creatures.yaml`: a crouched animal on the
   slab with the wings raised and swept back and the long beak out over the

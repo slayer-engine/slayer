@@ -1,5 +1,9 @@
 # Rash render assistant
 
+Rash runs inside [Slash](https://github.com/slayer-engine/slash).
+[Set up the shell](slash-tutorials/README.md) and choose a Slayer
+checkout before opening or editing a scene.
+
 `sketch WORDS` builds a checked still set from a description. Use it at
 the Slash prompt or run `slash sketch WORDS` directly. A piped Taxa
 stanza can supply a subject to keep verbatim. Slash prints the saved
@@ -60,7 +64,7 @@ cover camera-film edits and explicit human measurements. An experimental
 native MLX author can also handle a fresh scene brief on Apple silicon.
 Use `slash rash --provider mlx` to select the installed scene adapter. Each
 model card records its compatible runtime, examples and measured scope.
-[Installation and pinned models](slash-render-workflow.md#models)
+[Checkpoints and pinned models](slash-render-workflow.md#models)
 
 `sketch` and `rash` use a configured loopback model from Crush when one
 is available. With no Crush configuration, they use Ollama at

@@ -119,14 +119,14 @@ transmission.
 
 ## Backlit slab study
 
-`thin-tissue-study.yaml` (in the slayer-sets repository) places an opaque 2 mm control
+`thin-tissue-study.yaml` (in [Assets](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/primates/human/thin-tissue-study.yaml)) places an opaque 2 mm control
 and transmitting 2, 4 and 8 mm slabs in one frame, from left to right. The directional
 backlight is white and a weak front light gives the control a lit surface. A small
 opaque baffle should shadow a rectangle on the 2 mm slab. The transmitted slabs should
 get dimmer with increasing thickness.
 
 All four slabs use the same front colour. The optical coefficients and share in
-[`manufactory/manufacture/thin_tissue_study.go`](../../../manufactory/manufacture/thin_tissue_study.go) are
+[`manufactory/manufacture/thin_tissue_study.go`](https://github.com/slayer-engine/manufactory/blob/main/manufacture/thin_tissue_study.go) are
 authorable study inputs chosen to show the effect. This geometry tests the normal-column
 approximation on plane-parallel slabs. The native human ear is currently a relief on the
 head shell. A study of transmission through a pinna needs a separately resolved thin

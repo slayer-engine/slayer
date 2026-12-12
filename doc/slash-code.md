@@ -1,6 +1,6 @@
 # Code checks from Slash
 
-Run `code` inside Slash, or prefix the same command with `slash` in your
+After [setting up Slash](slash-tutorials/README.md), run `code` inside Slash, or prefix the same command with `slash` in your
 normal shell. Package names are checkout-relative, such as `render/live`,
 or full Slayer import paths. `.` names the module root.
 
@@ -19,7 +19,6 @@ code packages render
 code symbols render/live
 code tests render/live
 code test render/live TestWatchDrawsCoarseThenFine
-code test cmd/slash TestRefineHelpAnswersBeforeTakingATurn/help
 code cover render/live Watcher --out live.cover
 code cover render/live Watcher --from live.cover
 code mutate render/live Watcher.key --bench
@@ -65,7 +64,7 @@ a pipeline. `slash script -` reads script text from standard input.
 `slash script FILE -- ARG` supplies positional arguments.
 
 ```sh
-code test maths TestLookAtFacesTheTargetAndStaysLevel
-code cover maths LookAt --out maths.cover
-code mutate maths LookAt --bench
+code test render/progress TestABandKeepsWhatItWasMadeOf
+code cover render/progress Band --out progress.cover
+code mutate render/progress Meter.Rows --bench --workers 1
 ```

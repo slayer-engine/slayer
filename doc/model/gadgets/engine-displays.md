@@ -1,7 +1,7 @@
 # Engine displays
 
 `wide-v12` is the Manufactory specimen of a 120° V12. The
-[recipe](../../../manufactory/manufacture/wide-v12.yaml) gives 12 cylinders, 125 mm bore,
+[recipe](https://github.com/slayer-engine/manufactory/blob/main/manufacture/wide-v12.yaml) gives 12 cylinders, 125 mm bore,
 45 mm stroke, five valves and three plugs per cylinder. Swept displacement
 is 6.627 L. The head fittings show 60 hydraulic actuators, 36 plug caps and
 12 direct-injector caps.
@@ -17,7 +17,7 @@ with pre- and post-turbine bosses are static geometry.
 
 ## Assemble the whole Wide V12
 
-The assembled set (gadgets/wide-v12.yaml, in the slayer-sets repository) places the
+The assembled set (wide-v12.yaml, in [Assets](https://github.com/slayer-engine/assets/blob/main/models/gadgets/wide-v12.yaml)) places the
 complete engine on its display feet. Its six split-pin throws and twelve crank-slider
 linkages share one scene-time drive. The short block slips seven main bearing bores and
 twelve staggered cylinder liners around the cranktrain. The long block mates the two
@@ -103,7 +103,7 @@ Go callers can use `manufacture.ReadVEngineDisplay`, followed by
 The catalogue’s J58 and test stand use 130 mm display ducts where the
 earlier model used 75 mm. The authored display envelope is 1.58 m. The
 published research and the historical dimensions remain recorded in
-[the original J58 book](../../../manufactory/manufacture/j58.yaml).
+[the original J58 book](https://github.com/slayer-engine/manufactory/blob/main/manufacture/j58.yaml).
 
 A set can choose both dimensions. The constructor refuses a case, mount
 or stand intersection. The kind selects the loose engine or its stand.
@@ -137,7 +137,7 @@ heading with the nozzle.
 
 ## Align the Wide V12 kit
 
-The [kit recipe](../../../manufactory/manufacture/wide-v12.yaml) sets the turbo wheel
+The [kit recipe](https://github.com/slayer-engine/manufactory/blob/main/manufacture/wide-v12.yaml) sets the turbo wheel
 diameters to 128 mm compressor and 78 mm turbine. The separate centrifugal
 supercharger has a 12 in volute (304.8 mm), a 6 in outlet opening (152.4 mm),
 and an authored reference flow of 4,400 cfm.
@@ -279,7 +279,7 @@ geometry already authored for the Manufactory specimens.
 
 ### Nissan and Mazda assemblies
 
-The road-engine studio (`gadgets/japanese-engine-assemblies.yaml`, in the slayer-sets repository)
+The road-engine studio (`japanese-engine-assemblies.yaml`, in [Assets](https://github.com/slayer-engine/assets/blob/main/models/gadgets/japanese-engine-assemblies.yaml))
 uses the same `gadget-engine` recipe for `rb26dett`, `sr20det`,
 `mazda-13b` and `mazda-20b`. The Nissan engines have a selectable
 `rotating-assembly`, individual `piston-N` and `rod-N` modules,

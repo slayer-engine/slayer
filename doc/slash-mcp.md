@@ -1,6 +1,6 @@
 # Slash, Rash, and Taxa over MCP
 
-Build the launcher with `game build slash`. A live Slash shell offers
+[Set up Slash](slash-tutorials/README.md) and choose the Slayer checkout. A live Slash shell offers
 Taxa and Code tools to MCP clients. Rash can also call MCP tools hosted
 by ToolHive and other local servers.
 
@@ -72,7 +72,7 @@ JSON. With no arguments, Rash sends an empty object. You can also call
 tools from your regular shell, quoting JSON as a single argument.
 
 ```sh
-bin/slash rash tool references lookup '{"query":"harbor seal muzzle anatomy"}'
+slash rash tool references lookup '{"query":"harbor seal muzzle anatomy"}'
 ```
 
 Calls are explicit. Rash sends the arguments you enter and displays the
@@ -87,7 +87,7 @@ server, set your stdio client's command to the absolute path to
 Streamable HTTP, start:
 
 ```sh
-bin/slash taxa-mcp --listen 127.0.0.1:8765
+slash taxa-mcp --listen 127.0.0.1:8765
 ```
 
 Add `http://127.0.0.1:8765/mcp` to your MCP client. To use Taxa from Rash

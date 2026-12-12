@@ -1,56 +1,59 @@
 # Testing Slayer
 
-complete [build setup](building.md), then choose the check that
-exercises your change.
+[For contributors](../CONTRIBUTING.md) · [Agent guide](../AGENTS.md)
 
-| command | scope |
+Complete [build setup](building.md), then choose the smallest check that
+exercises the change. Run these commands from the checkout root.
+
+| Command | Scope |
 |---|---|
-| `game test -- ./job scrith/camera` | focused non-draw tests |
-| `game check` | fast draw fixtures, formatting, vet and non-draw tests |
-| `game check --stale` | fast draw fixtures, formatting, vet and tests without current receipts |
-| `game run test-hot` | non-draw tests of the hot-path packages |
-| `game run test-draw-quick` | small, deterministic CPU [image fixtures](draw-fixtures.md) |
-| `game run test-draw-quick-metal` | native Metal image fixtures in the GPU lane |
-| `game run test-draw` | packages with draw tests, one at a time |
-| `game run test-all` | both tiers, with real draws |
+| `game test -- ./job ./set` | Job and set readers in the engine module |
+| `game run test-hot` | Uncached tests for `set`, `render/colour`, `trace` and `job` |
+| `game run test-draw-quick` | CPU [image fixtures](draw-fixtures.md) |
+| `game run test-draw-quick-metal` | Native Metal fixtures in the GPU lane |
+| `game check` | Pre-build checks, formatting, vet and ordinary tests |
+| `game check --stale` | Check with Game's package receipts for local work |
+| `game run test-draw` | Discover packages with draw tests and run them serially with the draw tag |
+| `game run test-all` | Serial `./...` run with the draw tag from the root module |
+| `game cover` | Instrumented Go tests and per-file coverage checks |
 
-the [physics harness](../burning-trousers/README.md) checks the
-renderer against independent expectations.
+A root `./...` run omits nested modules. Check [module boundaries](developing.md#working-across-modules)
+before reporting coverage. For a CLI change, include tests of `door`
+and its command package in a workspace that includes those modules.
+
+## Test behavior and its opposite
+
+Use an independent expected result and an input that would expose a
+broken guard. Label the counterexample with `// anti-test of TestName`
+on its own line. Confirm that the counterexample catches the error.
+Aim for 100% statement coverage of changed Go code. Report the revision,
+packages, measurement mode and uncovered paths. Go coverage measures Go
+statements. Metal kernels need device comparisons.
 
 ## Draw tests
 
-Game runs the fast CPU and Metal [image fixtures](draw-fixtures.md)
-during the pre-build step shared by builds, checks and release
-preparation. Set `SLAYER_SETS` to the companion checkout to enable them.
-Game reports a skip when the setting is absent. An incomplete fixture
-collection at a configured path fails the check. The fixtures run fresh
-each time so edits to external references are visible.
+The [pre-build recipe](../.game5/targets/01-pre-build.game) invokes both
+quick suites. Set `SLAYER_SETS` to the absolute path of `sets/` inside
+[Assets](https://github.com/slayer-engine/assets). The fixtures skip
+when the variable is absent. A configured directory with missing
+references fails. Review visual changes before [updating a golden](draw-fixtures.md#update-a-reference).
 
-the draw tier includes device tests, image and audio output, and
-scenes that need the source shelf. pass `-tags=draw` to the selected
-`game test` command. some suites also need a supported platform.
-
-## Run a real GPU sample
-
-Metal needs macOS, the Xcode command-line tools and a usable
-device. native queries need Metal ray-tracing support. this
-compositor test exercises both paths.
+For an uncached macOS device comparison, use
 
 ```sh
 game test -- -tags=draw -count=1 -parallel=1 -timeout=5m -v ./gpu -run '^TestCompositePassTransport$'
 ```
 
+This test checks software and native mesh traversal on Metal. It compares
+a known fog path with the transmission buffer and recombines surface and
+volume passes. Confirm the test actually ran on a supported device.
+On shared machines, serialize GPU work. `game test` takes its own lanes.
+
 ## Caches
 
-Use package-only selectors with the same Game configuration and Go
-toolchain to warm results for release. The ordinary release runs reuse
-valid Go test results. A `-run` selection has a separate cache entry.
-
-Use `-count=1` when a test must exercise a real device or an input
-outside Go's cache tracking, or when measuring uncached work.
-`game check --stale` uses Game's package receipts for local work.
-
-The smoke gallery has its own executable/input cache. `SMOKES_FRESH=1`
-requests real smoke work; do this deliberately for expensive scenes.
-Film resume and section reuse also save work independently of Go's cache.
-Inspect actual trace counters when measuring a speedup. See [caches](caches.md).
+Use `-count=1` for fresh device evidence, timings and inputs outside Go's
+cache tracking. A focused `-run` selection has its own test cache entry.
+The smoke gallery has another cache. `SMOKES_FRESH=1` requests fresh
+smoke renders. Film resume and section reuse can also avoid work. Check
+the [cache behavior](caches.md) and trace counters before reporting a
+speedup.

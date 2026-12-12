@@ -12,7 +12,7 @@ The renders, with a README each, are kept outside this repository, under
 `renders/2026-11-10-moonlake-2k`.
 
 These are the tools, flags and measurements used for the November 2026
-film. For the current compositor interfaces, see [Omnipositor](omnipositor/README.md).
+film. For the current compositor interfaces, see [Omnipositor](https://github.com/slayer-engine/omnipositor/blob/main/README.md).
 
 ## the pieces
 

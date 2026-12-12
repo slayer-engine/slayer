@@ -1,3 +1,44 @@
+## slayer v0.2.1 11 dec 2026
+
+Interface contracts, generated mocks and post-split documentation.
+
+- **Program and set-reader interfaces with mocks.** Added
+  `github.com/slayer-engine/slayer/door/bench` (`Slayer`, `Checkout`, `Runner`,
+  `NewExecRunner`, `Size`) and `set.Reader` with immutable
+  `set.DefaultReader()`, plus generated `mockgen` mocks in `door/bench/mocks`
+  and `set/mocks` registered in `.game5/runs/30-mocks.game` so downstream tools
+  can test against Slayer's real interfaces without rendering.
+- **CLI contract and test auditing.** Added a no-render `door` contract test
+  verifying `door/bench`'s emitted `assess` and `draw` arguments parse cleanly
+  against `door`'s declarations, and pinned
+  `github.com/slayer-engine/tooling/cmd/testaudit` as a Go tool in both the
+  root and `door` modules.
+- **Post-split documentation.** Unified the Slayer landing page and updated
+  reader, package and agent guides (`README.md`, `PACKAGES.md`, `AGENTS.md`,
+  `set/PACKAGE.md`) for the split `slayer-engine` repositories.
+- **Standalone test readiness.** Declared `SLAYER_ASSETS` in
+  `.game5/wants/slayer_assets.game`, switched `doc/examples/jobs/first-film.yaml`
+  to the built-in `@leap` score, and localized pre-split test fixtures in
+  `session`, `set`, `improv/magnetar` and `improv/quasar/hosted` so `game check`
+  passes in a lone `slayer` checkout.
+
+## slayer v0.2.0 11 dec 2026
+
+The engine split: 13 independently versioned `slayer-engine` Go modules
+published cleanly to `dist` and `proxy.golang.org`.
+
+- **Standalone module graph.** Extracted shared foundation, assets,
+  manufactory, film, typography, tooling and companion apps into their own
+  `github.com/slayer-engine/*` modules pinned at `v0.2.0`, and dropped all
+  intra-repo `replace` directives so
+  `go install github.com/slayer-engine/slayer/door/cmd/slayer@v0.2.0` works
+  cold from the public Go proxy.
+- **Verification and hygiene.** Added Tier 1 (`tools/check-tier1.sh`) and
+  end-to-end smoke (`tools/e2e-smoke.sh`) verification scripts, exported
+  `set.EcosystemV2Schema`, updated `SLAYER_ASSETS` and `SLAYER_SETS`
+  resolution for standalone checkouts, bumped pinned `game` to `v0.5.7`, and
+  refreshed `art/slayer.ansi` (thrash v12).
+
 ## slayer v0.1.12 'Eris' 04 dec 2026 
 
 mostly unexpected release driven by external processes.
@@ -46,7 +87,7 @@ custom fitting function.
 - `slayer vaults export` writes the staged static geometry of a YAZ view
   or a named object as a GLB. The optional NanoVDB build can also export
   continuous voxel recipes as level sets and read them back into a set.
-  See [Oakland exchange](oakland/EXCHANGE.md).
+  See [Oakland exchange](https://github.com/slayer-engine/assets/blob/main/oakland/EXCHANGE.md).
 - Voxel sculptures can use continuous lofts and fitted mesh surfaces.
   Alder Mere Farm uses the new voxel yard fittings, and the manufactory
   adds 617 seeded tree species.
@@ -189,7 +230,7 @@ What is new:
   reveal reference kept in that collection's archive. Ferruccio browses
   the companion library and preserves source manifests when saving a
   scene there. Its bundled catalogue and schemas come from Slayer's
-  producer files. The refreshed [Ferruccio Quick Start](doc/applications/ferruccio/Ferruccio%20Quick%20Start.pdf)
+  producer files. The refreshed [Ferruccio Quick Start](https://github.com/slayer-engine/ferruccio/blob/main/doc/Ferruccio%20Quick%20Start.pdf)
   shows the companion library workflow, the Larson scenes and the render settings.
 - The Alfa golden at `sets/alfa.yaml` has separate views above and below
   the waterline and runs without a source shelf.
@@ -339,7 +380,7 @@ Before you upgrade:
   session. Edits are spliced into the file's own bytes, so its layout and comments are
   kept. The model is a checkpoint manifest named by `rash-checkpoint` in the settings,
   its files pinned by SHA-256 and verified before it is used; `--replay` answers from a
-  recorded session instead. See [the rash design](rash/DESIGN.md).
+  recorded session instead. See [the rash design](https://github.com/slayer-engine/slash/blob/main/rash/DESIGN.md).
 
 - Added: **slash, the slayer shell**, `bin/slash` says what each package is on
   entering it, and holds the checkout's own commands beside the coreutils.
@@ -351,21 +392,21 @@ Before you upgrade:
   and what merges cleanly. The prompt and output are highlighted by role in
   Charmtone, with every colour held to 4.5 to 1 contrast on dark and light
   grounds; the line editor has emacs keys and tab completion. `rash WORDS` asks
-  a local model for a set. See [the slash notes](cmd/slash/PACKAGE.md), and
+  a local model for a set. See [the slash notes](https://github.com/slayer-engine/slash/blob/main/cmd/slash/PACKAGE.md), and
   `cmd/slash/slash.tape` for a recording made with vhs.
 
 - Added: `dispatch`, which picks the local model for a request by counting
   what it asks for, with no model in the loop. Tiers are set in the
   settings file, a tier with no model is skipped upward, and each choice is
   logged. `slayer dispatch-check` measures it over cases. See
-  [dispatch](dispatch/PACKAGE.md).
+  [dispatch](door/dispatch/PACKAGE.md).
 
 - Added: set constructors declare their options once (pose, count,
   representation, phase, seconds, season), the set reader checks them, and
   a constructor can write the set that places its kind. The fish,
   pinniped, theropod, squid and whale books list their species. Packages
   have PACKAGE.md pages saying what each is and where it sits. See
-  [set](set/PACKAGE.md) and [the manufactory](manufacture/PACKAGE.md).
+  [set](set/PACKAGE.md) and [the manufactory](https://github.com/slayer-engine/manufactory/blob/main/manufacture/PACKAGE.md).
 
 - Added: vehicles. Aircraft, race cars, trucks and ground-effect craft are
   built from one YAML profile schema, with a built-in profile for each
@@ -457,9 +498,9 @@ the delivered interface.
 
   The packaged app can start a private Azazel queue or use an existing one.
   Ferruccio submits stills; inspecting a film in the working view does not
-  submit a film render. See the [quick start](doc/applications/ferruccio/quick-start.md),
-  [working view](doc/applications/ferruccio/WORKING-VIEW.md) and
-  [full still notes](ferruccio/internal/preview/FULL-RENDER.md).
+  submit a film render. See the [quick start](https://github.com/slayer-engine/ferruccio/blob/main/doc/quick-start.md),
+  [working view](https://github.com/slayer-engine/ferruccio/blob/main/doc/WORKING-VIEW.md) and
+  [full still notes](https://github.com/slayer-engine/ferruccio/blob/main/internal/preview/FULL-RENDER.md).
 
 - Added: exact totals of 1–64 samples per pixel, including eligible native
   Metal pinhole stills, and the 1080 × 960 `half-portrait` film preset.
@@ -4029,7 +4070,7 @@ out where they belong; this inventory is not a fresh test or release verdict.
 
 - Added the design and private primitives for a future frame/film/check queue.
   **There is no runnable queue, shared admission transaction or supervisor.**
-  See [Azazel](azazel/README.md).
+  See [Azazel](https://github.com/slayer-engine/azazel).
 - Added overflow-safe memory assessment, identified reservation proposals,
   supplied host-condition checks and their ordinary admission composition.
   Low disk takes precedence, unavailable observations hold work and a

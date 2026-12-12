@@ -11,7 +11,7 @@ comment beside each number.
 ## Profile and sets
 
 - `swim`: the animal in an authored three-second swim loop, driven
-  by scene time. Set: `orca-clean-05.yaml` (in the slayer-sets repository), cameras `side`,
+  by scene time. Set: `orca-clean-05.yaml` (in [Assets](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/whales/orca/orca-clean-05.yaml)), cameras `side`,
   `quarter` and `close` (the head's skin).
 - `bones`: the skeleton alone, at rest. Set:
   `orca-clean-05-bones.yaml`, cameras `side`, `quarter` and

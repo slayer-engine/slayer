@@ -76,7 +76,7 @@ book and recipe own the species profile, seeded columns and stem dimensions; the
 kind adapts them to manufacture. Kelp is an alga; its water condition and forest
 selection are recipe options.
 
-The general-purpose [`branching`](../manufactory/manufacture/branching) package supplies
+The general-purpose [`branching`](https://github.com/slayer-engine/manufactory/tree/main/manufacture/branching) package supplies
 `NewGrowth`, `NewLimb`, `NewSleeve`, `NewLeaf`, `NewRing` and `NewWhorls`,
 as well as the breadth-first expansion used by seasonal growth. It is not a
 plant-only taxonomy. Conifer shoots use the family’s indexed depth-first planner;

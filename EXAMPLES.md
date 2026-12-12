@@ -1,39 +1,49 @@
-# what Slayer draws
+# Slayer examples
 
-start with [a small still](doc/examples/jobs/first-picture.yaml) or
-[a short film with music](doc/examples/jobs/first-film.yaml). both use
-Slayer’s CPU renderer and a built-in scene. MP4 encoding uses AVFoundation
-on macOS.
-see [getting started](doc/getting-started.md) for setup.
+Run these from the Slayer checkout root after [your first picture](doc/getting-started.md).
+That walkthrough sets up the render cache and explains what a job writes.
+
+| To try | Open | What you need |
+| --- | --- | --- |
+| Change a lamp | [Clay ball](sets/clay-ball.yaml) | Slayer and a writable cache |
+| Explore a world from several cameras | [Caprica and Vaults](doc/case-studies/bajor.md#inspect-a-working-view) | The inline YAZ bundle in this checkout |
+| Draw 10,000 buildings | [City grid](doc/examples/jobs/city-grid-10000.yaml) | Native Metal for the [set's default renderer](doc/city-grid-10000.yaml) |
+| Try a rotating swarm or two inhabited rings | [Lantern](doc/examples/jobs/lantern-portrait.yaml) or [Orbital](doc/examples/jobs/orbital-portrait.yaml) | Metal |
+| Trace a district by the bay | [Futian](doc/case-studies/futian.md) | Terrain, solar spectrum and fonts on the source shelf |
+| Follow the seasons across the water | [Tidal Basin](doc/case-studies/tidal-basin.md) | The Assets checkout and terrain on the source shelf |
+
+## Draw a set
+
+A set describes a world. A job can choose a camera in that world and
+specify a film, renderer and output paths. You can also draw a set
+directly. Try the [clay ball](sets/clay-ball.yaml) from this checkout.
 
 ```sh
-game build slayer
-game run slayer -- draw doc/examples/jobs/first-picture.yaml
-game run slayer -- draw doc/examples/jobs/first-film.yaml
+./bin/slayer draw sets/clay-ball.yaml --renderer cpu --out out/clay.png
 ```
 
-look for `out/first-picture.png`, `out/first-picture.pfm` and
-`out/first-film.mp4`. a PFM is a raw image that can be
-[developed again](door/README.md) with different print settings.
+For a house under Saturn or a spacecraft, use
+[Assets](https://github.com/slayer-engine/assets/tree/main/sets).
+With the `assets` checkout alongside `slayer`, point `SLAYER_SETS` at its
+`sets` directory. Inspect the resolved job before tracing the picture.
+
+```sh
+export SLAYER_SETS="$(cd ../assets/sets && pwd)"
+./bin/slayer draw "$SLAYER_SETS/shoebox.yaml" --dry-run
+./bin/slayer assess "$SLAYER_SETS/webb-at-l2.yaml"
+```
 
 ## Develop one frame twice
 
-The [Caprica and Fresno set](doc/examples/system-book/caprica-fresno-pair-v1.yaml)
-places two fictional bodies in one frame. The set supplies the orbital
-inputs. Caprica’s clouds, atmospheric tint and the camera are authored
-choices. The renderer traces the illumination and writes its computed linear light to a PFM file.
+![Two prints of Caprica and Fresno. The darker print keeps cloud detail and the brighter print brings out stars.](doc/media/caprica-exposures.jpg)
 
-Start with the [build setup](doc/building.md) and run from the checkout
-root on a Mac that supports Slayer’s [native Metal backend](doc/renderer.md#backends).
-This traces the [released job](doc/examples/system-book/caprica-fresno-pair-v1-job.yaml)
-once at 800 × 800. The two `develop` commands reuse its raw output.
+The [Caprica and Fresno job](doc/examples/system-book/caprica-fresno-pair-v1-job.yaml)
+uses native Metal. Draw once to record linear light. The two
+`develop` commands read that same PFM and apply different exposure settings.
 
 ```sh
-export SLAYER_CACHE="$PWD/out/cache"
-mkdir -p "$SLAYER_CACHE"
 book=doc/examples/system-book
 raw=out/2026-11-27-system-caprica-fresno-pair-v1/light.pfm
-
 ./bin/slayer assess "$book/caprica-fresno-pair-v1-job.yaml"
 ./bin/slayer draw "$book/caprica-fresno-pair-v1-job.yaml"
 ./bin/slayer develop "$book/caprica-fresno-pair-print-minus2.yaml" "$raw" \
@@ -42,62 +52,43 @@ raw=out/2026-11-27-system-caprica-fresno-pair-v1/light.pfm
     --out out/caprica-plus2.png
 ```
 
-Both prints use the same tone curve. The [−2 stop job](doc/examples/system-book/caprica-fresno-pair-print-minus2.yaml)
-retains more cloud detail. The [+2 stop job](doc/examples/system-book/caprica-fresno-pair-print-plus2.yaml)
-lifts the faint stars and clips the brightest part of Caprica. The README
-comparison comes from this test view. The gallery opens with a
-different shot.
+Compare the [−2 stop print](doc/examples/system-book/caprica-fresno-pair-print-minus2.yaml)
+with the [+2 stop print](doc/examples/system-book/caprica-fresno-pair-print-plus2.yaml).
+The brighter print clips part of the day side. The comparison above
+comes from a v0.1.10 trace. [About the scene](doc/case-studies/caprica.md) ·
+[How development works](door/README.md#develop)
 
-The pair was traced with public [v0.1.10](https://github.com/janearc/slayer/releases/tag/v0.1.10),
-commit `d5a0b5b65`, on an Apple M3 Max. The raw SHA-256 stayed
-`73a21b2aca5993595a13e751ab973814191f57836dc3599e514502e7c932d735`
-after both developments. [The darkroom](door/README.md#develop)
+## Smoke scenes
 
-The [case studies](doc/case-studies/README.md) follow Caprica, the Tidal
-Basin, Futian and Bajor from their inputs to the published result or
-catalogue.
-
-## scenes to try
-
-| scene | what it shows | input |
-| --- | --- | --- |
-| lantern | a star lights haze through the gaps in a rotating swarm of panels | [lantern portrait job](doc/examples/jobs/lantern-portrait.yaml) |
-| orbital | two inhabited rings turn in opposite directions around a beamed star | [orbital portrait job](doc/examples/jobs/orbital-portrait.yaml) |
-| Webb at L2 | seeded models of Webb and the Larson with a distant sun and the Larson’s own lights | Webb set (webb-at-l2.yaml, in the slayer-sets repository) |
-| shoebox | a house, its materials and its cameras built from YAML | shoebox set (shoebox.yaml) |
-| hillside | an observatory and a seeded forest on surveyed volcanic ground | [observatory set and setup](doc/observatory-ecosystem.md) |
-| macrostructures | a gallery of seeded arcologies, spires and bridges | [macrostructures job](doc/examples/jobs/macrostructures.yaml) |
-
-both sets and jobs can go straight to `slayer draw`. check a file and its
-render setup without tracing a frame with `slayer assess FILE`. the
-portrait jobs request Metal. the observatory also needs its elevation
-model. see [renderer modes](doc/modes.md) and [set authoring](doc/sets.md).
-
-## smoke scenes
-
-Slayer’s numbered scenes isolate rendering behaviour, including light
-and shadows, volumes, optics, astronomical scale and bands. list the
-scenes and groups available in your build, or assess a particular scene:
+Numbered test scenes isolate behaviours such as shadows, volumes and
+optics. Preview a scene with `demo show`. Use `assess --smokes` for a
+reference comparison. The output directory receives the images and result.
 
 ```sh
-game run slayer -- list smokes
-game run slayer -- assess --smokes 9 --out out/smoke-nine
+./bin/slayer list smokes
+./bin/slayer demo show 1
+./bin/slayer assess --smokes 9 --out out/smoke-nine
 ```
 
-`--out` copies the pictures and the comparison result. use `--fresh`
-to redraw a cached result, or `--small` for a smaller frame with fewer
-rays. see the [source](scene/smoke) for a scene’s assumptions and datasets.
+[Preview options](doc/demos.md) · [Smoke scene definitions](scene/smoke)
 
-## scenes by name
+## Scenes by name
+
+Run `./bin/slayer list scenes` for named scenes and their `scene.with`
+parameters. Run `./bin/slayer list kinds` for the objects a set can place.
+[Set authoring](doc/sets.md) · [Spacecraft guide](doc/model/spacecraft/guide/README.md)
+
+## A short film
+
+The [first film job](doc/examples/jobs/first-film.yaml) renders 18 CPU
+frames with music. Its tune path expects a sibling checkout of
+[Scrith](https://github.com/slayer-engine/scrith/blob/main/music/cheeptune/examples/sunrun.json)
+named `scrith`. MP4 encoding needs macOS with cgo.
 
 ```sh
-game run slayer -- list scenes
-game run slayer -- list kinds
+./bin/slayer draw doc/examples/jobs/first-film.yaml
 ```
 
-`list scenes` describes procedural scenes and the parameters accepted
-under `scene.with` in a job. the names include `swarm`, `orbital`, `ring`,
-`moonrise` and the `weather` map renderer. `list kinds` shows the kinds a
-set can place. see [example jobs](doc/examples/jobs/README.md) and the
-[spacecraft walkthrough](doc/model/spacecraft/guide/README.md) for more
-files to open or draw.
+Look for the PNG sequence in `out/first-film/` and the movie in
+`out/first-film.mp4`. [Example jobs](doc/examples/jobs/README.md) ·
+[Scene studies](doc/case-studies/README.md) · [Agent guide](AGENTS.md)

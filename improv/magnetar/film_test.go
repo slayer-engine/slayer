@@ -14,9 +14,9 @@ import (
 	"testing"
 )
 
-// library is where the repository keeps the scores and cut sheets the
-// film's plan names.
-const library = "../../../scrith/music/cheeptune/library"
+// library is where the test keeps the score and cut sheet the film's
+// plan names.
+const library = "testdata"
 
 // writePNG writes a solid picture of a size to a path.
 func writePNG(t *testing.T, path string, size image.Point, ink color.RGBA) {

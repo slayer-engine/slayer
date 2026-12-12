@@ -2,7 +2,7 @@
 
 these are the golden sets: the few worlds that ship with slayer, kept
 so that a checkout has something real to draw. every other authored
-world is in slayer-sets, a separate repository, which slayer reads
+world is in [Assets](https://github.com/slayer-engine/assets/tree/main/sets), a separate repository, which slayer reads
 through `SLAYER_SETS`. add a new set there, never here. a test that
 needs one of those worlds skips when `SLAYER_SETS` is not set.
 

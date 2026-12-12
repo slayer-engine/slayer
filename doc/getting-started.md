@@ -1,163 +1,95 @@
-# Getting started with Slayer
+# Your first picture with Slayer
 
-Slayer makes pictures and films by tracing light through a scene. This
-page takes you from a fresh checkout to two finished pictures. The two
-pictures below need no extra data from the source shelf.
+Draw a small still, then change the sampling and compare its edges.
+The job runs on the CPU and uses a scene built into Slayer. Once you have
+[built Slayer](building.md), you can run this example without downloading
+scene data or checking out another repository.
 
-Run every command from the checkout root. First follow [Building Slayer](building.md)
-to install Git, Game and the Go version in `go.mod`, and set up the source
-shelf used during the build. On macOS the build may print a linker warning
-about a duplicate `-lobjc`; it is harmless.
+## Draw the picture
 
-## Set up
-
-```sh
-export SROOT="$PWD/out"
-export SLAYER_CACHE="${SROOT}/render/cache"
-export SLAYER_RENDERS="${SROOT}/render"
-mkdir -p "${SROOT}/render/cache" "${SROOT}/render/frames"
-game build slayer
-```
-
-The build verifies the research sources first. The named `slayer` target
-builds this binary; use the ordinary `game build` when retaining stamped
-binaries as render evidence. See [Building](building.md) for provenance.
-
-`SLAYER_CACHE` is one absolute folder where slayer keeps work it can do
-again. `slayer assess` and `slayer draw` stop without it:
-
-    diskcache: SLAYER_CACHE is not set
-
-`slayer list` and `slayer draw --dry-run` run without it.
-
-`SLAYER_SHELF` is the folder of published sources behind slayer's physical
-values. Neither picture on this page reads it, and both drew with it unset.
-Jobs that need data slayer does not ship, such as terrain models and star
-catalogues, are the ones that need the shelf. See [Building](building.md)
-for how to fetch it before drawing those.
-
-## Check your installation
-
-After building, run:
+Run these commands from the Slayer checkout root. The cache needs a
+writable directory with an absolute path.
 
 ```sh
-./bin/slayer test-slay
+export SLAYER_CACHE="$PWD/out/cache"
+mkdir -p "$SLAYER_CACHE"
+./bin/slayer draw doc/examples/jobs/first-picture.yaml
 ```
 
-Test-slay needs only the writable cache and render directory from setup.
-It draws a clay ball, reports the PNG path and elapsed time, and uses the
-CPU if Metal has no device.
+Open `out/first-picture.png`. Look at the outline of the ball and the edge
+of its shadow on the floor.
 
-For a fuller installation check, run `./bin/slayer pre-flight`. It can
-report missing `SLAYER_SHELF`, `SLAYER_DATA` or `SLAYER_SETS` and exit
-with a nonzero status. The CPU first-picture job below runs with those
-three settings unset. For scenes that use external data, pre-flight
-shows which settings need attention.
+![A ball casting a shadow on a pale floor, rendered at 160 by 90 pixels.](media/first-picture.png)
 
-## Your first picture
+The job also writes `out/first-picture.pfm`. This file holds the linear
+light that reached the camera. Keep it if you want to
+[change the exposure](../EXAMPLES.md#develop-one-frame-twice) later.
 
-The first-picture job is a ball on a floor at 160 by 90 pixels, drawn on
-the CPU. First ask whether it will draw, then what it would write:
+## Compare the edges
 
-```sh
-./bin/slayer assess doc/examples/jobs/first-picture.yaml
-./bin/slayer draw doc/examples/jobs/first-picture.yaml --dry-run
-```
-
-`assess` prints `first-picture.yaml will draw, as a still; nothing was
-drawn`. The dry run prints the job as slayer resolved it and the two files
-it would write. Now draw it:
+Use the same scene and take four samples per pixel. Keep the first PNG
+beside the new one.
 
 ```sh
 ./bin/slayer draw doc/examples/jobs/first-picture.yaml \
-    --out "${SROOT}/render/frames/first-picture.png"
+    --rays 2 --out out/four-samples.png
 ```
 
-It prints the paths to the picture and raw-light file when they are written.
+Zoom in on the two PNGs. A pixel that straddles the ball and the floor
+can now take some light from each. The `--rays` value counts samples
+along each side of the pixel, so 2 gives a 2 × 2 grid. The `--out` flag
+changes only the PNG path. This draw writes the PFM again.
 
-The picture is `${SROOT}/render/frames/first-picture.png`: a peach ball with
-a hard shadow on a pale grey floor. The raw light is `out/first-picture.pfm`
-in the checkout. A PNG is developed for your screen; a PFM keeps the light
-as computed, before development. `--out` moves the picture and leaves the
-PFM where the job put it. Git ignores `out/`.
+## Read the job
 
-## What a job file is
+Open [first-picture.yaml](examples/jobs/first-picture.yaml). A job records
+what to draw and what to save. The same file can travel with the scene.
 
-A job describes one photograph: what to draw, how big, and where to write
-it. This is all of `doc/examples/jobs/first-picture.yaml`:
+| Field | What it controls |
+| --- | --- |
+| `$schema` | The job format. Keep the identifier exactly as written. Slayer checks it locally. |
+| `scene: {smoke: 1}` | The first numbered test scene. Run `./bin/slayer list smokes` to see the others. |
+| `renderer: cpu` | The processor that traces the rays. |
+| `film` | Image dimensions and sampling. Command-line flags override these values for one draw. |
+| `at` | The instant to draw, here zero seconds. |
+| `outputs` | Paths relative to the job file. From `doc/examples/jobs/`, the path `../../../out/` reaches the checkout's output directory. |
 
-```yaml
-$schema: https://github.com/janearc/slayer/schemas/job-v1.json
-scene: {smoke: 1}
-renderer: cpu
-film: {width: 160, height: 90, rays: 1}
-at: {value: 0, unit: s}
-outputs:
-  picture: ../../../out/first-picture.png
-  raw: ../../../out/first-picture.pfm
-```
-
-- `$schema` names the job format. `slayer schema` prints it.
-- `scene` says what to draw. Smoke 1 is a numbered test scene; `slayer
-  list smokes` shows them all.
-- `renderer` is `cpu` or one of the Metal choices. `cpu` needs no GPU.
-- `film` is the frame. `rays` counts rays along each side of a pixel, so 2
-  means four rays per pixel.
-- `at` is the moment of the scene to draw.
-- `outputs` names the files. Paths are relative to the job file, not to
-  your terminal, which is why `../../../out/` lands in the checkout's
-  `out/`.
-
-Flags such as `--width`, `--height`, `--rays` and `--out` override the
-job for one draw. `slayer draw --help` lists them.
-
-## A bigger picture
-
-The city-grid job lays out ten thousand buildings and draws them from
-above at 1280 by 720. It reads only files in this repository.
+Before a larger draw, inspect the resolved paths and check whether the
+scene can be staged. Both commands leave the picture files alone.
 
 ```sh
-./bin/slayer draw doc/examples/jobs/city-grid-10000.yaml \
-    --out "${SROOT}/render/frames/city-grid-10000.png"
+./bin/slayer draw doc/examples/jobs/first-picture.yaml --dry-run
+./bin/slayer assess doc/examples/jobs/first-picture.yaml
 ```
 
-It took about two seconds here and wrote one file, the picture. The
-picture is `${SROOT}/render/frames/city-grid-10000.png`: a square of street
-grid seen at an angle, with grey and rust-red buildings and a few taller
-towers, on a dark olive-grey ground.
+## Try an editable set
 
-The buildings are not drawn by hand. Each is made from a recipe by the
-manufactory, and the job only names the set and a camera. This job has no
-`raw` output, so no PFM is written.
-
-## See what there is
+A [set](sets.md) describes the world, camera and lights. Draw the
+[clay ball](../sets/clay-ball.yaml) directly from its set file.
 
 ```sh
-./bin/slayer list
-./bin/slayer list smokes
-./bin/slayer list scenes
-./bin/slayer cache
+./bin/slayer draw sets/clay-ball.yaml --renderer cpu --out out/clay.png
 ```
 
-`list` names its headings: scenes, smokes, presets, stocks, tunes,
-voicings, library and kinds. `list HEADING` shows one. `cache` says what
-each cache under `SLAYER_CACHE` holds and how much room it may use.
+In the YAML, find the `key` lamp under `scene.world.lamps`. Its position
+sets the direction of the light. To experiment, copy the set to
+`out/clay.yaml`, change the lamp's first coordinate from `-3` to `3`
+and draw the copy to a new file. The bright side should move across the ball.
 
-## Where to go next
+## Check your installation
 
-- [Example jobs](examples/jobs/README.md): one job of each kind to read and
-  draw.
-- [Job format](../job/README.md): every key a job accepts, including print
-  and stock.
-- [Output and resume](../door/README.md): read before moving or reusing a
-  long render's files.
-- [Sets](sets.md): the world files a job's `scene: {set: PATH}` names.
-- [Modes](modes.md): careful measurement and fast films.
-- [Renderer](renderer.md): geometry, backends, films and gravity.
-- [Light](light.md): illumination, shadows, mist and development.
-- [Music](music.md): choosing, writing and synchronizing sound.
-- [Making models](making-models.md): construct through the manufactory.
-- [Testing](testing.md): choose a focused check before a full render suite.
-- [Building](building.md): the project runner, checks and the source shelf.
-- [Azazel](azazel.md): the shared render queue and worker.
-- [Examples](../EXAMPLES.md): more scenes and application commands.
+`test-slay` draws the clay ball in a dated folder and checks that the
+frame contains finite, varying light. It uses Metal when available and
+falls back to the CPU.
+
+```sh
+export SLAYER_RENDERS="$PWD/out/render"
+mkdir -p "$SLAYER_RENDERS/frames"
+./bin/slayer test-slay
+```
+
+For external scenes, `./bin/slayer pre-flight` also checks the source
+shelf, data and sets. A missing setting there can be specific to those
+scenes. See [build and data setup](building.md).
+
+[More examples](../EXAMPLES.md) · [Job reference](../job/README.md) · [Outputs and resume](../door/README.md) · [Agent guide](../AGENTS.md)

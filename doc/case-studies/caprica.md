@@ -5,7 +5,7 @@
 Fresno is the bright body. Caprica is the world beneath the camera. This
 shot asks what it would look like to stand above the clouds of a rocky
 planet whose nearby source of light is a fictional molten body.
-[See the Caprica look book](https://slayer-site-cyan.vercel.app/caprica)
+[Caprica look book](../caprica-lookbook.md)
 
 ## From a binary to a point of view
 
@@ -13,8 +13,8 @@ The set starts with a main-sequence star and a white dwarf. The primary's
 birth mass and age go into a stellar model that supplies its radius,
 temperature and luminosity. The white dwarf's mass, temperature and radius
 are inputs. Slayer derives its luminosity from the Stefan–Boltzmann law,
-using the surface area times σT⁴. The primary uses a stellar model.
-The remnant uses an authored state at the chosen epoch.
+using the surface area times σT⁴. The remnant uses
+an authored state at the chosen epoch.
 
 [Binary generator](../../scene/generate/binary.go)
 
@@ -53,7 +53,7 @@ pattern. The tracer evaluates the light through those fields. The rim
 and cloud deck depend on the camera and illumination as well as on
 those choices.
 
-[Air density code](../../scrith/scene/medium/air.go) ·
+[Air density code](https://github.com/slayer-engine/scrith/blob/main/scene/medium/air.go) ·
 [Cloud shell staging](../../scene/bodies/bodies.go) ·
 [Surface and volume passes](../renderer.md#separate-surface-and-volume-passes)
 
@@ -68,8 +68,24 @@ its assumed radioactive heat source would have decayed too far to
 account for the molten state at the chosen age.
 
 [Planet generator](../../scene/generate/planet.go) ·
-[Recorded Caprica findings](https://github.com/janearc/slayer/blob/v0.1.9/doc/examples/system-book/findings.md) ·
 [Atmospheric scattering reference](https://ebruneton.github.io/precomputed_atmospheric_scattering/index.html)
+
+## The quarter-phase banner
+
+The [Slayer banner](../../README.md) crops a 1080 × 960 portrait.
+The camera looks across the boundary between day and night, where
+low sunlight picks out the tops of the clouds.
+
+The original study used the `02-quarter` camera in a separate look book
+scene. These are its camera and film settings. For a complete job in
+this checkout, try the [Caprica and Fresno pair](../examples/system-book/caprica-fresno-pair-v1-job.yaml).
+
+```yaml
+renderer: gpu-native
+shortcuts: {restir: off}
+film: {preset: half-portrait, rays: 3, wide: 40, exposure: 0.0013}
+camera: {name: 02-quarter}
+```
 
 ## One trace and two prints
 
@@ -77,8 +93,8 @@ account for the molten state at the chosen age.
 
 In this second view of the system, the −2 stop print keeps cloud detail.
 The +2 stop print brings up the starfield and clips the bright limb.
-Both come from one 800 × 800 native Metal trace on v0.1.10. I checked
-the raw PFM's SHA-256 before and after changing only the print exposure.
+Both come from one 800 × 800 native Metal trace on v0.1.10. Only the
+print exposure changes between the two developments.
 The opening gallery image is a separate shot.
 [Reproduce the comparison](../../EXAMPLES.md#develop-one-frame-twice)
 

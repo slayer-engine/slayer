@@ -1,7 +1,7 @@
 # The Slayer renderer
 
 Slayer renders stills and films on the CPU or through Metal on macOS.
-choose the backend alongside the scene detail, sampling, lighting and
+Choose the backend alongside the scene detail, sampling, lighting and
 development settings.
 
 ## From world to picture
@@ -14,9 +14,8 @@ development settings.
 5. Sample averaging makes a linear RGB frame with coverage and depth.
 6. Development applies a print or film stock, then output writes the image.
 
-the CPU and GPU paths return the same linear-frame representation.
-[package boundaries](../PACKAGES.md) describes staging, tracing,
-development and output in code.
+The CPU and GPU paths return the same linear frame. See the
+[package map](../PACKAGES.md) for staging, tracing, development and output.
 
 ## Backends
 
@@ -53,7 +52,7 @@ evaluation. Read the returned unsupported-feature error when adding a type.
 An opt-in CPU material can diffuse a portion of direct lamp and sky
 illumination laterally across a smooth, opaque Slayer mesh. This is a
 mesh-based RGB approximation with one Gaussian per channel. Metal
-refuses the material. See [bioform paint and tissue](../manufactory/bioforms/README.md)
+refuses the material. See [bioform paint and tissue](https://github.com/slayer-engine/manufactory/blob/main/bioforms/README.md)
 for the material API, sampling bounds and transport limits.
 
 A separate opt-in CPU response transfers light across a closed mesh

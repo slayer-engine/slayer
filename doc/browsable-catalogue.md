@@ -77,7 +77,7 @@ To make a book with just those specimens:
 game run catalogue-render -- j58 j58-test-stand f110 yj93 f119 xa102 f135 merlin-v12 shvetsov-ash-73tk kuznetsov-nk-12 desmosedici-stradale detroit-diesel-8v-71 wide-v12 --out out/gadgets
 ```
 
-The jet engine studio (jet-engines.yaml, in the slayer-sets repository) has assembled,
+The jet engine studio (jet-engines.yaml, in [Assets](https://github.com/slayer-engine/assets/blob/main/models/gadgets/jet-engines.yaml)) has assembled,
 exposed and exploded views of five jet displays. Its
 [component recipes](model/gadgets/engine-displays.md) select each module
 for placement in a set.

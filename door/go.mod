@@ -36,6 +36,7 @@ require (
 	github.com/muesli/gamut v0.3.1 // indirect
 	github.com/muesli/kmeans v0.3.1 // indirect
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.2 // indirect
+	github.com/slayer-engine/tooling v0.2.0 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/xrash/smetrics v0.0.0-20201216005158-039620a65673 // indirect
@@ -46,4 +47,7 @@ require (
 	golang.org/x/tools v0.53.0 // indirect
 )
 
-tool go.uber.org/mock/mockgen
+tool (
+	github.com/slayer-engine/tooling/cmd/testaudit
+	go.uber.org/mock/mockgen
+)

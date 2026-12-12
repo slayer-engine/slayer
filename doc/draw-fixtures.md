@@ -1,18 +1,21 @@
-# Fast draw fixtures
+# Slayer draw fixtures
 
-Set `SLAYER_SETS` to the absolute path of a Slayer Sets checkout
-containing `.goldens/session-draw/`. You can export it in your shell
-or add `set SLAYER_SETS /path/to/slayer-sets` to your Slayer project
-block in Game. Builds, checks and release preparation run the fixtures
-through Game's pre-build target.
-
-Use the named runs to check the draw path on its own.
+These tests compare small rendered frames with approved reference images,
+called goldens. Set `SLAYER_SETS` to the absolute path of
+[Assets' sets directory](https://github.com/slayer-engine/assets/tree/main/sets).
+With the two repositories side by side, run from the Slayer checkout root.
 
 ```sh
+export SLAYER_SETS="$(cd ../assets/sets && pwd)"
+ls "$SLAYER_SETS/.goldens/session-draw"
 game run test-draw-quick
-game run test-draw-quick-metal
-game run test-draw-quick -- -run '^TestDrawFixtures$/^(conifers|needles)$' -v
 ```
+
+An unset `SLAYER_SETS` skips the comparisons. A configured directory
+missing the collection fails the tests. Check the output for the names
+of the cases that ran. On a Mac with native Metal traversal, run
+`game run test-draw-quick-metal` separately. Both targets also appear
+in the [pre-build checks](../.game5/targets/01-pre-build.game).
 
 Both runs compare decoded RGBA pixels exactly and report the first
 changed pixel and the total count. The Metal run uses the GPU lane on
@@ -45,41 +48,18 @@ opens a fresh scene and uses a private cache. The references were measured
 on macOS arm64. Other CPU architectures and Apple GPU families still need
 an observed comparison before any architecture-specific tolerance is chosen.
 
-Measured wall time on the development Mac with the Go build cache primed
-was 12.2 seconds for all 12 CPU images, 6.0 seconds for the six native Metal
-images and 3.7 seconds for the two conifer images. Two consecutive CPU runs
-and two consecutive Metal runs matched their respective references. Changing
-just the spruce seed from 3 to 4 failed the conifer check with 2,279 changed
-pixels. Restoring seed 3 passed.
+## What a passing comparison covers
 
-## How this fits the rest of the tests
-
-The inventory at `665aa05ef` contains 3,499 tracked Go test files across 86
-top-level directories and 15,421 declared `Test` functions. Of those, 576
-files and 1,564 declarations carry the `draw` build tag. These counts are
-a static inventory of declarations. Subtests and runtime skips are outside
-the count.
-
-| Layer | Existing checks that carry the deeper coverage |
-|---|---|
-| Scene ingestion and source pins | `set`, `job`, `door`, `vaults/authoring`, `session` staging and refusal suites, including `TestVersionOneStagesAsItAlwaysDid` with a real shelf |
-| Manufactured geometry and placement | `manufacture`, `manufactory/manufacture/plants/conifers`, `terrain`, `mesh`, `scrith/scene/shape`; catalogue geometry records, full-profile budgets, wind and stand placement remain separate from image appearance |
-| Transport and finishing | `trace/TestGoldenPictures` holds linear RGB, cover and depth numerically. `burning-trousers` has independent physics checks. `render`, `film` and `ninjafilm` check tone, alpha, depth, sampling, color and optics contracts |
-| Backend and device modes | `gpu` and `metal` check native vs. software traversal, composite passes, cached illumination, ReSTIR and backend refusal contracts |
-| Specialized scenes and output | `session`, `arid`, `improv`, `planet`, `weather` and `door` exercise full ocean and weather, fire fields and particles, orbital bodies, HUD, YAZ, temporal sampling, retained sections, resume/cancellation and output encoders |
-
-The quick suite covers representative paths from authored scene to developed
-image. Keep using targeted tests for linear radiance, depth, coverage,
-physically valid optics, and specialized features, and use `test-draw`
-for the broad draw tier. The fast run uses the pinned companion checkout and needs no installed
-source shelf. Alfa and Futian have separate scene checks. Large-scene resource budgets,
-caches under load and cross-feature interactions still need the full scenes.
+The [fixture tests](../session/draw_fixtures_test.go) cover twelve CPU
+images. Six also have a native Metal reference. The comparison covers the
+developed pixels for these scenes. For checks on linear light, depth,
+sampling, refusal conditions or larger scenes, see [testing](testing.md).
 
 ## Update a reference
 
 Use the update flag with a narrowly chosen subtest after an intended visual
 change. Review the resulting PNG against the previous image before accepting
-it. The update flag writes into the companion checkout. Normal runs
+it. The update flag writes into `$SLAYER_SETS/.goldens/session-draw/` in Assets. Normal runs
 read the references there.
 
 ```sh

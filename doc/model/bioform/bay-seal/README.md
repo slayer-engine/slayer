@@ -31,16 +31,14 @@ not a measured individual.
 
 ## Using it in a set
 
-`bay-seal.yaml` (in the slayer-sets repository) places one seal at the origin with seed 407,
+`bay-seal.yaml` (in [Assets](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/pinnipeds/bay-seal/bay-seal.yaml)) places one seal at the origin with seed 407,
 under authored studio light, with two cameras: `side` and `face`. The film
 uses a 39 degree lens. Each set supplies its own studio, cameras and light.
 
 The recipe selects `family: pinniped`, the `harbor-seal` species, and `study: bay` from
 the checked profile book. The study takes a seed and places the animal where the set
 puts it. Its drawn rig and pose are fixed by the study, with look settings from the
-profile; it does not use the profile's loft skeleton counts. The earlier `bay-nose-map`
-and `bay-face-map` comparisons are documented in the
-[material study](../../../../study/harbor-seal-four-pass/BAY-MATERIAL-COMPARISON.md).
+profile; it does not use the profile's loft skeleton counts.
 
 For a set alongside `bay-seal.yaml`, the recipe is:
 
@@ -49,12 +47,11 @@ recipes:
   profile-harbor-bay:
     animal:
       family: pinniped
-      file: ../../manufacture/animals/vertebrates/mammals/pinnipeds/profiles.yaml
       species: harbor-seal
       study: bay
 ```
 
-The file path is relative to the set. A study cannot be combined with a pose
+Manufactory supplies the profile. A study cannot be combined with a pose
 or representation; see [animal profile recipes](../../../animal-profile-recipes.md).
 
 ## Known faults and unfinished parts

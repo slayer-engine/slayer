@@ -32,7 +32,7 @@ from the rate rather than accumulating per-frame delays, avoiding drift.
 
 a glimpse sits at the midpoint of its share of the open interval.
 use its time to evaluate the world and its transform to place the
-camera. the [ninjafilm roll](../ninjafilm/README.md) integrates and
+camera. the [ninjafilm roll](https://github.com/slayer-engine/ninjafilm/blob/main/README.md) integrates and
 develops the resulting frames.
 
 ## job films

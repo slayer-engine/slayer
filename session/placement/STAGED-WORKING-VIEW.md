@@ -21,5 +21,5 @@ Staged geometry can carry an authored reference. A nearer unannotated
 surface still occludes a reference behind it. The caller checks that the
 source placement supports the requested edit. Native hit targets can
 refer to staged surfaces, so keep the owning session open while using
-them. Ferruccio's [working-view guide](../../../../ferruccio/doc/WORKING-VIEW.md)
+them. Ferruccio's [working-view guide](https://github.com/slayer-engine/ferruccio/blob/main/doc/WORKING-VIEW.md)
 describes its detached display and editing behavior.

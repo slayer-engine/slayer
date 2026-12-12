@@ -15,7 +15,7 @@ the spout (`manufactory/manufacture/cities/gargoyle-creatures.yaml`,
 `manufactory/manufacture/gargoyle_studies.go`).
 
 Its length, proportions and coat are in the checked
-[`squid-profiles.yaml`](../../../../manufactory/manufacture/animals/molluscs/squid/squid-profiles.yaml)
+[`squid-profiles.yaml`](https://github.com/slayer-engine/manufactory/blob/main/manufacture/animals/molluscs/squid/squid-profiles.yaml)
 book. In Go, `ReadSquidProfiles(path, bytes)` reads an independent book;
 `book.NewHumboldtSquid(phase)` selects its named profile, and
 `book.NewSquid(species, phase)` selects another entry.

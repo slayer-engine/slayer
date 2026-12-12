@@ -9,7 +9,7 @@ way to leaf, and the leaf gives way to wood. Matching time *relative to
 sunset* lets the changing date govern the lighting while keeping the
 comparison at the same part of the evening.
 
-[See the four seasons and the other cameras](https://slayer-site-cyan.vercel.app/basin)
+[Tidal Basin scenes and camera names in Assets](https://github.com/slayer-engine/assets/tree/main/sets/tidal-basin)
 
 ## A place, a calendar and a camera
 
@@ -24,7 +24,7 @@ Three kinds of information come together in the frame.
   fields over its chosen terrestrial set. The authored clock times for
   the four published frames are relative to their respective sunsets.
   The sky, snow and composition express the seasonal look.
-  [Vaults shot dates](../../vaults/authoring/README.md#shots) · [Gallery notes](https://slayer-site-cyan.vercel.app/basin)
+  [Vaults shot dates](../../vaults/authoring/README.md#shots)
 - **Plant stage.** Yoshino cherry, American elm and London plane have
   explicit stages from dormancy through autumn. With `season: by-date`,
   Gophernology uses the species, date, location and a nearby station's
@@ -41,20 +41,29 @@ flowers with stamens. The trees are generated from recipes and seeds,
 so the same tree can keep its place as its leaves and bloom change.
 Farther away the renderer uses simpler geometry.
 
-The gallery includes
-the isolated flower cluster, the morning seawall at peak bloom, and
-the same bower bare in winter. The current close views still show the
-limits of the model in the flatter leaf silhouettes and a thinner
-blossom canopy near the lens.
-
-[Flower study](https://slayer-site-cyan.vercel.app/basin#umbel) ·
 [Seasonal plant recipes](../plant-profile-recipes.md#a-tree-drawn-by-stage)
 
-The public gallery carries the frame series. The authoring guide
-describes its YAZ shot structure, including scene selection and the
-pinned terrain dependency. The full Basin bundle was absent from the
-public sets revision checked for this write-up. Use the gallery to
-inspect the result and the plant guide to try the smaller recipes.
-[Terrestrial YAZ views](../../vaults/authoring/README.md#drawing-a-still)
+## Change the season
 
+The [Assets scene](https://github.com/slayer-engine/assets/blob/main/sets/tidal-basin/tidal-basin.yaz)
+offers a different comparison from the four frames above. Its spring,
+fall and winter views share camera positions and use their own dates
+and lighting. After [setting up the shelf](../building.md) and
+[render cache](../getting-started.md), run from the Slayer checkout
+with an adjacent `assets` directory.
+
+```sh
+./bin/slayer sources fetch dcgis-tidal-basin-dtm-2024
+bundle=../assets/sets/tidal-basin/tidal-basin.yaz
+for season in spring fall winter; do
+    ./bin/slayer draw "$bundle" --camera "$season-seawall" --renderer cpu \
+        --width 480 --height 270 --rays 1 --out "out/$season-seawall.png"
+done
+```
+
+Compare the crowns against the sky and the shadows on the path.
+The small frame reduces pixel work. Slayer still stages the trees,
+buildings and terrain for each draw.
+
+[Terrestrial YAZ views](../../vaults/authoring/README.md#drawing-a-still) ·
 [All scene studies](README.md)

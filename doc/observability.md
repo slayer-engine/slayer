@@ -1,8 +1,9 @@
 # Observability and profiling
 
-Slayer, Azazel, Grissom and Ferruccio expose optional metrics and Go
-profiles. set a different loopback port for each running process.
-for an Azazel worker, set the metrics address when starting it:
+Slayer and its companion tools use [Scrith](https://github.com/slayer-engine/scrith)
+for metrics and Go profiles. Set a different loopback port for each process.
+For a long-running Slayer draw, set `SLAYER_METRICS_ADDR` in the renderer
+environment. For an [Azazel worker](azazel.md), use the queue executable.
 
 ```sh
 SLAYER_METRICS_ADDR=127.0.0.1:9464 azazel work --queue /absolute/queue --serve

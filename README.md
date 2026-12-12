@@ -1,87 +1,59 @@
+![Slayer, a ray tracer for computational astronomy. Sunlight falls across the cloud deck of Caprica.](doc/media/banner.png)
+
+_Caprica at quarter phase, rendered with Slayer on Metal. [Camera and film settings](doc/case-studies/caprica.md#the-quarter-phase-banner)_
+
 # Slayer
 
-Slayer is a Go ray tracer I built for computational astronomy. It follows
-light from emitters to sensors, and uses the same engine to render
-procedural worlds. It runs on the CPU and has a Metal backend for
-supported scenes on macOS.
+Slayer traces light through a scene and records what reaches the camera.
+You can draw a still, make a film or save the light and develop several
+pictures from one exposure. The engine runs on the CPU and supports
+Metal on macOS.
 
-**[See the gallery](https://slayer-site-cyan.vercel.app/caprica)** · **[Try Ferruccio on Apple silicon](https://github.com/janearc/slayer/releases/tag/v0.1.9)** · **[Run a first render from source](doc/getting-started.md)**
+**[For humans](doc/README.md)** · **[For agents](AGENTS.md)** · **[Package map](PACKAGES.md)** · **[Contributing](CONTRIBUTING.md)**
 
-![Glowing orange Fresno hangs above the curved, blue-grey cloud edge of Caprica.](doc/media/caprica-fresno.jpg)
+## Draw your first picture
 
-_Fresno, a molten world, rises above Caprica's clouds in this Slayer render from the fictional Caprica system._
+[Build Slayer](doc/building.md), then run this from the checkout root.
+The scene is built in. You can try it on the CPU without a scene library.
 
-## Try it
+```sh
+export SLAYER_CACHE="$PWD/out/cache"
+mkdir -p "$SLAYER_CACHE"
+./bin/slayer draw doc/examples/jobs/first-picture.yaml
+```
 
-**On an Apple silicon Mac**, the v0.1.9 release includes
-`Ferruccio.dmg`, Slayer's native scene editor. Open a bundled example,
-move an object and render a preview. [Ferruccio quick start for v0.1.9](https://github.com/janearc/slayer/blob/v0.1.9/doc/applications/ferruccio/quick-start.md)
+Open `out/first-picture.png`. The ball and its shadow are a quick way to
+see what happens at the edge of a pixel. [Change the sampling](doc/getting-started.md)
+or [move the lamp](doc/getting-started.md#try-an-editable-set).
 
-**From source**, the [build guide](doc/building.md) covers Go, Game and
-the source shelf used by the build. The [first-picture job](doc/examples/jobs/first-picture.yaml)
-runs on the CPU and needs no additional scene data after the build.
-It writes a PNG and a raw-light PFM.
+## One trace, two prints
 
-## One trace, two exposures
+![Two exposures of Caprica and Fresno. The darker print preserves cloud detail. More stars appear in the brighter one.](doc/media/caprica-exposures.jpg)
 
-![Two prints of the same view of Caprica and Fresno. The left retains cloud detail. On the right the day side is brighter and more stars are visible.](doc/media/caprica-exposures.jpg)
+_The same raw frame printed at −2 and +2 stops._
 
-_Left, −2 stops. Right, +2 stops. The camera and raw light are identical._
+The other file from the first draw, `out/first-picture.pfm`, holds linear
+light. Try a different white balance with that file, or use the Caprica
+job to reproduce the two exposures above.
 
-One exposure preserves the sunlit clouds. The other brings out fainter
-stars and clips the bright limb. I traced this second view of the Caprica
-system once on [v0.1.10](https://github.com/janearc/slayer/releases/tag/v0.1.10)
-and changed only the print exposure. [The render job](doc/examples/system-book/caprica-fresno-pair-v1-job.yaml) ·
-[Reproduce both prints](EXAMPLES.md#develop-one-frame-twice) · [How the darkroom works](door/README.md#develop)
+[Change the white balance](OPERATION.md#draw-once-develop-twice) ·
+[Develop one frame twice](EXAMPLES.md#develop-one-frame-twice) ·
+[Explore the scene studies](doc/case-studies/README.md)
 
-## Scene studies
+## Slayer engine ecosystem
 
-- [Caprica](doc/case-studies/caprica.md) follows the light from an authored
-  binary system through the planet's atmospheric limb.
-- [The Tidal Basin](doc/case-studies/tidal-basin.md) keeps one view across four
-  seasons and grows the Yoshino trees from the flower up.
-- [Futian](doc/case-studies/futian.md) makes the full city available to haze,
-  shadows and reflections. The staging numbers explain what that costs.
-- [Bajor and Vaults](doc/case-studies/bajor.md) use one world catalogue to name
-  a galaxy, two telescope targets and a dinosaur in Golden Gate Park.
+This repository holds the [Slayer engine](go.mod) and its
+[command line](door/README.md). The [package map](PACKAGES.md) follows
+a draw from its input file to the finished picture.
 
-## Where to start in the code
+- [Assets](https://github.com/slayer-engine/assets) holds scenes, models,
+  rigs and test images. [Manufactory](https://github.com/slayer-engine/manufactory)
+  grows trees, builds cities and makes the objects in a scene.
+- [Scrith](https://github.com/slayer-engine/scrith) supplies geometry,
+  materials, physics and the Metal bridge.
+  [ninjafilm](https://github.com/slayer-engine/ninjafilm) supplies film stocks.
+- [Ferruccio](https://github.com/slayer-engine/ferruccio) edits scenes on
+  macOS. [Slash](https://github.com/slayer-engine/slash) works in a terminal.
+  [Azazel](https://github.com/slayer-engine/azazel) queues renders.
 
-- **Build a world.** The manufactory turns parameters and seeds into
-  geometry. [Making models](doc/making-models.md) follows a spacecraft
-  and a tree from their recipes into a scene.
-- **Follow the light.** A job supplies the camera, time and output.
-  The CPU and Metal backends share a linear-frame representation.
-  [Renderer architecture](doc/renderer.md#from-world-to-picture) ·
-  [Package boundaries](PACKAGES.md)
-- **Check the result.** Small scenes isolate shading, optics and volumes.
-  Run the same kinds of checks from the terminal or connect a local
-  tool client to Slash. [Smoke scenes](EXAMPLES.md#smoke-scenes) ·
-  [Slash MCP guide](doc/slash-mcp.md)
-
-## Direct a scene in words
-
-To direct a picture in words, open `slash rash` with a local Qwen server.
-Try “Create a scene with a blue gas giant orbiting very close to a star.”
-Rash saves a Slayer set you can inspect, renders a preview, and accepts
-revisions before the final draw. On Apple silicon, two downloadable Slayer
-models also propose checked edits to camera film and human dimensions.
-[Render with Rash](doc/slash-render-workflow.md) · [Camera film weights](https://huggingface.co/janemf/slayer-camera-film-qwen3-0.6b) · [Human dimension weights](https://huggingface.co/janemf/slayer-human-patch-qwen3.5-4b)
-
-## Learn more
-
-- [Terminal tutorials](doc/slash-tutorials/README.md) for Slash, Rash, Code, and Taxa.
-- [How Slayer works](OPERATION.md): scenes, tracing, development and output.
-- [Examples](EXAMPLES.md) and the [visual guide](doc/visualguide/README.md):
-  scenes and commands to try.
-- [Renderer](doc/renderer.md), [light](doc/light.md), [modes](doc/modes.md)
-  and [film](ninjafilm/README.md): how pictures are made.
-- [Manufactory catalogue](doc/catalogue.md) and [making models](doc/making-models.md):
-  procedural objects and how to contribute one.
-- [Azazel](doc/azazel.md): the shared render queue and its worker.
-- [Contributing](CONTRIBUTING.md), [testing](doc/testing.md) and the
-  [package guide](PACKAGES.md): working on Slayer.
-
-`doc/` also contains design notes and historical studies. Those documents
-may describe proposals or earlier results; the current guides, source and
-command help describe what is implemented.
+[Slayer engine repositories](https://github.com/slayer-engine) · [License](LICENSE.txt)

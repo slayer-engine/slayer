@@ -1,7 +1,7 @@
 # a visitor beside the Larson
 
 open [set.yaml](set.yaml) in Ferruccio to see a manufactured Larson beside
-a static glTF mannequin. use the [Ferruccio quick start](../../../ferruccio/doc/quick-start.md)
+a static glTF mannequin. use the [Ferruccio quick start](https://github.com/slayer-engine/ferruccio/blob/main/doc/quick-start.md)
 to open the set and connect the preview queue. keep the glTF, its buffer
 and [license](LICENSE.txt) beside the set.
 

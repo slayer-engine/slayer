@@ -2,7 +2,7 @@
 
 A vehicle is a host with an authored body, fixed installation frames and moving parts. Slayer uses the same scene-time motion for its wheels, duct fans, propellers and rotors as for the engine assemblies. A vehicle can be staged at any scene pose. The stage pose composes with the individual parts' motions.
 
-Use the same constructor for an aircraft, a car chassis or a ground-effect craft. The Tern utility twin, `vehicles/tern-utility-twin.yaml` in the slayer-sets repository, is a new design defined completely in a sidecar. The showcase set, `vehicles/showcase.yaml` there, also places the built-in vehicle profiles.
+Use the same constructor for an aircraft, a car chassis or a ground-effect craft. The Tern utility twin, `tern-utility-twin.yaml` in [Assets](https://github.com/slayer-engine/assets/blob/main/models/vehicles/tern-utility-twin.yaml), is a new design defined completely in a sidecar. The showcase set, [`showcase.yaml`](https://github.com/slayer-engine/assets/blob/main/models/vehicles/showcase.yaml), also places the built-in vehicle profiles.
 
 ```yaml
 recipes:
@@ -12,7 +12,7 @@ recipes:
     vehicle: {kind: ariel-atom-4-chassis}
 ```
 
-A new YAML sidecar uses the same [profile schema](../../../manufactory/manufacture/vehicles/vehicle.schema.json) as the built-ins. Names under `parts` are unique paths. Positions and dimensions are in metres, with +X right and +Y up. Aircraft and car profiles face −Z. Truck profiles based on the original truck chassis face +Z. Turn angles are in degrees about local X, then Y, then Z. Finish names select the common display palette, and `paint` and `trim` specify linear RGB.
+A new YAML sidecar uses the same [profile schema](https://github.com/slayer-engine/manufactory/blob/main/manufacture/vehicles/vehicle.schema.json) as the built-ins. Names under `parts` are unique paths. Positions and dimensions are in metres, with +X right and +Y up. Aircraft and car profiles face −Z. Truck profiles based on the original truck chassis face +Z. Turn angles are in degrees about local X, then Y, then Z. Finish names select the common display palette, and `paint` and `trim` specify linear RGB.
 
 | Shape | Profile coordinates |
 | --- | --- |
@@ -53,11 +53,11 @@ The bay mates two stationary named datums and checks six face margins around the
 
 A lofted duct can start with a squared lip and round off toward the rear. Negative rake puts the top of the opening forward. The reader rejects crossed station planes and requires the wall to fit inside the corner radius.
 
-Use `power-units` to identify standalone gadget recipes by `kind` and `count`. The catalogue inventory reports those associations. The power-unit set, `vehicles/power-gallery.yaml` in the slayer-sets repository, poses each gadget for inspection in its own frame. New display units declare their sources and authored geometry in YAML.
+Use `power-units` to identify standalone gadget recipes by `kind` and `count`. The catalogue inventory reports those associations. The power-unit set, `power-gallery.yaml` in [Assets](https://github.com/slayer-engine/assets/blob/main/models/vehicles/power-gallery.yaml), poses each gadget for inspection in its own frame. New display units declare their sources and authored geometry in YAML.
 
 The detailed trucks build on the original chassis dimensions. Their six diesel assemblies use the published cylinder layouts, with authored visible geometry and sampled crank, piston and turbocharger motion. [Oshkosh M977A4](https://oshkoshdefense.com/wp-content/uploads/2018/12/17311_HEMTT-A4-Cargo_LowRes_4.29.2015.pdf) · [KAMAZ export catalogue](https://www.kamazexport.com/download/kamaz-trucks-catalog.pdf) · [Mercedes-Benz U 5023](https://special.mercedes-benz-trucks.com/en/the-extreme-off-road-unimog/technical-data/equipment/engine.html) · [Tatra T 815-7](https://www.tatratrucks.com/underwood/download/files/tatra-force-t815-7t3rc1-8x8-chassis-double-cab_en.pdf) · [Scania R](https://www.scania.com/uk/en/home/products/trucks/r-series/r-series-specifications.html) · [DAF XF](https://www.daf.global/en-us/trucks/daf-xf/daf-xf-driveline)
 
-The intake study, `vehicles/intake-study.yaml` in the slayer-sets repository, compares the F-14A, MiG-29, F-15A, MiG-25 and MiG-31. The Tomahawk profile depicts its exterior at authored display scale. The Williams F107-family casing has its own catalogue entry. [Naval Aviation Museum Tomcat view](https://navalaviationmuseum.org/new-look-for-museums-iconic-f-14-tomcat/nggallery/image/f-14front04/) · [Air Force F-15 photograph](https://www.aftc.af.mil/News/Photos/igphoto/2003053551/) · [USAF Museum MiG-25](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196331/mikoyan-gurevich-mig-25/) · [Smithsonian MiG-25 and MiG-31 archive](https://www.si.edu/object/archives/components/sova-nasm-2006-0034-ref1409)
+The intake study, `intake-study.yaml` in [Assets](https://github.com/slayer-engine/assets/blob/main/models/vehicles/intake-study.yaml), compares the F-14A, MiG-29, F-15A, MiG-25 and MiG-31. The Tomahawk profile depicts its exterior at authored display scale. The Williams F107-family casing has its own catalogue entry. [Naval Aviation Museum Tomcat view](https://navalaviationmuseum.org/new-look-for-museums-iconic-f-14-tomcat/nggallery/image/f-14front04/) · [Air Force F-15 photograph](https://www.aftc.af.mil/News/Photos/igphoto/2003053551/) · [USAF Museum MiG-25](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196331/mikoyan-gurevich-mig-25/) · [Smithsonian MiG-25 and MiG-31 archive](https://www.si.edu/object/archives/components/sova-nasm-2006-0034-ref1409)
 
 ## Reference subjects
 

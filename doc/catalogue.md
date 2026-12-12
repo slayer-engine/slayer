@@ -17,10 +17,10 @@ models.
 - [norway](#norway): a taller spruce with hanging branchlets.
 - `coast-redwood`: an authored 18 to 42 m conifer with flared bark
   and flat sprays, with dimensions in the checked
-  [conifer profiles](../manufactory/manufacture/plants/conifers/conifer-profiles.yaml).
+  [conifer profiles](https://github.com/slayer-engine/manufactory/blob/main/manufacture/plants/conifers/conifer-profiles.yaml).
 - `giant-sequoia`: an authored 20 to 45 m conifer with a thicker
   flared trunk and scale-like detail, in the same profile book. Both use
-  the shared [conifer constructor](../manufactory/manufacture/conifer_profiles.go).
+  the shared [conifer constructor](https://github.com/slayer-engine/manufactory/blob/main/manufacture/conifer_profiles.go).
 - `coast-redwood-shoot` and `giant-sequoia-shoot`: the actual reusable
   foliage specimens, exposed for close views. Their recursive rules,
   published leaf lengths and authored choices are recorded in
@@ -64,14 +64,14 @@ shoots at all four detail levels. The legacy reference row is retained.
 Six to eleven fronds, each 0.4 to 0.9 m long, with 14 to 24 leaflets
 per frond. Stalks and leaflets share a green appearance. The seed
 selects the dimensions, counts, and arrangement.
-[Construction row](../manufactory/manufacture/kinds.go).
+[Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/kinds.go).
 
 ### log
 
 A fallen log 1.5 to 4 m long, with two to five broken branch stubs.
 It tapers and rolls about its length, resting above the ground.
 The material is bark; there is no separate exposed end-grain material.
-[Construction row](../manufactory/manufacture/kinds.go).
+[Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/kinds.go).
 
 ## Stones and litter
 
@@ -88,7 +88,7 @@ class boundaries were recalled from memory, not verified against a table.
 The can is 2 11/16 inches across and 4 13/16 inches tall, also recalled
 from memory. Its seed changes whether and how it lies, not its size.
 It is a closed tube with an aluminium appearance, without a pull tab
-or label. [Construction rows](../manufactory/manufacture/kinds.go).
+or label. [Construction rows](https://github.com/slayer-engine/manufactory/blob/main/manufacture/kinds.go).
 
 ## Fire and lamps
 
@@ -118,7 +118,7 @@ parameters, not a fuel or combustion model.
 
 The geometry and the attached light description are made together.
 The scene converts the description through `emit` and chooses exposure.
-[Construction row](../manufactory/manufacture/lamps.go).
+[Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/lamps.go).
 
 ### bonfire
 
@@ -128,14 +128,14 @@ campfire with the same attached lamp.
 
 The manufactured object carries no light. A set's `alight` treatment
 supplies the fire through the scene's fire physics.
-[Construction row](../manufactory/manufacture/bonfire.go).
+[Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/bonfire.go).
 
 ### spotlight
 
 A stand 1 to 1.6 m tall carries a head tipped down 10 to 25 degrees.
 Its attached 3200 K light has picked power of 500 to 2000 W, a beam
 half-angle of 12 to 25 degrees, and an additional 6-degree soft edge.
-[Construction row](../manufactory/manufacture/lamps.go).
+[Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/lamps.go).
 
 ### maser
 
@@ -145,7 +145,7 @@ comes from 1420.4 MHz, recalled from memory, and the aperture sets
 its spread by diffraction.
 
 Its emission is outside visible light. A visible picture of the housing
-does not demonstrate the radio beam. [Construction row](../manufactory/manufacture/lamps.go).
+does not demonstrate the radio beam. [Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/lamps.go).
 
 ### stage lasers
 
@@ -162,7 +162,7 @@ projectors do.
 A beam this narrow lights what it hits; the shaft itself appears only
 where a scattering medium stands in it, as [guide-star
 beams](model/observatory/guide-stars.md) explains for the scene-level kind.
-[Construction row](../manufactory/manufacture/stagelights.go).
+[Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/stagelights.go).
 
 ### strobe
 
@@ -170,7 +170,7 @@ A stand 1.2 to 1.8 m tall carries a short wide head tipped down 0 to
 10 degrees. Its attached 6500 K light has a picked power of 400 to
 1600 W, a beam half-angle of 35 to 55 degrees, and a 15-degree soft
 edge. Its flashing is not here: a light's timing belongs to the scene,
-not the manufactory. [Construction row](../manufactory/manufacture/stagelights.go).
+not the manufactory. [Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/stagelights.go).
 
 ## Buildings
 
@@ -182,7 +182,7 @@ The seed selects the plan, offsets, glazing, and which rooms look lit.
 
 The panes use reflective and glowing materials. They are not transparent
 windows into furnished rooms, and the glow is not an attached emitter
-from `Lights`. [Construction row](../manufactory/manufacture/home.go).
+from `Lights`. [Construction row](https://github.com/slayer-engine/manufactory/blob/main/manufacture/home.go).
 
 ## Personal telescopes
 
@@ -279,7 +279,7 @@ number of it is picked by eye, in metres; none is engineering.
 
   Its stations, its radii but the
   largest and its looks are picked, in
-  [its sizes file](../manufactory/manufacture/j58.yaml). It is its own kind so that
+  [its sizes file](https://github.com/slayer-engine/manufactory/blob/main/manufacture/j58.yaml). It is its own kind so that
   a nacelle or a stand can place it by its mount.
 
   The catalogue display uses six 130 mm bypass ducts in an authored
@@ -289,7 +289,7 @@ number of it is picked by eye, in metres; none is engineering.
   pad, holding the engine by its four mount pins, a load cell between
   the cradle and a thrust post, and a bellmouth on the face. No source
   for a stand was found; every number of it is picked, in
-  [its sizes file](../manufactory/manufacture/j58-stand.yaml).
+  [its sizes file](https://github.com/slayer-engine/manufactory/blob/main/manufacture/j58-stand.yaml).
 
 - `merlin-v12`: Rolls-Royce Merlin with twin exhaust banks, dark cam covers
   and a prominent front reduction housing.
@@ -303,8 +303,8 @@ number of it is picked by eye, in metres; none is engineering.
   blower housing, green castings and side manifolds.
 - `wide-v12`: a 120° V12, with a 125 mm bore and 45 mm stroke,
   twin hot-V turbos and two structural intercoolers. Its
-  [editable engine recipe](../manufactory/manufacture/wide-v12.yaml) also drives the
-  studio set (wide-v12.yaml, in the slayer-sets repository).
+  [editable engine recipe](https://github.com/slayer-engine/manufactory/blob/main/manufacture/wide-v12.yaml) also drives the
+  studio set (wide-v12.yaml, in [Assets](https://github.com/slayer-engine/assets/blob/main/models/gadgets/wide-v12.yaml)).
 
 The newer specimens use authored dimensions and finishes for their static
 exteriors. Catalogue cards cite the references for each family.
@@ -325,7 +325,7 @@ exteriors. Catalogue cards cite the references for each family.
 
   Its form, its parts' sizes, the
   propeller dimensions and its looks are chosen from photographs, in
-  [its sizes file](../manufactory/manufacture/alfa.yaml), where every number says
+  [its sizes file](https://github.com/slayer-engine/manufactory/blob/main/manufacture/alfa.yaml), where every number says
   whether it was measured or chosen. `alfa` keeps its bare-titanium
   default; `alfa-hero` selects a black coat without changing it.
 

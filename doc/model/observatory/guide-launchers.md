@@ -42,8 +42,7 @@ for the outgoing beam and the optional 64-arcsecond GALACSI pattern.
 
 ## Working-site study
 
-The golden-hour scene (golden-hour-summit.yaml, in the slayer-sets
-repository) is the working site.
+The golden-hour scene (golden-hour-summit.yaml, in [Assets](https://github.com/slayer-engine/assets/blob/main/sets/golden-hour-summit.yaml)) is the working site.
 
 Its main optical instrument is north-facing at 55 degrees. The nearby
 Rubin family supplies a service wing, trucks, a crane, a mirror gantry and

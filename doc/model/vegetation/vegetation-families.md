@@ -188,7 +188,7 @@ set:
 
 A stand makes four distinct trees and repeats them, so a shore wants
 several stands of a kind, each with a seed of its own. See
-the mangrove shore (mangrove-shore.yaml, in the slayer-sets repository) and
+the mangrove shore (mangrove-shore.yaml, in [Assets](https://github.com/slayer-engine/assets/blob/main/sets/mangrove-shore.yaml)) and
 the study (mangrove-study.yaml). The bands in them are picked
 and are not any shore's tide.
 

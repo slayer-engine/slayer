@@ -24,7 +24,7 @@ import (
 // terrainFixture is terrain's placed fixture: 100 by 70 heights two
 // metres apart, its first corner at 1000.5 e, 9000.25 n, each height
 // (column + 1000 row) / 8, so the ground climbs 125 m a row southward.
-const terrainFixture = "../../scrith/elements/earth/terrain/testdata/fixture-plain.tif"
+const terrainFixture = "testdata/fixture-plain.tif"
 
 const fixtureRecipes = `  recipes:
     fixture-spruce: {plant: {family: conifer, species: spruce}}

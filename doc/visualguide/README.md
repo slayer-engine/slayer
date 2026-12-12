@@ -1,16 +1,16 @@
-# slayer
+# Slayer visual guide
+
+[For humans](../README.md) · [For agents](../../AGENTS.md)
 
 ![Two broad rings, mottled in rust and blue, cross around a small blue world against a field of stars.](images/hero-orbital.jpg)
 
-slayer is a ray tracer written in Go. it follows light backwards from a
-camera through a scene, develops that light like film, and writes pictures
-and films. on a Mac it can trace on the GPU through Metal.
+_The orbital scene, drawn with Slayer._
 
-the picture above is from the orbital scene. everything on this page was
-drawn by slayer at the 2k size (2048 by 1152), except the Ferruccio
-screenshots, the Grissom pictures, the small frames in step 7 and the two
-films. the source is
-[github.com/janearc/slayer](https://github.com/janearc/slayer).
+Start with a [small CPU render](#build-and-draw-a-first-picture).
+The [YAML walkthrough](#a-scene-in-yaml-step-by-step) builds a landscape
+from survey data. The [Go walkthrough](#a-scene-in-go) builds a scene
+from a rule and a seed. For interactive tools, see
+[Ferruccio](#open-a-scene-in-ferruccio) and [Grissom](#grissom).
 
 ![A Venera lander stands alone on a plain of broken rock slabs under a hazy orange and yellow sky.](images/venus-across.jpg)
 
@@ -20,66 +20,29 @@ films. the source is
 
 *the same lander, looking down past its landing ring at the slabs.*
 
-- [build and draw a first picture](#build-and-draw-a-first-picture)
-- [open a scene in Ferruccio](#open-a-scene-in-ferruccio)
-- [write a scene in YAML](#a-scene-in-yaml-step-by-step)
-- [write a scene in Go](#a-scene-in-go)
-- [view Earth with Grissom](#grissom)
-
 ## build and draw a first picture
 
-follow [building Slayer](../building.md) for tools, Game configuration
-and the source shelf. run these commands from the checkout root:
-
-```sh
-game build slayer
-game run slayer -- assess doc/examples/jobs/first-picture.yaml
-game run slayer -- draw doc/examples/jobs/first-picture.yaml
-```
-
-[this job](../examples/jobs/first-picture.yaml) draws a 160 by 90 picture on
-the CPU. look for `out/first-picture.png` and `out/first-picture.pfm`. the
-PFM holds the linear light before development. to write a new picture from
-that raw after editing the job’s print settings:
-
-```sh
-game run slayer -- develop doc/examples/jobs/first-picture.yaml out/first-picture.pfm --out out/first-picture-developed.png
-```
-
-[the film job](../examples/jobs/first-film.yaml) uses the same scene for a
-three-second film with a score. on macOS, the MP4 writer uses AVFoundation.
-
-```sh
-game run slayer -- draw doc/examples/jobs/first-film.yaml
-```
-
-look for `out/first-film.mp4` and numbered PNGs in `out/first-film/`. use
-`slayer draw FILE --dry-run` to see the resolved job and output paths.
+Start with [your first picture](../getting-started.md). It uses a built-in
+scene and writes a PNG and a PFM. Follow [the short film example](../../EXAMPLES.md#a-short-film)
+to draw the same scene with music.
 
 ## open a scene in Ferruccio
 
-Ferruccio is Slayer’s scene editor for Apple silicon Macs. open a set, move
-or turn an object, save the YAML and submit a preview or still to Azazel.
-start with the [Ferruccio quick start](../../../ferruccio/doc/quick-start.md)
-for the disk image, included example, controls and queue connection. to
-build the app from source, see [Ferruccio build instructions](../../../ferruccio/doc/BUILD.md).
-
-![Ferruccio’s working view of the Larson playground with object selection, camera controls and Move, Turn and Look tools.](../../../ferruccio/doc/quick-start-images/workspace.png)
+On an Apple silicon Mac, open a set, move an object and submit a preview
+to Azazel. The [Ferruccio quick start](https://github.com/slayer-engine/ferruccio/blob/main/doc/quick-start.md)
+shows the workspace and controls. [Build Ferruccio from source](https://github.com/slayer-engine/ferruccio/blob/main/doc/BUILD.md).
 
 ## a scene in YAML, step by step
 
-eight steps, from bare ground to a short camera move over a real crater,
-and then under the sea. the
-ground is the US Geological Survey's 2019 lidar elevation model of Kilauea
-Iki, the large dataset on the shelf. each set names the file it reads,
-`unpacked/kil_2019dem/kil_2019dem.tif` under the shelf. the trees and stones
-are grown by slayer's manufactory from a seed. no image files go in.
+Start on the floor of Kilauea Iki. The first seven steps use the US
+Geological Survey’s 2019 elevation model. Follow [the shelf setup](../building.md)
+and check for `unpacked/kil_2019dem/kil_2019dem.tif` under the shelf.
+[Manufactory](https://github.com/slayer-engine/manufactory) grows the trees
+from a seed.
 
-you write steps 1 to 7 yourself. make a new folder `sets/guide/` inside the
-checkout and put them there: slayer looks for `sources.yaml` from the YAML's
-own folder upward. start with step 1, then copy and edit its file as you go.
-step 8 is a complete set and job, `guide/step-8.yaml` and
-`guide/step-8-job.yaml` in the slayer-sets repository.
+Create `sets/guide/` in your checkout. Slayer searches upward from the
+YAML file for `sources.yaml`. Save step 1 there, then copy and edit the
+file for each step. Step 8 uses a separate [underwater set and job](https://github.com/slayer-engine/assets/tree/main/sets/guide).
 
 ### step 1: ground and sky
 
@@ -450,7 +413,7 @@ and the camera, which stands in the water:
       initial-media: [seawater]
 ```
 
-the file in `guide/` (in the slayer-sets repository) holds every key and every digit.
+the file in `guide/` (in [Assets](https://github.com/slayer-engine/assets/tree/main/sets)) holds every key and every digit.
 
 ![The Alfa as a dark silhouette seen from below against faint blue-green water, a pale trail of gas at its stern.](images/yaml-step-8.jpg)
 
@@ -492,9 +455,8 @@ job for the CPU.
 
 YAML says where things are. Go lets a rule say it: positions, sizes, colours
 and motion from a loop, so 12 balls and 377 balls are the same length of
-code. this example is five small programs, `step1` to `step5`, each a whole
-`package main` in its own folder of one module. it reads no data files and
-needs no shelf.
+code. steps 1 and 5 include complete files. For steps 2 to 4, copy the previous
+program and apply the changes shown. These examples need no source shelf.
 
 layout:
 
@@ -518,9 +480,9 @@ module example.com/slayer-guide
 
 go 1.27.4
 
-require github.com/janearc/slayer v0.0.0
+require github.com/slayer-engine/slayer v0.0.0
 
-replace github.com/janearc/slayer => ../slayer
+replace github.com/slayer-engine/slayer => ../slayer
 ```
 
 then, from `example/`:
@@ -529,10 +491,10 @@ then, from `example/`:
 export GOWORK=off
 go mod tidy
 go build -o bin/ ./...
-bin/step1 -out step1-2k.png
+bin/step1 -cpu -out step1-2k.png
 ```
 
-every step takes `-out`, `-width`, `-height` and `-rays` (rays a side; the
+The first example takes `-out`, `-width`, `-height` and `-rays` (rays a side; the
 default 4 is sixteen a pixel). the size defaults to 2048 by 1152, what
 slayer calls 2k. one unit is one metre, y is up, and the camera looks down
 negative z.
@@ -614,15 +576,15 @@ import (
 	"os"
 	"time"
 
-	"github.com/janearc/slayer/gpu"
-	"github.com/janearc/slayer/interfaces/file"
+	"github.com/slayer-engine/slayer/gpu"
+	"github.com/slayer-engine/slayer/interfaces/file"
 	"github.com/slayer-engine/scrith/film"
 	"github.com/slayer-engine/scrith/maths"
 	"github.com/slayer-engine/scrith/scene/shape"
 	"github.com/slayer-engine/scrith/scene/sky"
 	"github.com/slayer-engine/scrith/scene/thing"
-	"github.com/janearc/slayer/render/colour"
-	"github.com/janearc/slayer/trace"
+	"github.com/slayer-engine/slayer/render/colour"
+	"github.com/slayer-engine/slayer/trace"
 )
 
 // The size slayer calls 2k: job/presets.yaml names it 2048 by 1152.
@@ -956,17 +918,17 @@ import (
 	"time"
 
 	"github.com/slayer-engine/scrith/music/cheeptune"
-	"github.com/janearc/slayer/gpu"
-	"github.com/janearc/slayer/interfaces/file"
-	"github.com/janearc/slayer/interfaces/movie"
+	"github.com/slayer-engine/slayer/gpu"
+	"github.com/slayer-engine/slayer/interfaces/file"
+	"github.com/slayer-engine/slayer/interfaces/movie"
 	"github.com/slayer-engine/scrith/film"
 	"github.com/slayer-engine/scrith/maths"
 	"github.com/slayer-engine/scrith/maths/noise"
 	"github.com/slayer-engine/scrith/scene/shape"
 	"github.com/slayer-engine/scrith/scene/sky"
 	"github.com/slayer-engine/scrith/scene/thing"
-	"github.com/janearc/slayer/render/colour"
-	"github.com/janearc/slayer/trace"
+	"github.com/slayer-engine/slayer/render/colour"
+	"github.com/slayer-engine/slayer/trace"
 )
 
 // The sizes. The film is small so that its frames are quick; the still is
@@ -1228,25 +1190,9 @@ an interactive view or write PNGs and frames.
 
 ![Earth at night with city lights visible across Europe and Africa.](images/grissom-earth-night.jpg)
 
-[![Earth by day, centred on North America, with clouds and polar ice.](images/grissom-earth-day.jpg)](grissom-earth-turning.mp4)
+![Earth by day, centred on North America, with clouds and polar ice.](images/grissom-earth-day.jpg)
 
 ## where to go next
 
-- [README](../../README.md): the map of everything.
-- [getting started](../getting-started.md) and
-  [building slayer](../building.md): the same ground as this page, kept
-  current.
-- [how slayer works](../../OPERATION.md): scenes, tracing, the darkroom,
-  output, and the front door.
-- [sets](../sets.md): what a set file says.
-- [jobs](../../job/README.md): every job key, with print and stock.
-- [camera motion](../camera-motion.md): moves, speeds and holds.
-- [manufactory catalogue](../catalogue.md): the kinds slayer can make.
-- [modes](../modes.md): careful measurement and fast films.
-- [music](../music.md): scores, voicings and the tune library.
-- [examples](../../EXAMPLES.md): more scenes and commands.
-- [package guide](../../PACKAGES.md): what each Go package is for.
-- [Ferruccio](../../ferruccio/README.md) and
-  [running Grissom](../grissom-setup.md).
-
-from [github.com/janearc/slayer](https://github.com/janearc/slayer).
+[Human guides](../README.md) · [Job reference](../../job/README.md) ·
+[More examples](../../EXAMPLES.md) · [Package map](../../PACKAGES.md)

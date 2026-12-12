@@ -5,7 +5,7 @@ proportions, colours, structural
 interpretations and geological profiles are authored choices. These are
 mathematical scenery constructors, not engineering or geological simulations.
 Their named numeric records are in
-[macro-choices.yaml](../../../manufactory/manufacture/macro-choices.yaml).
+[macro-choices.yaml](https://github.com/slayer-engine/manufactory/blob/main/manufacture/macro-choices.yaml).
 
 | Kind | Default physical envelope | Quick faces |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Making mathematical models with Slayer
 
-The manufactory makes objects from construction rules, dimensions and
+[Manufactory](https://github.com/slayer-engine/manufactory) makes objects from construction rules, dimensions and
 seeds. Geometry is produced by mathematics at the requested representation.
 Slayer's model contribution path does not start with an imported ordinary
 asset mesh. A mesh is one possible output of the recipe, ready for the
@@ -31,15 +31,16 @@ for _, part := range parts {
 }
 ```
 
-This is a function-body fragment with an existing `world`; import
-`manufacture` and `maths` from the Slayer module. The specimen type is
+The fragment assumes an existing `world`. Import
+`github.com/slayer-engine/manufactory/manufacture` and
+`github.com/slayer-engine/scrith/maths`. The specimen type is
 private but its methods are public: infer it with `:=`. `manufacture.Kind`
 and `AttachedLight` are exported opaque names. Do not depend on private
 implementation fields in client code.
 
 The current declarations are in
-[offered.go](../manufactory/manufacture/offered.go) and
-[complexity.go](../manufactory/manufacture/complexity.go).
+[offered.go](https://github.com/slayer-engine/manufactory/blob/main/manufacture/offered.go) and
+[complexity.go](https://github.com/slayer-engine/manufactory/blob/main/manufacture/complexity.go).
 
 `Things` handles geometry and material grouping; it does not install lamps.
 Call `made.Lights(place)` with the same placement and adapt descriptions
@@ -91,8 +92,8 @@ shape is useful without pretending its dimensions were measured.
 
 ## The MCRN Larson
 
-The [Larson maker](../manufactory/manufacture/saucer.go) is a flying saucer built from
-profiles and arrangements. Its [proportions](../manufactory/manufacture/saucer-choices.yaml)
+The [Larson maker](https://github.com/slayer-engine/manufactory/blob/main/manufacture/saucer.go) is a flying saucer built from
+profiles and arrangements. Its [proportions](https://github.com/slayer-engine/manufactory/blob/main/manufacture/saucer-choices.yaml)
 are picked for the plain saucers in Gary Larson's cartoons. The titanium
 hull, glass dome and material optics do not turn that fictional design
 into spacecraft engineering.
@@ -104,10 +105,10 @@ coincident glass/deck hits. Another revolved profile makes the belly disc.
 Portholes are arranged by angle around the sloped hull, oriented to its
 surface normal.
 
-The [landed version](../manufactory/manufacture/saucer_landed.go) reuses the flying
+The [landed version](https://github.com/slayer-engine/manufactory/blob/main/manufacture/saucer_landed.go) reuses the flying
 body, adds its tripod and a flight from the shared stairs constructor,
 then raises the body so the feet define the ground origin. Its checked
-[gear recipe](../manufactory/manufacture/saucer-landed.yaml) keeps structural dimensions
+[gear recipe](https://github.com/slayer-engine/manufactory/blob/main/manufacture/saucer-landed.yaml) keeps structural dimensions
 and material choices visible.
 
 Separate material looks give the hull titanium optics and an oxide film,

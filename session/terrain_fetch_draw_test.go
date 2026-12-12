@@ -42,7 +42,7 @@ const (
 
 // terrainFixture is terrain's placed fixture: 100 by 70 heights two
 // metres apart, its first corner at 1000.5 e, 9000.25 n.
-const terrainFixture = "../../scrith/elements/earth/terrain/testdata/fixture-plain.tif"
+const terrainFixture = "testdata/fixture-plain.tif"
 
 // terrainScene is a set standing on the fixture, lit by a moon of a face
 // named moon-face, with a stone to look at.

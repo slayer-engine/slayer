@@ -66,30 +66,18 @@ asset and generator spec paths name listed files. A bundled file has no
 disk fallback. `ResolveAsset` interprets nested references relative to
 the referring virtual file and rejects paths that escape the root.
 
-```text
-$ unzip -l vaults-authoring-inline.yaz
-  Length      Date    Time    Name
----------  ---------- -----   ----
-     4586  01-01-1980 00:00   yaz.yaml
-    53733  01-01-1980 00:00   manufacture/animals/vertebrates/fishes/fish.yaml
-     4769  01-01-1980 00:00   testdata/caprica-binary/hatz-glide.yaml
-      ...
-    32781  01-01-1980 00:00   testdata/caprica-binary/working-system-populated-epoch.yaml
----------                     -------
-   112917                     8 files
+Inspect the [inline Caprica bundle](../../testdata/caprica-binary/vaults-authoring-inline.yaz)
+from the Slayer checkout root.
+
+```sh
+unzip -l testdata/caprica-binary/vaults-authoring-inline.yaz
+unzip -p testdata/caprica-binary/vaults-authoring-inline.yaz yaz.yaml
 ```
 
-```yaml
-version: 1
-world: caprica
-scene: testdata/caprica-binary/working-system-populated-epoch.yaml
-cameras:
-    transfer:
-        name: transfer
-files:
-    manufacture/animals/vertebrates/fishes/fish.yaml:
-        sha256: bd0805797851613a08eacd4a44cd370fb5d5b7365efa4b8d476eb101dda42b76
-```
+The seven entries are the manifest, a populated scene, four flight
+poses and a city placement file. The scene selects its fish profile
+from Manufactory's registry. See [the camera walkthrough](../README.md)
+to query the catalogue and repack the scene.
 
 `DecodeYAZ` takes an `io.ReaderAt` and its size. It reads the central
 directory and `yaz.yaml` only. A file is inflated when `OpenAsset` opens
@@ -148,11 +136,8 @@ into a new folder beside the target, gathers it again, and renames it
 into place; a failure leaves nothing. The target must be absent or
 empty. `Gather`, `EncodeYAZ`, `Unpack` and `UnpackFolder` do the work.
 
-The [inline Caprica example](../../testdata/caprica-binary/vaults-authoring-inline.yaz)
-holds the exact populated set, its four neighboring Hatzegopteryx pose
-profiles, the sardine profile at its existing virtual repository path,
-and the city provenance file. The test that keeps both Caprica
-companions packs them from the tracked sources and compares the bytes.
+The fixture test packs both Caprica archives from the tracked sources
+and compares their bytes.
 
 To regenerate them, run:
 
@@ -191,7 +176,7 @@ Packing runs it, and so do a draw and the catalogue before they read.
 ## Drawing a still
 
 ```sh
-game run slayer -- draw $SLAYER_SETS/caprica-binary/vaults-authoring-inline.yaz \
+game run slayer -- draw testdata/caprica-binary/vaults-authoring-inline.yaz \
   --camera underwater --width 96 --height 60 --rays 1 --out /tmp/caprica.png
 ```
 
@@ -215,14 +200,12 @@ catalogue does not apply its overlays to the scene being rendered. The
 catalogue's `OpenGadget` opens an available local gadget entity as a
 locket over its recipe revision and provider. A tombstone hides the entity.
 
-The Tidal Basin package, `tidal-basin/tidal-basin.yaz` in slayer-sets,
-picks a bundled terrestrial set and its named camera with the optional
-`cameras.<view>.scene` field. These views use a terrain-backed daylight
-world and read binary glTF assets from the bundle. Slayer checks
-the GeoTIFF in its source shelf against the bundled `sources.yaml` pin.
+For terrestrial scenes, `cameras.<view>.scene` selects a bundled set
+and `name` selects its camera. The [Tidal Basin study](../../doc/case-studies/tidal-basin.md)
+uses this arrangement for seasonal shots. Check the container before
+using an older archive. The ZIP reader expects a root `yaz.yaml`.
+Legacy gzip documents require their original decoder.
 
-The set notes, `tidal-basin/README.md` in slayer-sets, list the spring
-and autumn views and the NinjaFilm fisheye camera.
 
 ## Scoped construction documents
 

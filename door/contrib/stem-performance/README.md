@@ -1,9 +1,9 @@
 # Authoring performance cues from stems
 
-Go package `github.com/janearc/slayer/door/contrib/stem-performance` prepares shot-local facial keys and percussion events before drawing. It requires FFmpeg on the authoring host. A renderer consumes the saved performance data.
+Go package `github.com/slayer-engine/slayer/door/contrib/stem-performance` prepares shot-local facial keys and percussion events before drawing. It requires FFmpeg on the authoring host. A renderer consumes the saved performance data.
 
 ```go
-import performance "github.com/janearc/slayer/door/contrib/stem-performance"
+import performance "github.com/slayer-engine/slayer/door/contrib/stem-performance"
 
 // words is []performance.Word in absolute source seconds.
 // ReadTranscript accepts JSON words or Rondo's nested cues[].words.

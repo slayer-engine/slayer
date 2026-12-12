@@ -1,7 +1,7 @@
 # Planning city sites from planetary relief
 
 The `caprica-binary/` plans, sets and jobs in the commands below are in the
-slayer-sets repository; `SLAYER_SETS` names its folder.
+[Assets](https://github.com/slayer-engine/assets/tree/main/sets); `SLAYER_SETS` names its folder.
 
 `caprica-place findplace` samples the named generated rocky body's existing
 procedural relief in a bounded tangent window, then proposes city centres.

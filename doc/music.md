@@ -6,9 +6,9 @@ The score also provides an exact musical clock for scene cues. Supplied
 recordings can instead use an editable measured beat grid. Soundtrack
 playback and the scene's simulated time remain separate.
 
-The full formats are in [scoring](../scrith/music/cheeptune/SCORING.md),
-[writing for video](../scrith/music/cheeptune/VIDEO.md) and
-[designing sounds](../scrith/music/cheeptune/SOUNDS.md). This guide connects them to
+The full formats are in [scoring](https://github.com/slayer-engine/scrith/blob/main/music/cheeptune/SCORING.md),
+[writing for video](https://github.com/slayer-engine/scrith/blob/main/music/cheeptune/VIDEO.md) and
+[designing sounds](https://github.com/slayer-engine/scrith/blob/main/music/cheeptune/SOUNDS.md). This guide connects them to
 jobs, auditioning, synthesis and music-driven pictures.
 
 ## Put music under a film
@@ -75,7 +75,7 @@ a hook, leave a real break and make an ending that lands. Use `loop: false`
 when the ending should stop rather than restart.
 
 Create a cut sheet beside the score as `NAME.cuts.json`; follow
-[VIDEO.md](../scrith/music/cheeptune/VIDEO.md) for its exact schema and bar positions.
+[VIDEO.md](https://github.com/slayer-engine/scrith/blob/main/music/cheeptune/VIDEO.md) for its exact schema and bar positions.
 Use the library checker and piano-roll film to catch malformed bars,
 overlong notes, clipping and mismatched voicings, then listen to the result.
 Waveform/peak checks cannot decide whether music sounds good.
@@ -182,7 +182,7 @@ follow a voice's envelope, or step a rotation/value on each strike. Bar
 positions are counted from one; explicit seconds are also supported.
 Drum-hit and velocity filters can select which notes trigger a cue.
 
-Read [the cue format](../scrith/music/cuesheet/doc.go) before authoring one.
+Read [the cue format](https://github.com/slayer-engine/scrith/blob/main/music/cuesheet/doc.go) before authoring one.
 
 A synthesized piece knows its bars and notes directly. A measured recording
 supplies an irregular beat grid through `cuesheet.Measured`; it is not
@@ -198,7 +198,7 @@ pictures while remaking the movie.
 
 ## Supplied audio
 
-For supplied audio, [beats](../scrith/music/beats/README.md) describes editable beat
+For supplied audio, [beats](https://github.com/slayer-engine/scrith/blob/main/music/beats/README.md) describes editable beat
 grids, aligned drum-stem input and the visual-metronome check. A named
 scene's `play` sheet can use `sound: {file: song.opus, score: score.yaml}`;
 the score is checked against the audio's hash. Without one, the file gets
@@ -245,7 +245,7 @@ are refused even at the same file path.
 provides bar, beat and note timing for an application. `LoopPeriod` is
 nonzero only for looping music. `OpenTune(name)` opens a library tune with
 its cut sheet. These APIs do not need a GPU or a Slayer world. See
-[the package](../scrith/music/cheeptune/README.md) and [design](../scrith/music/cheeptune/DESIGN.md).
+[the package](https://github.com/slayer-engine/scrith/blob/main/music/cheeptune/README.md) and [design](https://github.com/slayer-engine/scrith/blob/main/music/cheeptune/DESIGN.md).
 
 ## Limits
 

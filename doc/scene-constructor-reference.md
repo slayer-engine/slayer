@@ -58,7 +58,7 @@ and stage determine whether a validated feature is actually drawable.
 | `scene.world.materials`, `boxes`, `spheres` | Named materials plus the built-in box and sphere pieces; references are checked by the reader. These are not arbitrary `thing.Thing` literals. | [`set/pieces.go`](../set/pieces.go), [`set/shapes.go`](../set/shapes.go) |
 | `scene.world.imports` | Checked external geometry placements with explicit material bindings, provenance, and license; mesh faces are not authored inline in YAML. | [`set/imports.go`](../set/imports.go), [`oakland`](https://github.com/slayer-engine/assets/blob/main/oakland/api.go) |
 | `scene.world.lamps`, `spots`, `floods`, `suns`, `sky` | The set format's light emitters and sky descriptions. | [`set/pieces.go`](../set/pieces.go), [`set/spots.go`](../set/spots.go) |
-| `scene.world.wisps`, `fizzes`, `vapor-cavities` | Set-level gas, rising fizz, and bounded five-tip propeller-vapor density fields. The propeller form requires explicit visual onset and remains a visual approximation. | [`set/shapes.go`](../set/shapes.go), [`scrith/scene/medium/propeller_cavitation.go`](../scrith/scene/medium/propeller_cavitation.go), [`medium`](../scrith/scene/medium/medium.go) |
+| `scene.world.wisps`, `fizzes`, `vapor-cavities` | Set-level gas, rising fizz, and bounded five-tip propeller-vapor density fields. The propeller form requires explicit visual onset and remains a visual approximation. | [`set/shapes.go`](../set/shapes.go), [`scrith/scene/medium/propeller_cavitation.go`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/propeller_cavitation.go), [`medium`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/medium.go) |
 | `scene.world.bodies`, `motions` | Template-based celestial bodies and the set reader's named keyframe motions. | [`set/pieces.go`](../set/pieces.go), [`set/motion.go`](../set/motion.go), [`set/space_things.go`](../set/space_things.go) |
 | `scene.terrain`, `air`, `atmosphere`, `weather`, `ecosystems`, `fire-fronts`, `fuel-beds`, `lasers`, and `planet` | Higher-level terrain, climate, ecology, fire, optics, and planetary adapters. These compose geometry and media; they are not generic shape constructors. | [`set/scene.go`](../set/scene.go), [`set/atmosphere.go`](../set/atmosphere.go), [`set/ecosystems.go`](../set/ecosystems.go), [`set/fire_front.go`](../set/fire_front.go), [`set/fuel_bed.go`](../set/fuel_bed.go), [`set/lasers.go`](../set/lasers.go), [`set/planet.go`](../set/planet.go) |
 
@@ -85,12 +85,12 @@ general inline set YAML shapes.
 
 | Go API | Geometry and boundary | Source |
 |---|---|---|
-| `shape.Sphere`, `shape.Plane` | Analytic ball and unbounded plane values. | [`scrith/scene/shape/shape.go`](../scrith/scene/shape/shape.go) |
-| `shape.Tube` | Marchable hollow cylindrical shell value. | [`scrith/scene/shape/tube.go`](../scrith/scene/shape/tube.go) |
-| `mesh.New` | Validated immutable indexed triangle mesh; reuse the returned prototype for repeated placements. | [`scrith/mesh/mesh.go`](../scrith/mesh/mesh.go) |
-| `shape.NewMesh` | Validated reference mesh whose exported geometry must stay unchanged after its acceleration tree is built. | [`scrith/scene/shape/mesh.go`](../scrith/scene/shape/mesh.go) |
-| `shape.NewMeshGroup` | Hierarchy of placed mesh members with transforms; it does not create set-YAML syntax. | [`scrith/scene/shape/group.go`](../scrith/scene/shape/group.go) |
-| `shape.NewHeightField` | Finite sampled height surface, retaining its supplied height data. | [`scrith/scene/shape/heightfield.go`](../scrith/scene/shape/heightfield.go) |
+| `shape.Sphere`, `shape.Plane` | Analytic ball and unbounded plane values. | [`scrith/scene/shape/shape.go`](https://github.com/slayer-engine/scrith/blob/main/scene/shape/shape.go) |
+| `shape.Tube` | Marchable hollow cylindrical shell value. | [`scrith/scene/shape/tube.go`](https://github.com/slayer-engine/scrith/blob/main/scene/shape/tube.go) |
+| `mesh.New` | Validated immutable indexed triangle mesh; reuse the returned prototype for repeated placements. | [`scrith/mesh/mesh.go`](https://github.com/slayer-engine/scrith/blob/main/mesh/mesh.go) |
+| `shape.NewMesh` | Validated reference mesh whose exported geometry must stay unchanged after its acceleration tree is built. | [`scrith/scene/shape/mesh.go`](https://github.com/slayer-engine/scrith/blob/main/scene/shape/mesh.go) |
+| `shape.NewMeshGroup` | Hierarchy of placed mesh members with transforms; it does not create set-YAML syntax. | [`scrith/scene/shape/group.go`](https://github.com/slayer-engine/scrith/blob/main/scene/shape/group.go) |
+| `shape.NewHeightField` | Finite sampled height surface, retaining its supplied height data. | [`scrith/scene/shape/heightfield.go`](https://github.com/slayer-engine/scrith/blob/main/scene/shape/heightfield.go) |
 
 Manufactory outputs and custom Go builders can also create indexed meshes;
 their recipes and limits are covered in the
@@ -105,8 +105,8 @@ does not itself carry a material or world placement.
 A `Thing` value joins a shape, material, optional motion, and visibility
 attributes; a `Volume` joins a density medium, material, optional motion, and
 attributes. Neither value has a generic YAML-literal counterpart. See
-[`scrith/scene/thing/thing.go`](../scrith/scene/thing/thing.go) and
-[`scrith/scene/thing/field.go`](../scrith/scene/thing/field.go).
+[`scrith/scene/thing/thing.go`](https://github.com/slayer-engine/scrith/blob/main/scene/thing/thing.go) and
+[`scrith/scene/thing/field.go`](https://github.com/slayer-engine/scrith/blob/main/scene/thing/field.go).
 
 | Go API | Role | Set YAML counterpart |
 |---|---|---|
@@ -121,20 +121,20 @@ attributes. Neither value has a generic YAML-literal counterpart. See
 The lower-level media APIs are Go inputs to `thing.Volume` and other scene
 constructors. Named field values include:
 
-- [`Air`](../scrith/scene/medium/air.go), [`Aurora`](../scrith/scene/medium/aurora.go),
-  [`Clouds`](../scrith/scene/medium/clouds.go), and [`Disc`](../scrith/scene/medium/disc.go).
+- [`Air`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/air.go), [`Aurora`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/aurora.go),
+  [`Clouds`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/clouds.go), and [`Disc`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/disc.go).
 
-- [`Fizz`](../scrith/scene/medium/fizz.go), [`Giant`](../scrith/scene/medium/medium.go),
-  [`Jet`](../scrith/scene/medium/jet.go), and [`Pillars`](../scrith/scene/medium/pillars.go).
+- [`Fizz`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/fizz.go), [`Giant`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/medium.go),
+  [`Jet`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/jet.go), and [`Pillars`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/pillars.go).
 
-- [`Plume`](../scrith/scene/medium/plume.go), [`Puff`](../scrith/scene/medium/medium.go),
-  [`Tail`](../scrith/scene/medium/tail.go), and [`Wispy`](../scrith/scene/medium/medium.go).
+- [`Plume`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/plume.go), [`Puff`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/medium.go),
+  [`Tail`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/tail.go), and [`Wispy`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/medium.go).
 
-Validated builders include [`NewWeather`](../scrith/scene/medium/mist_weather.go),
-[`NewGrove`](../scrith/scene/medium/grove.go),
-[`NewLayer` and `NewDeck`](../scrith/scene/medium/layer.go),
-[`NewShellWeather`](../scrith/scene/medium/shell_weather.go), and the
-[`NewPath`, `NewGrain`, and `NewWake`](../scrith/scene/medium/wake.go) family.
+Validated builders include [`NewWeather`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/mist_weather.go),
+[`NewGrove`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/grove.go),
+[`NewLayer` and `NewDeck`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/layer.go),
+[`NewShellWeather`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/shell_weather.go), and the
+[`NewPath`, `NewGrain`, and `NewWake`](https://github.com/slayer-engine/scrith/blob/main/scene/medium/wake.go) family.
 
 Only selected forms have a set reader: notably `wisps` and `fizzes`, plus the
 higher-level atmosphere, ecology, fire, and planet adapters linked above. There

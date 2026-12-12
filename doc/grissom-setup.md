@@ -1,12 +1,10 @@
 # Running Grissom
 
-Grissom looks at the sky, the earth, and the sky from a place on the
-earth. It draws triangles with
-Cocoa and Metal; this command does not run Slayer's ray tracer.
-
-Celestial-data has a named set for everything the viewer reads. Start
-there. The viewer still expects some older directory and file names;
-the links below bridge those names to the set's layout.
+[Grissom](https://github.com/slayer-engine/grissom) displays survey
+imagery on the sky and Earth using Cocoa and Metal. Run the commands
+below in the Grissom checkout. For an Earth-only view, follow the
+[setup](#checkouts-and-build), [fetch the data](#fetch-the-set), then
+skip to [the Earth view](#the-earth-alone).
 
 ## Performance measurements
 
@@ -25,35 +23,26 @@ loaded sky and earth, rather than GPU memory usage.
 
 ## Checkouts and build
 
-Use macOS with Metal, the Xcode command-line tools, cgo enabled, and the
-Go toolchain named by Slayer's `go.mod`. The layout used here has three
-sibling checkouts and a local data directory outside them:
+Use macOS with Metal, Xcode command-line tools, cgo and the Go version
+named by Grissom's `go.mod`. The Game runs expect this sibling layout.
 
 ```text
-grissom/
-  slayer/
-  celestial/
+workspace/
+  grissom/
   celestial-data/
   local/data/
 ```
 
-Slayer builds with `GOWORK=off`; a parent workspace is optional for
-companion development.
-
-Configure Slayer's source shelf using the [Game workflow](developing.md).
-From the Slayer checkout, build the viewer and the sibling fetcher:
+From the Grissom checkout, build the viewer and the data fetcher.
 
 ```sh
 game build
 (cd ../celestial-data && game build)
 ```
 
-Slayer's `bin/grissom` is the stamped viewer. Its separately configured
-`SLAYER_SHELF` is not Grissom's survey directory.
-
 ## Fetch the set
 
-Stay in the Slayer checkout. The fixed `grissom-data` run fetches into
+Stay in the Grissom checkout. The fixed `grissom-data` run fetches into
 the sibling `local/data` shown above. Allow roughly 2 GiB for the inputs,
 then more room for
 Go's build cache and the viewer's working memory.
@@ -132,6 +121,7 @@ Start small. The defaults are depth 13 for the detail maps, 7 for Earth,
 and 8 for the whole sky. A first check can use 7, 4, and 4:
 
 ```sh
+mkdir -p out
 game run grissom -- draw \
   --data "$GRISSOM_DATA/sgra" --earth "$GRISSOM_DATA/earth" \
   --sky "$GRISSOM_DATA/sky" --colourways "$GRISSOM_DATA/colourways" \
@@ -139,14 +129,9 @@ game run grissom -- draw \
   --shot "$PWD/out/check" --view -1
 ```
 
-Create `out/` first. These application arguments require the forwarding
-fix described in [Building Slayer](building.md#build-and-run); older
-Game builds need a configured run with those fixed arguments.
-
-Grissom takes its command line through puzzlemouth: two dashes and
-lowercase words, no one-letter flags, and two verbs. `draw` writes
-pictures and `window` opens the viewer; `grissom --help` lists every
-flag, and `grissom draw --help` the draw's own.
+Use `bin/grissom --help` to see the three verbs. `draw` writes still
+pictures, `window` opens the viewer and `film` writes a sequence.
+Use `bin/grissom draw --help` for the still options.
 
 This writes `out/check-sky.png`, `out/check-earth.png`, and
 `out/check-standing.png`. `--shot` is an output prefix, not a file name.

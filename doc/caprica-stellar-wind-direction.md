@@ -1,7 +1,7 @@
 # Caprica's stellar wind: starting direction
 
 The existing binary's stream, capture spiral and wake in
-`caprica-binary/working-system.yaml` (in the slayer-sets repository) are hand-placed, fixed-epoch wisps.
+`caprica-binary/working-system.yaml` (in [Assets](https://github.com/slayer-engine/assets/tree/main/sets)) are hand-placed, fixed-epoch wisps.
 They are visual effects, not a simulated stellar wind or proof of accretion.
 Their colours and density are authored, and should stay labelled as such.
 

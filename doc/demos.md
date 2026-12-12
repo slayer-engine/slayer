@@ -1,35 +1,22 @@
-# Slayer demos
+# Preview a Slayer scene
 
-From a checkout with Go and Game installed, list the available scenes:
-
-```sh
-game run demos
-```
-
-Choose a numbered smoke or a named scene. These commands draw preview images
-under `out/demos/`:
+After [the first draw](getting-started.md), list the demo menu and choose
+a numbered test scene. The menu lists each scene's data requirements.
+Preview files go under `out/demos/` by default.
 
 ```sh
-game run demo -- 1
-game run demo -- orbital
-game run demo -- camera
+./bin/slayer demo list
+./bin/slayer demo show 1 --dry-run
+./bin/slayer demo show 1 --width 320 --height 180
 ```
 
-The camera demo also writes a short sequence of frames. A demo renders the
-scene; it is not the reference comparison performed by `slayer assess --smokes`
-or a test verdict. Some scenes need additional data, as noted in the menu.
-For shared-machine rendering, follow the [Azazel guide](azazel.md).
+For a terminal preview alongside the PNG, add `--terminal --cells 80x24`.
+Use `--out` with a directory to keep previews together. To compare a scene
+against a reference, see [smoke scenes](../EXAMPLES.md#smoke-scenes).
 
-Use `--dry-run` to inspect a demo without drawing it. For supported stills,
-you can choose an output size or display a terminal preview:
+The menu also lists named demos. Their launcher expects standalone
+`cmd/` programs at the repository root. For a named scene in this
+checkout, use a [draw job](examples/jobs/README.md) such as
+[Orbital](examples/jobs/orbital-portrait.yaml), which uses Metal.
 
-```sh
-game run demo -- orbital --dry-run
-game run demo -- 9 --width 320 --height 180 --out out/first-smoke
-game run demo -- 1 --terminal --cells 80x24
-```
-
-The demo's options and scene descriptions are in
-[the catalogue](../door/demo/catalogue.yaml). House and camera use their own
-scene sizes and refuse size overrides. See [camera motion](camera-motion.md)
-for frame sequences and encoding.
+[Demo catalogue](../door/demo/catalogue.yaml) · [Camera motion](camera-motion.md) · [Shared render queue](azazel.md)

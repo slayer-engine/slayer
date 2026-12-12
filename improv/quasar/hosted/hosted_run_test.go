@@ -14,8 +14,8 @@ import (
 	"github.com/slayer-engine/slayer/improv/walk"
 )
 
-// library is where the repository keeps the scores and cut sheets.
-const library = "../../../../scrith/music/cheeptune/library"
+// library is where the test keeps the score and cut sheet.
+const library = "testdata"
 
 // scriptText is a walk script of one short of two shots, the first two
 // frames long and the second six, with a sentence over it.

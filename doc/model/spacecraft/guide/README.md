@@ -75,14 +75,14 @@ lists the placement and staging limits, including undrawn orbits and attitudes.
 
 ## how the models are made
 
-Voyager’s [constructor](../../../../manufactory/manufacture/voyager.go) combines
-procedural assemblies. its [dimensions](../../../../manufactory/manufacture/voyager-numbers.yaml)
-record their provenance, and its [finishes](../../../../manufactory/manufacture/voyager-looks.csv)
+Voyager’s [constructor](https://github.com/slayer-engine/manufactory/blob/main/manufacture/voyager.go) combines
+procedural assemblies. its [dimensions](https://github.com/slayer-engine/manufactory/blob/main/manufacture/voyager-numbers.yaml)
+record their provenance, and its [finishes](https://github.com/slayer-engine/manufactory/blob/main/manufacture/voyager-looks.csv)
 record appearance choices. the Cassini and New Horizons kinds use adapted
 NASA meshes. their source records describe the inputs and material choices.
 
-[Cassini source record](../../../../manufactory/manufacture/cassini-huygens/SOURCES.md),
-[New Horizons source record](../../../../manufactory/manufacture/new-horizons/SOURCES.md)
+[Cassini source record](https://github.com/slayer-engine/manufactory/blob/main/manufacture/cassini-huygens/SOURCES.md),
+[New Horizons source record](https://github.com/slayer-engine/manufactory/blob/main/manufacture/new-horizons/SOURCES.md)
 
 see [making models](../../../making-models.md) for the public factory API
 and how to add a kind. the [catalogue menu](../../../../door/catalogue/menu.yaml)

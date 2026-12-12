@@ -1,17 +1,23 @@
-# sets
+# Slayer sets
 
-a set is a YAML scene. it holds the world, the things in it, cameras and
-film settings. start with the shoebox (shoebox.yaml, in the slayer-sets repository) for direct
-world pieces, [the observatory](observatory-ecosystem.md) for seeded
-recipes on terrain, or Webb at L2 (webb-at-l2.yaml) for manufactured
-objects in space. from the checkout root, check the scene without tracing
-a frame, or draw it using the front door:
+A set is a YAML scene. It holds the world, objects, cameras and film
+settings. After [your first picture](getting-started.md), inspect and
+draw the [clay ball](../sets/clay-ball.yaml) from the checkout root.
 
 ```sh
-game build slayer
+./bin/slayer assess sets/clay-ball.yaml
+./bin/slayer draw sets/clay-ball.yaml --renderer cpu --out out/clay.png
 ```
 
-use a [job](../job/README.md) when you want the set, renderer, film timing
+The engine keeps [reference sets](../sets/README.md) for testing.
+[Assets](https://github.com/slayer-engine/assets/tree/main/sets) holds
+the wider collection, including `shoebox.yaml` and `webb-at-l2.yaml`.
+Use its `sets/` directory for the standalone set filenames on this page.
+[Example commands](../EXAMPLES.md#draw-a-set) · [Observatory on terrain](observatory-ecosystem.md)
+
+[Places](#places) · [Cameras](#cameras) · [World](#the-world) · [Units](#units) · [Limits](#limits)
+
+Use a [job](../job/README.md) when you want the set, renderer, film timing
 and output choices recorded together. a job can refer to a set with
 `scene.set`; that path is relative to the job file. a set's `film.rays`
 sets the number of rays per side of a pixel. use a job's `film.samples`
@@ -108,7 +114,7 @@ everything is under scene:
 
   a place the map has no height for is an error that names its
   latitude and longitude; nothing made stands in for missing map.
-  `venera-13-plain.yaml` is the example.
+  [Venera 13](https://github.com/slayer-engine/assets/blob/main/models/spacecraft/venera-13-plain.yaml) is the example.
 
   the ground has one colour, its `reflectance`, unless the set says a
   `cover`: surfaces chosen by rule from where the ground stands and
@@ -535,7 +541,7 @@ contours, one above the next, with a lane between.
   ground under the bay, and the hill is cut into behind it.
 - the ground says where the contours are, from the heights read 20 m
   either side of a place (`contour-span` in
-  `manufactory/manufacture/cities/slope.yaml`). ground flatter than two in a hundred
+  [slope.yaml](https://github.com/slayer-engine/manufactory/blob/main/manufacture/cities/slope.yaml)). ground flatter than two in a hundred
   has no fall line and is refused.
 - a model of 30 m posts, a surface model, and bays under 6 m wide: the
   ground is smooth between posts, so several bays share one slope and
@@ -583,7 +589,7 @@ says where the walls are.
   depth of the run times the tangent of half the turn, so no two runs
   overlap; on the outside, by half a gap.
 - a kind that is not a terrace is laid at the spacing its data gives, one to
-  each stretch of that length (`manufactory/manufacture/cities/frontage.yaml`): the
+  each stretch of that length ([frontage.yaml](https://github.com/slayer-engine/manufactory/blob/main/manufacture/cities/frontage.yaml)): the
   alder and the poplar for the quay, the boats for the wall. a boat's data
   turns it to the line, bow along it.
 - on a scene on no terrain the stand stands on flat ground at the scene's
@@ -777,9 +783,6 @@ read along the ground's steepest way at the terrain's nearest post. with
           above: 3
           below: 610
           steepest: 0.7
-
-the profile path is relative to the set; this example assumes the set is in
-`sets/`.
 
 - `steepest` is from 0, level ground only, to 10, past any cliff; unsaid,
   a stand grows on ground of any slope.

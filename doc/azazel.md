@@ -1,22 +1,22 @@
 # Azazel
 
-Azazel queues Slayer renders on a shared machine. submit a request
-to the operator's queue, check its status, and collect the finished
-files. the worker admits CPU and GPU work separately. Slayer still
-reads the scene and job and writes the picture or film.
+[Azazel](https://github.com/slayer-engine/azazel) schedules Slayer draws
+on a shared machine. Slayer reads the job and writes the picture or film.
+Azazel records the outcome and keeps the logs.
 
-if you already have a queue path and an Azazel executable, start
-with [submit work](#submit-work). to run your own queue, see
-[build and discover](#build-and-discover) and
+Use the operator's queue and versioned binaries for shared work. To run
+a private queue, [build Azazel](#build-and-discover) and
 [create a validation queue](#create-a-validation-queue).
+For agents, `azazel --agent-help` gives the submission contract and retry rules.
 
 ## Submit work
 
-this CPU still writes `out/first-picture.png` and
-`out/first-picture.pfm` in the checkout. save this request as
-`request.yaml` and replace each `/ABS/SLAYER` with the checkout
-path. use the versioned binary named by the operator for a shared queue.
-request `lane: render` for this CPU render or `lane: gpu` for a Metal render. The render lane requires a Game build that knows it; existing tests-lane requests remain readable.
+Start in a [built Slayer checkout](building.md). Create `out/` and
+save the request below as `request.yaml`. Replace `/ABS/SLAYER` with
+the checkout path and `/ABS/QUEUE` in the commands with the queue path.
+This [CPU job](examples/jobs/first-picture.yaml) writes
+`out/first-picture.png` and `out/first-picture.pfm`. Use `lane: render`
+for a CPU draw and `lane: gpu` for Metal.
 
 ```yaml
 agent: studio
@@ -33,23 +33,22 @@ timeout_seconds: 300
 ```
 
 ```sh
-bin/azazel submit --queue /ABS/QUEUE request.yaml
-bin/azazel status --queue /ABS/QUEUE
+azazel submit --queue /ABS/QUEUE request.yaml
+azazel status --queue /ABS/QUEUE
 ```
 
-save the sequence number from the acknowledgement. find it in the
-JSON returned by `status`. wait for `succeeded` before opening the
-outputs. inspect the picture and raw file separately.
+Save the sequence number from the acknowledgement. Find it in the
+JSON returned by `status`. Wait for `succeeded` before opening the
+outputs. Inspect the picture and raw file separately.
 
 Use the same agent, key and request when retrying an uncertain submission.
 Azazel returns the original acknowledgement. Reusing a key with different
 content fails. A new key means another job, so do not change keys merely
 because the response was lost.
 
-The command and declared inputs are hashed at submission and checked before
-execution. Keep those files unchanged until
-execution. Include referenced sets and assets in `inputs` when their
-identity matters; Azazel does not discover every transitive input.
+Azazel hashes the executable and declared inputs at submission and checks
+them again before execution. List the sets and assets the job depends on
+in `inputs`. Azazel cannot discover every dependency.
 
 Pin a submitted command to its versioned binary path. A shared launcher can
 change while the job waits, causing its identity check to refuse execution.
@@ -82,8 +81,8 @@ Keep authored `--fresh` flags: comparisons may deliberately require a new
 picture. That flag does not disable every lower-level cache. Process-local
 caches remain local to each submitted foreground command.
 
-Any foreground Slayer tool can be scheduled this way, including `slayer`,
-`catalogue` and `searching`. Do not detach children or daemonize. Interactive
+Schedule foreground commands such as `slayer catalogue` the same way.
+Keep the process attached until it finishes. Interactive
 applications are not batch jobs. A tool refusal remains a failed result;
 Azazel cannot add a rendering capability absent from the selected tool.
 
@@ -96,15 +95,17 @@ transaction and does not rewrite the ledger. `work --serve` stays alive while
 paused, so `resume` alone releases the latch. Renderer executables submitted
 as jobs remain pinned separately from the deployed Azazel client.
 
-Build through Game with the source shelf configured. Before starting a
-worker that runs Slayer render jobs, export `SLAYER_CACHE` with the absolute
-path to the shared cache, or set it in Game config if Game starts the worker.
+Build from the [Azazel checkout](https://github.com/slayer-engine/azazel).
+The commands in this guide assume its `bin` directory is on your path.
+Before starting a worker, set `SLAYER_CACHE` to the absolute path of the
+shared cache.
 
 ```sh
 game build azazel-binary
-bin/azazel --help
-bin/azazel --agent-help
-bin/azazel schema
+export PATH="$PWD/bin:$PATH"
+azazel --help
+azazel --agent-help
+azazel schema
 ```
 
 `--agent-help` includes the submission workflow, a complete request,
@@ -125,7 +126,7 @@ build workflow before distributing a binary.
 choose an absolute queue path whose parent exists.
 
 ```sh
-bin/azazel init --queue /ABS/QUEUE
+azazel init --queue /ABS/QUEUE
 ```
 
 azazel's queue verbs read slayer's config (`~/.config/slayer/config`, or
@@ -159,7 +160,7 @@ never left waiting.
 To keep a worker in the foreground instead, run it yourself:
 
 ```sh
-bin/azazel work --queue /ABS/QUEUE --serve
+azazel work --queue /ABS/QUEUE --serve
 ```
 
 It starts independent render supervisors. Azazel owns its CPU and GPU
@@ -188,12 +189,12 @@ the default is four. `status.scheduling.gpu_limit` records the limit.
 Stored live tuning takes precedence over the startup setting. Clear all
 overrides with `tune --reset`; existing attempts continue. Reset restores
 default pressure stops and five-second admission spacing.
-See [the utilization policy](../azazel/DESIGN.md#utilization-under-backlog).
+See [the utilization policy](https://github.com/slayer-engine/azazel/blob/main/DESIGN.md#utilization-under-backlog).
 
 change a running queue without restarting it.
 
 ```sh
-bin/azazel tune --queue /ABS/QUEUE --gpu-jobs 4 --gpu-start-seconds 1 --pressure-policy observe
+azazel tune --queue /ABS/QUEUE --gpu-jobs 4 --gpu-start-seconds 1 --pressure-policy observe
 ```
 
 Controls persist in the ledger. Coordinators reread them every second;
@@ -261,9 +262,9 @@ and stop active work. The monitor samples process groups; it is not a
 kernel memory cap or complete accounting of GPU allocations.
 
 ```sh
-bin/azazel cancel --queue /ABS/QUEUE --agent studio 1
-bin/azazel pause --queue /ABS/QUEUE --reason "inspect host pressure"
-bin/azazel resume --queue /ABS/QUEUE
+azazel cancel --queue /ABS/QUEUE --agent studio 1
+azazel pause --queue /ABS/QUEUE --reason "inspect host pressure"
+azazel resume --queue /ABS/QUEUE
 ```
 
 Pause stops active work and retains waiting jobs. Resume explicitly clears
@@ -289,7 +290,7 @@ interrupted, with outputs retained and no automatic replay. An unknown launch
 remains fenced for inspection. After confirming quiescence, the operator uses:
 
 ```sh
-bin/azazel recover --queue /ABS/QUEUE --worker RECORDED_TOKEN --stopped 1
+azazel recover --queue /ABS/QUEUE --worker RECORDED_TOKEN --stopped 1
 ```
 
 Recovery requeues never-started work; executed work records interruption.
@@ -307,19 +308,19 @@ set `pictures: N` to the expected final PNG count for Barkeep,
 excluding `icon-*.png`. without that count Barkeep omits the render.
 the folder page counts the PNGs it finds independently.
 
-[`azazel/pages`](../azazel/pages/README.md) keeps a job's folder page, its
+[`azazel/pages`](https://github.com/slayer-engine/azazel/blob/main/pages/README.md) keeps a job's folder page, its
 film so far, `latest.html` and the two indexes. The main worker
 starts one publisher automatically when `--renders ROOT` or `SLAYER_RENDERS`
 names the render root. It reads the ledger without changing job records:
 
 ```sh
-bin/azazel work --serve --queue /ABS/QUEUE --renders /ABS/RENDERS
+azazel work --serve --queue /ABS/QUEUE --renders /ABS/RENDERS
 ```
 
 The operator can also run the publisher alone for recovery:
 
 ```sh
-bin/azazel pages --serve --queue /ABS/QUEUE --renders /ABS/RENDERS
+azazel pages --serve --queue /ABS/QUEUE --renders /ABS/RENDERS
 ```
 
 A second one for the same queue is refused. Its log is `QUEUE/pages.log`.
@@ -338,14 +339,14 @@ older missed outputs require the operator's one-folder `publish` command.
 For a render begun before, the operator can publish one folder once:
 
 ```sh
-bin/azazel publish --renders /ABS/RENDERS --folder animations/X --pictures N
+azazel publish --renders /ABS/RENDERS --folder animations/X --pictures N
 ```
 
 Use new output paths. The scheduler does not yet stop a tool from replacing
 an existing output or verify a complete film before marking process success.
 The job ledger does not guarantee either.
 
-See [the design](../azazel/DESIGN.md) for the component boundaries.
+See [the design](https://github.com/slayer-engine/azazel/blob/main/DESIGN.md) for the component boundaries.
 `azazel render` remains the older direct session adapter and bypasses the
 queue. `azazel composite` still refuses direct admission. Submit the actual
 supported Slayer command through `submit` for queue evaluation.

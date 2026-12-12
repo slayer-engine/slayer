@@ -22,7 +22,7 @@ folders on the renders page are read only; nothing here changes them.
     (`eso-galacsi-layout`), 30 cm across (`eso-4lgsf`), at sodium's
     589 nm line.
   - each from a launch tube on the slit's rim, the rim pose
-    `golden-hour-summit.yaml`'s (in the slayer-sets repository) turned with the enclosure. The study's
+    `golden-hour-summit.yaml`'s (in [Assets](https://github.com/slayer-engine/assets/tree/main/sets)) turned with the enclosure. The study's
     four splayed aims and their origins on its skin are gone.
   - the enclosure's `heading`, 145 degrees, so its slit faces the moon's
     side. The mist is the study's, unchanged.

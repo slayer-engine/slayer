@@ -1,7 +1,9 @@
 # Sketch, refine and draw
 
-[Watch the four terminal tutorials](slash-tutorials/README.md) for Slash,
-Rash, Code, and Taxa.
+[Set up Slash and Slayer](slash-tutorials/README.md) in separate
+checkouts. The commands below use `slash` on your path and
+`SLAYER_CHECKOUT` set to the absolute path of the Slayer checkout.
+For a first preview, use the [terminal tutorial](slash-tutorials/README.md).
 
 When you open Slash in a terminal, its startup banner prints a local MCP
 URL. Add that URL to an editor or agent that supports Streamable HTTP.
@@ -30,7 +32,7 @@ receipt path. New native receipts also record each local chat request’s
 system and user messages, model, and decoding configuration. `log` shows
 the editing turns in this session.
 
-`undo` restores the previous working set. With the checkout’s `bin/slash`
+`undo` restores the previous working set. With `slash`
 on your PATH, you can start `slash rash` from any folder. To revisit a
 saved sketch, run `slash refine /path/to/rash.yaml` and type `prompt`.
 
@@ -62,10 +64,9 @@ waterline in a wide establishing shot, or fill the frame with the
 cliffs behind it. Give Rash the distinction you care about. Keep
 Slayer implementation and release questions in the development shell.
 
-From a built checkout, open `bin/slash`. A configured authoring
+From a built checkout, open `slash`. A configured authoring
 model turns a request into a checked set. A configured queue gives
 it a small preview. For an existing set, start directly with `render`.
-Build the shell and its matching renderer together with `game build slash`.
 
 ```text
 sketch a clay ball under one warm side light
@@ -74,7 +75,7 @@ refine sets/clay-ball.yaml
 ```
 
 For a dark terminal, open the editor with
-`bin/slash refine --theme charmtone-dark sets/clay-ball.yaml`. Use
+`slash refine --theme charmtone-dark sets/clay-ball.yaml`. Use
 `charmtone-light` on a light terminal. Both use the existing CharmTone
 palette. The prompt highlights the commands you can type. Piped output
 stays plain.
@@ -160,7 +161,8 @@ eligible new brief and `off` to disable planning. Layout uses local
 values take precedence over the same keys in the main config.
 
 The planner searches installed constructors and the local YAML sets and
-vehicle profiles under `SLAYER_SETS` or the Slayer `sets` setting. Beside
+vehicle profiles under `SLAYER_SETS` or the Slayer `sets` setting. Point
+that setting at the `sets/` directory in [Assets](https://github.com/slayer-engine/assets). Beside
 an authored set, a file of the same basename ending in `.native.yaml`
 can supply a `summary`, `tags`, `placement_notes` and named
 `landmarks` with `east`, `north`, `up` and optional `note`.
@@ -318,20 +320,10 @@ hf download janemf/slayer-camera-film-qwen3-0.6b --revision 7bb3c333b26eea0daea5
 hf download janemf/slayer-human-patch-qwen3.5-4b --revision 9a66fadae14223f530294a825f2ea6f4ddc48522 --local-dir ./slayer-human-patch
 ```
 
-After downloading a supported pack, use the native
-`llm-tool` built for that release and run:
-
-```sh
-game build slash
-game build slayer-model
-bin/slayer-model install /absolute/path/to/download --runtime /absolute/path/to/llm-tool
-```
-
-The installer verifies the model inputs against the release checksum
-list. It keeps a private copy of those inputs and registers the local
-command under `models/` beside the active Slayer config. Repeat for
-the second pack. An explicit list of `rash-checkpoint` entries in
-your config selects your own manifests.
+Use the runtime and checkpoint manifest supplied for the matching release.
+In your Slayer configuration, add a `rash-checkpoint` line for each
+local manifest. Each path must be absolute. Slash verifies the files
+pinned by the manifest when it opens the checkpoint.
 
 | Request | Local contract |
 | --- | --- |
@@ -398,7 +390,7 @@ waiting jobs on the version they submitted with. The queue retains
 these copies for its recorded requests.
 
 Slash preserves relative scene dependencies. The same commands work as
-`bin/slash VERB` in scripts. `assess FILE` checks the set or job.
+`slash VERB` in scripts. `assess FILE` checks the set or job.
 `test release` invokes the existing Game release suite from a clean
 checkout with the configured sets library. `colours --profile`
 shows the calibrated contrast targets used to check the Charm Tone

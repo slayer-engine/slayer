@@ -1,0 +1,4 @@
+# the root folder of an assets checkout, where models, sets and goldens
+# live. given in your game config with set. unset, tests that read
+# authored assets fail naming SLAYER_ASSETS.
+SLAYER_ASSETS where the assets checkout root is, for authored models and sets

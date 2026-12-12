@@ -50,7 +50,7 @@ native masks, render density and diameter are authored.
 [Vellus hair physiology](https://pubmed.ncbi.nlm.nih.gov/1993141/),
 [Body-site follicle measurements](https://pubmed.ncbi.nlm.nih.gov/14962084/)
 
-The vellus study (groom-study/vellus.yaml, in the slayer-sets repository)
+The vellus study (vellus.yaml, in [Assets](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/primates/human/groom-study/vellus.yaml))
 uses 15 candidates per square centimetre before masking, a 2.6 mm
 length scale and a 32 µm geometric diameter scale for close views under
 raking light.

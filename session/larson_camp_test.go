@@ -10,7 +10,7 @@ import (
 
 // A self-contained first scene stages a tree and a flame without terrain.
 func TestLarsonCampStagesItsTreeAndFire(t *testing.T) {
-	path := "../../ferruccio/examples/larson-camp.yaml"
+	path := "testdata/larson-camp.yaml"
 	raw, err := os.ReadFile(path)
 	if err != nil {
 		t.Fatal(err)
@@ -40,7 +40,7 @@ func TestLarsonCampStagesItsTreeAndFire(t *testing.T) {
 }
 
 func TestAFlatSceneRefusesToIgnoreFireScale(t *testing.T) {
-	path := "../../ferruccio/examples/larson-camp.yaml"
+	path := "testdata/larson-camp.yaml"
 	raw, err := os.ReadFile(path)
 	if err != nil {
 		t.Fatal(err)

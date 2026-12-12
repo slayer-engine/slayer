@@ -1,15 +1,17 @@
 fingerprint 2
-commit 77a78e5bedc7570ed8c3ba8ec475e2013b2a17f7
-tree 65bf359d1e3e4affbe1f54d16aef9d652303d0fa
+commit 16146510831ce4b0f6b177ffe4a32f2595fabb6e
+tree 9d91fcd0d69c2d688232ed59bf92df56cdf01201
 dirty false
 package bdo code 199 tests 452 statements 48 covered 43 coverage 89.6 declared 16 packages-passed 1
-package door code 11310 tests 12924 statements 3842 covered 2779 coverage 72.3 declared 359 packages-passed 1
+package door code 11310 tests 13062 statements 3842 covered 2785 coverage 72.5 declared 361 packages-passed 1
 package door/audition code 1104 tests 926 statements 294 covered 175 coverage 59.5 declared 34 packages-passed 1
 package door/beatsanalysis code 136 tests 26 statements 64 covered 7 coverage 10.9 declared 1 packages-passed 1
+package door/bench code 203 tests 1033 statements 43 covered 43 coverage 100.0 declared 44 packages-passed 1
+package door/bench/mocks code 122 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
 package door/capricalookbook code 154 tests 134 statements 62 covered 50 coverage 80.6 declared 3 packages-passed 1
-package door/catalogue code 4382 tests 5963 statements 1673 covered 1552 coverage 92.8 declared 183 packages-passed 1
+package door/catalogue code 4382 tests 5963 statements 1673 covered 1556 coverage 93.0 declared 183 packages-passed 1
 package door/census code 730 tests 1121 statements 324 covered 267 coverage 82.4 declared 21 packages-passed 1
-package door/cmd/slayer code 444 tests 805 statements 150 covered 86 coverage 57.3 declared 21 packages-passed 1
+package door/cmd/slayer code 444 tests 805 statements 150 covered 13 coverage 8.7 declared 21 packages-passed 1
 package door/contrib/local-model/gadget-transfer/readscene code 63 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
 package door/contrib/nvim code 16 tests 40 statements 1 covered 1 coverage 100.0 declared 2 packages-passed 1
 package door/contrib/stem-performance code 618 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
@@ -31,7 +33,7 @@ package improv/cmd/caprica-place code 1519 tests 299 statements 619 covered 370 
 package improv/cmd/cavitation code 240 tests 104 statements 78 covered 62 coverage 79.5 declared 6 packages-passed 1
 package improv/cmd/cavitation-clip code 424 tests 488 statements 209 covered 164 coverage 78.5 declared 15 packages-passed 1
 package improv/cmd/coastcams code 207 tests 195 statements 62 covered 57 coverage 91.9 declared 5 packages-passed 1
-package improv/cmd/hillside code 81 tests 87 statements 0 covered 0 coverage 100.0 declared 2 packages-passed 0
+package improv/cmd/hillside code 81 tests 87 statements 10 covered 0 coverage 0.0 declared 2 packages-passed 0
 package improv/cmd/house code 178 tests 361 statements 72 covered 23 coverage 31.9 declared 7 packages-passed 1
 package improv/cmd/island code 3291 tests 3906 statements 1491 covered 1210 coverage 81.2 declared 131 packages-passed 1
 package improv/cmd/moonrise code 194 tests 247 statements 70 covered 46 coverage 65.7 declared 7 packages-passed 1
@@ -59,7 +61,7 @@ package improv/moonlake/show code 1276 tests 926 statements 429 covered 429 cove
 package improv/moonlake/slate code 171 tests 239 statements 71 covered 48 coverage 67.6 declared 10 packages-passed 1
 package improv/moonlake/untraced code 1837 tests 1621 statements 699 covered 620 coverage 88.7 declared 48 packages-passed 1
 package improv/moonlake/walkthrough code 158 tests 363 statements 73 covered 49 coverage 67.1 declared 8 packages-passed 1
-package improv/pan code 619 tests 399 statements 0 covered 0 coverage 100.0 declared 12 packages-passed 0
+package improv/pan code 619 tests 399 statements 213 covered 0 coverage 0.0 declared 12 packages-passed 0
 package improv/pan/cmd/pan code 87 tests 159 statements 23 covered 19 coverage 82.6 declared 3 packages-passed 1
 package improv/quasar/compose code 164 tests 225 statements 72 covered 50 coverage 69.4 declared 8 packages-passed 1
 package improv/quasar/diagram code 229 tests 124 statements 64 covered 64 coverage 100.0 declared 4 packages-passed 1
@@ -78,7 +80,7 @@ package interfaces/learn code 23 tests 81 statements 3 covered 3 coverage 100.0 
 package interfaces/movie code 1709 tests 1693 statements 500 covered 259 coverage 51.8 declared 62 packages-passed 1
 package interfaces/multicam code 209 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
 package interfaces/sheet code 109 tests 237 statements 27 covered 27 coverage 100.0 declared 11 packages-passed 1
-package interfaces/terminal code 1094 tests 2539 statements 346 covered 340 coverage 98.3 declared 74 packages-passed 1
+package interfaces/terminal code 1094 tests 2539 statements 346 covered 339 coverage 98.0 declared 74 packages-passed 1
 package interfaces/terminal/mocks code 109 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
 package internal/commandtest code 25 tests 36 statements 9 covered 9 coverage 100.0 declared 1 packages-passed 1
 package job code 3423 tests 6338 statements 1105 covered 1059 coverage 95.8 declared 145 packages-passed 1
@@ -103,7 +105,7 @@ package render/regionref code 124 tests 97 statements 65 covered 55 coverage 84.
 package render/regionset code 109 tests 106 statements 40 covered 39 coverage 97.5 declared 4 packages-passed 1
 package render/shortcut code 475 tests 1427 statements 171 covered 171 coverage 100.0 declared 42 packages-passed 1
 package render/smokecache code 490 tests 674 statements 203 covered 179 coverage 88.2 declared 20 packages-passed 1
-package render/smokejudge code 769 tests 791 statements 0 covered 0 coverage 100.0 declared 24 packages-passed 0
+package render/smokejudge code 769 tests 791 statements 265 covered 0 coverage 0.0 declared 24 packages-passed 0
 package render/tiles code 116 tests 185 statements 52 covered 52 coverage 100.0 declared 6 packages-passed 1
 package render/workload code 932 tests 748 statements 344 covered 300 coverage 87.2 declared 21 packages-passed 1
 package scene/bay code 814 tests 52 statements 312 covered 200 coverage 64.1 declared 2 packages-passed 1
@@ -124,9 +126,10 @@ package scene/seaside code 285 tests 0 statements 0 covered 0 coverage 100.0 dec
 package scene/smoke code 3703 tests 5357 statements 892 covered 265 coverage 29.7 declared 70 packages-passed 1
 package scene/world code 2651 tests 3543 statements 797 covered 670 coverage 84.1 declared 109 packages-passed 1
 package section code 658 tests 2065 statements 198 covered 53 coverage 26.8 declared 46 packages-passed 1
-package session code 19251 tests 35404 statements 7356 covered 4201 coverage 57.1 declared 876 packages-passed 1
+package session code 19251 tests 35402 statements 7356 covered 4201 coverage 57.1 declared 876 packages-passed 1
 package session/placement code 2757 tests 2354 statements 1210 covered 1035 coverage 85.5 declared 94 packages-passed 1
-package set code 18486 tests 20926 statements 5749 covered 4713 coverage 82.0 declared 642 packages-passed 1
+package set code 18508 tests 21010 statements 5751 covered 4879 coverage 84.8 declared 646 packages-passed 1
+package set/mocks code 55 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
 package sets code 10 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
 package sources code 1716 tests 2454 statements 585 covered 571 coverage 97.6 declared 79 packages-passed 1
 package stage code 1983 tests 2786 statements 817 covered 549 coverage 67.2 declared 68 packages-passed 1
@@ -143,140 +146,141 @@ package treebolt code 506 tests 355 statements 177 covered 150 coverage 84.7 dec
 package vaults code 472 tests 389 statements 159 covered 131 coverage 82.4 declared 8 packages-passed 1
 package vaults/authoring code 1794 tests 1281 statements 737 covered 595 coverage 80.7 declared 27 packages-passed 1
 package vaults/boltstore code 183 tests 169 statements 85 covered 68 coverage 80.0 declared 5 packages-passed 1
-package vaults/caprica code 1335 tests 1314 statements 671 covered 504 coverage 75.1 declared 29 packages-passed 1
+package vaults/caprica code 1335 tests 1314 statements 671 covered 568 coverage 84.6 declared 29 packages-passed 1
 package vaults/gadget code 85 tests 76 statements 28 covered 21 coverage 75.0 declared 1 packages-passed 1
 package vaults/human code 111 tests 108 statements 30 covered 23 coverage 76.7 declared 1 packages-passed 1
 package vaults/inspect code 71 tests 54 statements 19 covered 16 coverage 84.2 declared 2 packages-passed 1
 package vaults/query code 271 tests 141 statements 77 covered 68 coverage 88.3 declared 4 packages-passed 1
 package vaults/school code 419 tests 198 statements 124 covered 99 coverage 79.8 declared 4 packages-passed 1
-total code 181315 tests 234133 statements 63595 covered 45375 coverage 71.3 declared 6499 packages-passed 127 packages 147
-sha256 515279b36cead03a9ea78a09812e083807d89496b11c99c9280d2113c5aeeca2
+total code 181717 tests 235386 statements 64128 covered 45584 coverage 71.1 declared 6549 packages-passed 128 packages 150
+sha256 21e1e9005ffd712e3e1f28dcffe528ce8b0e9f74cc1216387cce55c25b9ee6e3
 
 unhashed
-timing bdo (sealed)
-timing door 21.045s
-timing door/audition 1.603s
-timing door/beatsanalysis 0.194s
-timing door/capricalookbook (sealed)
-timing door/catalogue 167.369s
-timing door/census 0.698s
-timing door/cmd/slayer 19.101s
-timing door/contrib/nvim (sealed)
-timing door/demo 0.630s
-timing door/dispatch (sealed)
-timing door/scenecomplexity 9.853s
-timing door/systemanchor 0.701s
-timing door/weatherlandmarks 0.743s
-timing fermat (sealed)
-timing gpu (sealed)
-timing hud (sealed)
-timing improv/cascades/figure (sealed)
-timing improv/cascades/flatland (sealed)
-timing improv/cloudsea (sealed)
-timing improv/cloudsea/shorts (sealed)
-timing improv/cmd/caprica-place (sealed)
-timing improv/cmd/cavitation (sealed)
-timing improv/cmd/cavitation-clip (sealed)
-timing improv/cmd/coastcams (sealed)
-timing improv/cmd/house (sealed)
-timing improv/cmd/island (sealed)
-timing improv/cmd/moonrise (sealed)
-timing improv/cmd/orbital (sealed)
-timing improv/cmd/ring (sealed)
-timing improv/cmd/searching (sealed)
-timing improv/cmd/weather (sealed)
-timing improv/host (sealed)
-timing improv/magnetar (sealed)
-timing improv/moonlake/cueshow (sealed)
-timing improv/moonlake/explain (sealed)
-timing improv/moonlake/explainer (sealed)
-timing improv/moonlake/lightshow (sealed)
-timing improv/moonlake/metronome (sealed)
-timing improv/moonlake/mirrorlake (sealed)
-timing improv/moonlake/mistlake (sealed)
-timing improv/moonlake/passes (sealed)
-timing improv/moonlake/rig (sealed)
-timing improv/moonlake/seamatte (sealed)
-timing improv/moonlake/seawater (sealed)
-timing improv/moonlake/show (sealed)
-timing improv/moonlake/slate (sealed)
-timing improv/moonlake/untraced (sealed)
-timing improv/moonlake/walkthrough (sealed)
-timing improv/pan/cmd/pan (sealed)
-timing improv/quasar/compose (sealed)
-timing improv/quasar/diagram (sealed)
-timing improv/quasar/facts (sealed)
-timing improv/quasar/hosted (sealed)
-timing improv/quasar/ladder (sealed)
-timing improv/quasar/photonring (sealed)
-timing improv/quasar/rings (sealed)
-timing improv/quasar/ringshots (sealed)
-timing improv/searching (sealed)
-timing improv/visualizer (sealed)
-timing improv/walk (sealed)
-timing interfaces/file (sealed)
-timing interfaces/gif (sealed)
-timing interfaces/learn (sealed)
-timing interfaces/movie (sealed)
-timing interfaces/sheet (sealed)
-timing interfaces/terminal (sealed)
-timing internal/commandtest (sealed)
-timing job (sealed)
-timing raw (sealed)
-timing render/beamstep (sealed)
-timing render/carry (sealed)
-timing render/cells (sealed)
-timing render/colour (sealed)
-timing render/compare (sealed)
-timing render/emptyspace (sealed)
-timing render/finish (sealed)
-timing render/live (sealed)
-timing render/painting (sealed)
-timing render/progress (sealed)
-timing render/regioncompare (sealed)
-timing render/regioninput (sealed)
-timing render/regionjudge (sealed)
-timing render/regionmanifest (sealed)
-timing render/regionref (sealed)
-timing render/regionset (sealed)
-timing render/shortcut (sealed)
-timing render/smokecache (sealed)
-timing render/tiles (sealed)
-timing render/workload (sealed)
-timing scene/bay (sealed)
-timing scene/beachsurvey (sealed)
-timing scene/bodies (sealed)
-timing scene/bodies/template (sealed)
-timing scene/city (sealed)
-timing scene/daylight (sealed)
-timing scene/frame (sealed)
-timing scene/generate (sealed)
-timing scene/honopu (sealed)
-timing scene/island (sealed)
-timing scene/named (sealed)
-timing scene/smoke (sealed)
-timing scene/world (sealed)
-timing section (sealed)
-timing session (sealed)
-timing session/placement (sealed)
-timing set (sealed)
-timing sources (sealed)
-timing stage (sealed)
-timing take (sealed)
-timing tools/antiproof (sealed)
-timing tools/antitests (sealed)
-timing tools/breakdown (sealed)
-timing trace (sealed)
-timing trace/hand (sealed)
-timing trace/internal/pigment (sealed)
-timing trace/screen (sealed)
-timing treebolt (sealed)
-timing vaults (sealed)
-timing vaults/authoring (sealed)
-timing vaults/boltstore (sealed)
-timing vaults/caprica (sealed)
-timing vaults/gadget (sealed)
-timing vaults/human (sealed)
-timing vaults/inspect (sealed)
-timing vaults/query (sealed)
-timing vaults/school (sealed)
+timing bdo (cached)
+timing door (cached)
+timing door/audition (cached)
+timing door/beatsanalysis (cached)
+timing door/bench (cached)
+timing door/capricalookbook (cached)
+timing door/catalogue (cached)
+timing door/census (cached)
+timing door/cmd/slayer (cached)
+timing door/contrib/nvim (cached)
+timing door/demo (cached)
+timing door/dispatch (cached)
+timing door/scenecomplexity (cached)
+timing door/systemanchor (cached)
+timing door/weatherlandmarks (cached)
+timing fermat (cached)
+timing gpu (cached)
+timing hud (cached)
+timing improv/cascades/figure (cached)
+timing improv/cascades/flatland (cached)
+timing improv/cloudsea (cached)
+timing improv/cloudsea/shorts (cached)
+timing improv/cmd/caprica-place (cached)
+timing improv/cmd/cavitation (cached)
+timing improv/cmd/cavitation-clip (cached)
+timing improv/cmd/coastcams (cached)
+timing improv/cmd/house (cached)
+timing improv/cmd/island (cached)
+timing improv/cmd/moonrise (cached)
+timing improv/cmd/orbital (cached)
+timing improv/cmd/ring (cached)
+timing improv/cmd/searching (cached)
+timing improv/cmd/weather (cached)
+timing improv/host (cached)
+timing improv/magnetar (cached)
+timing improv/moonlake/cueshow (cached)
+timing improv/moonlake/explain (cached)
+timing improv/moonlake/explainer (cached)
+timing improv/moonlake/lightshow (cached)
+timing improv/moonlake/metronome (cached)
+timing improv/moonlake/mirrorlake (cached)
+timing improv/moonlake/mistlake (cached)
+timing improv/moonlake/passes (cached)
+timing improv/moonlake/rig (cached)
+timing improv/moonlake/seamatte (cached)
+timing improv/moonlake/seawater (cached)
+timing improv/moonlake/show (cached)
+timing improv/moonlake/slate (cached)
+timing improv/moonlake/untraced (cached)
+timing improv/moonlake/walkthrough (cached)
+timing improv/pan/cmd/pan (cached)
+timing improv/quasar/compose (cached)
+timing improv/quasar/diagram (cached)
+timing improv/quasar/facts (cached)
+timing improv/quasar/hosted (cached)
+timing improv/quasar/ladder (cached)
+timing improv/quasar/photonring (cached)
+timing improv/quasar/rings (cached)
+timing improv/quasar/ringshots (cached)
+timing improv/searching (cached)
+timing improv/visualizer (cached)
+timing improv/walk (cached)
+timing interfaces/file (cached)
+timing interfaces/gif (cached)
+timing interfaces/learn (cached)
+timing interfaces/movie (cached)
+timing interfaces/sheet (cached)
+timing interfaces/terminal (cached)
+timing internal/commandtest (cached)
+timing job (cached)
+timing raw (cached)
+timing render/beamstep (cached)
+timing render/carry (cached)
+timing render/cells (cached)
+timing render/colour (cached)
+timing render/compare (cached)
+timing render/emptyspace (cached)
+timing render/finish (cached)
+timing render/live (cached)
+timing render/painting (cached)
+timing render/progress (cached)
+timing render/regioncompare (cached)
+timing render/regioninput (cached)
+timing render/regionjudge (cached)
+timing render/regionmanifest (cached)
+timing render/regionref (cached)
+timing render/regionset (cached)
+timing render/shortcut (cached)
+timing render/smokecache (cached)
+timing render/tiles (cached)
+timing render/workload (cached)
+timing scene/bay (cached)
+timing scene/beachsurvey (cached)
+timing scene/bodies (cached)
+timing scene/bodies/template (cached)
+timing scene/city (cached)
+timing scene/daylight (cached)
+timing scene/frame (cached)
+timing scene/generate (cached)
+timing scene/honopu (cached)
+timing scene/island (cached)
+timing scene/named (cached)
+timing scene/smoke (cached)
+timing scene/world (cached)
+timing section (cached)
+timing session (cached)
+timing session/placement (cached)
+timing set (cached)
+timing sources (cached)
+timing stage (cached)
+timing take (cached)
+timing tools/antiproof (cached)
+timing tools/antitests (cached)
+timing tools/breakdown (cached)
+timing trace (cached)
+timing trace/hand (cached)
+timing trace/internal/pigment (cached)
+timing trace/screen (cached)
+timing treebolt (cached)
+timing vaults (cached)
+timing vaults/authoring (cached)
+timing vaults/boltstore (cached)
+timing vaults/caprica (cached)
+timing vaults/gadget (cached)
+timing vaults/human (cached)
+timing vaults/inspect (cached)
+timing vaults/query (cached)
+timing vaults/school (cached)

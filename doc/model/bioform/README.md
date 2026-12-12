@@ -65,9 +65,10 @@ studio, cameras and light; `--camera` selects a named view. `--at` and
 `--renderer` are also available, and `--dry-run` reports the planned job
 without drawing or staging the scene.
 
-The seal, orca and walrus sets (bay-seal.yaml, orca-clean-05.yaml and
-walrus-fresh-5.yaml, in the slayer-sets repository) are drawn the same way.
-use a [job](../../../job/README.md) to save the camera, scene time and
+The [seal](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/pinnipeds/bay-seal/bay-seal.yaml),
+[orca](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/whales/orca/orca-clean-05.yaml)
+and [walrus](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/pinnipeds/walrus/walrus-fresh-5.yaml)
+studies are in Assets. Use a [job](../../../job/README.md) to save the camera, scene time and
 output settings together.
 
 ## Deforming sets

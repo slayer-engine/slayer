@@ -6,7 +6,7 @@ From below the bridge, the city is mostly a set of reflections, lit
 windows and shafts of light through the haze. Above the roofs, the
 same district reads as a grid of lots cut into the slope behind the
 bay. Both views come from an authored Futian scene built on a real
-terrain window. [See all eight views](https://slayer-site-cyan.vercel.app/futian)
+terrain window.
 
 ## What fills the scene
 
@@ -46,7 +46,6 @@ through reflections. The visible beams are their scatter in haze.
 The night-bay image uses 25 samples per pixel and the canal alley uses
 16. The published frames retain visible sampling noise in the haze
 and specular water.
-[Gallery render notes](https://slayer-site-cyan.vercel.app/futian) ·
 [Marine interface model](../model/ocean/water-ocean-design.md)
 
 ## The cost of keeping the whole city in play
@@ -74,9 +73,8 @@ world has to test those paths against a reference that kept them.
 
 Set up the [source shelf](../building.md#configure-the-cache-and-source-shelf)
 and render cache first. The scene reads the pinned Copernicus terrain
-tile and the TSIS-1 reference solar spectrum. With those files on the
-shelf, the 480 × 270 plan took about one second on the review machine.
-It reports projected work before scene staging. A full assessment also
+tile and the TSIS-1 reference solar spectrum. The 480 × 270 plan
+reports projected work before scene staging. A full assessment also
 needs the two Noto CJK font files for tower signs and can take minutes.
 
 ```sh

@@ -1,41 +1,81 @@
-# Vaults: Caprica catalogue slice
+# Explore Caprica with Vaults
 
-Vaults is an outside-in protocol for named, durable world members. This first slice
-combines `vaults` scoped overlays, `vaults/boltstore` durable storage, `vaults/query`
-conservative traversal, and `vaults/caprica`'s adapter for an authored Caprica set. It
-is a catalogue and query prototype: it does not yet decide what Slayer's renderer
-constructs or render edited vault entries. Do not use a catalogue selection as proof of
-a complete lighting or geometry plan.
+[Human guides](../doc/README.md) · [Authoring reference](authoring/README.md) · [Agent guide](../AGENTS.md)
 
-`caprica-binary/vaults-authoring-inline.yaz`, in the slayer-sets repository
-(`SLAYER_SETS` names its folder), is a zip archive of its `yaz.yaml`
-authoring document and the scene and profile files it lists. The
-codec verifies each file's digest as it is read. To inspect it, from the
-checkout root:
+Where does a fish belong in a binary star system? In Caprica, the path
+runs through a planet, an ocean and a school. Vaults gives each member
+a stable identity. Changing cameras changes which parts of that catalogue
+you visit.
+
+## Compare two views
+
+After [your first picture](../doc/getting-started.md), use the
+[inline ZIP bundle](../testdata/caprica-binary/vaults-authoring-inline.yaz)
+in this checkout. It contains the scene. The smaller
+`vaults-authoring.yaz` beside it holds only the catalogue document.
 
 ```sh
-bin/slayer vaults $SLAYER_SETS/caprica-binary/vaults-authoring-inline.yaz \
-  --camera transfer --store /absolute/path/to/caprica-vaults.db
-bin/slayer vaults $SLAYER_SETS/caprica-binary/vaults-authoring-inline.yaz \
-  --camera underwater --store /absolute/path/to/caprica-vaults.db
+work=$(mktemp -d)
+bundle=testdata/caprica-binary/vaults-authoring-inline.yaz
+for camera in transfer underwater; do
+    ./bin/slayer vaults "$bundle" --camera "$camera" --store "$work/caprica.db" \
+        > "$work/$camera.json"
+done
 ```
 
-The database's parent directory must already exist; opening a new store creates a
-database. Output is JSON catalogue metadata including locket IDs, visited scopes,
-deferred scopes and dependency roles.
+The first query creates a database in the temporary directory. The
+second opens the same database. Compare `Camera`, `Payloads` and
+`Deferred` in the two JSON files. With a fresh store and the bundled
+scene, the transfer view returns 20 payloads and defers four scopes.
 
-The query does not render. The transfer query defers the fish-school and flock member
-scopes; the underwater query selects 600 generated fish slots and leaves Azure's flock
-unopened. A slot has stable identity and a versioned catalogue seed; it is not an
-individual staged fish mesh or its renderer seed. The ocean is the existing artificial
-clear tank and its lights are artistic.
+The underwater view returns 609 payloads, including 600 numbered fish
+slots from three schools. A slot identifies a catalogue member.
+The renderer stages the scene independently of this query.
+
+| View key | What the view selects |
+| --- | --- |
+| `transfer` | The binary system at the root of the catalogue |
+| `underwater` | Caprica's ocean, a lit viewing tank with three schools |
+| `local-city` | A city on Caprica and the footing it depends on |
+| `azure-flock` | A flock on Azure with its own lights |
+| `jovian-crown` | Amber and its aurora |
+
+## Open the bundle
+
+```sh
+./bin/slayer vaults unpack "$bundle" "$work/unpacked"
+./bin/slayer vaults pack "$work/unpacked" --out "$work/repacked.yaz"
+cmp "$bundle" "$work/repacked.yaz"
+```
+
+Read `$work/unpacked/yaz.yaml`. Under `cameras.underwater`, the anchor
+locates the ocean for the query. The name selects the camera
+`caprica-underwater-epoch` for a [draw](authoring/README.md#drawing-a-still).
+Look under `generators` for the three schools, their seeds and counts.
+
+![A school of silvery fish lit against the floor of the Caprica tank.](../doc/media/caprica-underwater.png)
+
+_An earlier tank study at exposure 0.02. The bundled scene uses 0.00006,
+so the initial print is very dark._
+
+To try the brighter exposure, edit `film.exposure` in the unpacked
+`testdata/caprica-binary/working-system-populated-epoch.yaml` under
+`scene`. Pack a new bundle and draw the same view.
+
+```sh
+./bin/slayer vaults pack "$work/unpacked" --out "$work/tank.yaz"
+./bin/slayer draw "$work/tank.yaz" --camera underwater --width 200 --height 112 \
+    --rays 1 --out "$work/tank.png"
+```
+
+## Preview an orbit
 
 By default, body-attached cameras use the authored fixed epoch. For a
 later underwater catalogue position, opt into the orbit preview:
 
 ```sh
-bin/slayer vaults $SLAYER_SETS/caprica-binary/vaults-authoring-inline.yaz \
-  --camera underwater --store /absolute/path/to/caprica-vaults.db \
+./bin/slayer vaults "$bundle" \
+  --camera underwater --store "$work/caprica.db" \
   --at 1h --orbital-preview
 ```
 
@@ -46,6 +86,8 @@ native orbit to remain visible and unchanged in the durable catalogue. Slayer's 
 keeps the authored fixed epoch for these attachments. `SceneTick` and frame IDs record
 the authored clock and reference frame.
 
+## Catalogue guarantees
+
 The stable child ID uses world, parent and member key, while a generator version changes
 the derived seed and not the ID. A pinned overlay or tombstone survives generator
 version changes.
@@ -53,7 +95,7 @@ version changes.
 Clean handles may be evicted; dirty or uncertain handles are not silently discarded.
 Transactions on an individual scope use revision comparison to reject lost updates. An
 uncertain commit requires reopening and reconciliation. Independent scope reads do not
-form a single multi-scope snapshot. See `boltstore/README.md` for storage limits.
+form a single multi-scope snapshot. See [storage notes](boltstore/README.md) for storage limits.
 
 The twelve scale labels are available as authoring metadata, not yet a renderer
 level-of-detail implementation. They do not force empty tiers or forbid equal-scale
@@ -63,6 +105,6 @@ not automatically an inventory of all scene objects. Inline decoding resolves on
 supported profile paths; unsupported external mesh and composition inputs are refused.
 
 The published `.yaz` sample and original references are described in
-`authoring/README.md`. Repeated encoding is deterministic for the same Go
+[authoring notes](authoring/README.md). Repeated encoding is deterministic for the same Go
 and YAML-library versions. Results should record the source document, scene
 version, camera, time, and storage revision before being used as evidence.

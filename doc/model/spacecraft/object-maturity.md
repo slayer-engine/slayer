@@ -9,7 +9,7 @@ game run maturity -- --family spacecraft
 game run maturity -- --numbers hubble webb
 ```
 
-[`manufacture.MaturityReport`](../../../manufactory/manufacture/maturity.go) provides
+[`manufacture.MaturityReport`](https://github.com/slayer-engine/manufactory/blob/main/manufacture/maturity.go) provides
 the fields below, one row per kind, in alphabetical order. use the
 [slayer catalogue inventory](model-maturity.md) for component counts and source
 notes, including profile-backed catalogue entries.

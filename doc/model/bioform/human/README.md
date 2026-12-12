@@ -129,7 +129,7 @@ material, including at hits too thick for the transmission path. The study
 coefficients are illustrative. See [finite-layer optics](../tissue-layers.md)
 for the transport limits.
 
-[pigment]: ../../../../manufactory/bioforms/README.md
+[pigment]: https://github.com/slayer-engine/manufactory/blob/main/bioforms/README.md
 
 ## Proportions and anatomy
 
@@ -226,7 +226,7 @@ These ranges describe the model's sculpting controls. They do not
 encode shape classes or statistical norms. The mesh and pigment share
 the same canonical areolar coordinates as the skin moves with the pose.
 
-The chest form study (chest-forms.yaml, in the slayer-sets repository) uses three
+The chest form study (chest-forms.yaml, in [Assets](https://github.com/slayer-engine/assets/blob/main/models/animals/vertebrates/mammals/primates/human/chest-forms.yaml)) uses three
 authored specimens with matched lighting and front and three-quarter views.
 
 The female proximal thighs grow out of a common curved saddle under the mons. The

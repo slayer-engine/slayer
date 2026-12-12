@@ -36,7 +36,7 @@ It reads a job (package `job`) only through its accessors: `Print`,
 ## How a stock is brightened
 
 `Roll.Print` returns transmission: the light a projector throws through
-the frame, never more than one, and dim (see [Filming](../../ninjafilm/doc/filming.md)). It is
+the frame, never more than one, and dim (see [Filming](https://github.com/slayer-engine/ninjafilm/blob/main/doc/filming.md)). It is
 developed for the screen by `ninjafilm/colour`, with the exposure that
 puts a white card filmed at the stock's rating on the screen's white.
 
